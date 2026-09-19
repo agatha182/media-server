@@ -1,0 +1,1 @@
+{"StartTimeUtc":"2026-05-25T01:05:00.7470981Z","EndTimeUtc":"2026-05-25T01:05:00.8411098Z","Status":"Completed","Name":"Limpar Arquivos Tempor\u00E1rios","Key":"DeleteCacheFiles","Id":"241d4fcb19a1d557ee62428e411da609"}

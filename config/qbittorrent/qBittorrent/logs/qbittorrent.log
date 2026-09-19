@@ -1,0 +1,60 @@
+(W) 2026-09-18T21:08:30 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E03 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E03.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E03.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
+(N) 2026-09-18T21:08:30 - Restored torrent. Torrent: "The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb"
+(N) 2026-09-18T21:08:30 - Restored torrent. Torrent: "The Boys S05E04 1080p WEB h264-ETHEL"
+(W) 2026-09-18T21:08:30 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E04 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E04.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E04.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
+(N) 2026-09-18T21:08:30 - Restored torrent. Torrent: "Euphoria US S03E07 1080p WEB h264-GRACE"
+(I) 2026-09-18T21:08:30 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Fri Jul 31 22:37:09 2026.
+(N) 2026-09-18T21:08:30 - Using built-in WebUI.
+(N) 2026-09-18T21:08:30 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2026-09-18T21:08:30 - WebUI: Now listening on IP: *, port: 8081
+(N) 2026-09-18T21:08:33 - WebAPI login success. IP: ::ffff:172.18.0.1
+(I) 2026-09-18T21:08:34 - Detected external IP. IP: "138.97.21.218"
+(N) 2026-09-18T21:08:34 - WebAPI login success. IP: ::ffff:172.18.0.1
+(I) 2026-09-18T21:08:34 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Mon Aug 31 22:32:45 2026.
+(I) 2026-09-18T21:08:34 - Successfully updated IP geolocation database.
+(N) 2026-09-19T02:40:19 - qBittorrent termination initiated
+(N) 2026-09-19T02:40:19 - Saving resume data completed.
+(N) 2026-09-19T02:40:22 - BitTorrent session successfully finished.
+(N) 2026-09-19T02:40:22 - qBittorrent is now ready to exit
+(N) 2026-09-19T11:41:36 - qBittorrent v5.1.4 started. Process ID: 144
+(N) 2026-09-19T11:41:36 - Using config directory: /config/qBittorrent
+(N) 2026-09-19T11:41:36 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2026-09-19T11:41:36 - Peer ID: "-qB5140-"
+(I) 2026-09-19T11:41:36 - HTTP User-Agent: "qBittorrent/5.1.4"
+(I) 2026-09-19T11:41:36 - Distributed Hash Table (DHT) support: ON
+(I) 2026-09-19T11:41:36 - Local Peer Discovery support: ON
+(I) 2026-09-19T11:41:36 - Peer Exchange (PeX) support: ON
+(I) 2026-09-19T11:41:36 - Anonymous mode: OFF
+(I) 2026-09-19T11:41:36 - Encryption support: ON
+(I) 2026-09-19T11:41:36 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2026-09-19T11:41:36 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2026-09-19T11:41:36 - Successfully listening on IP. IP: "172.18.0.7". Port: "TCP/6881"
+(I) 2026-09-19T11:41:36 - Successfully listening on IP. IP: "172.18.0.7". Port: "UTP/6881"
+(I) 2026-09-19T11:41:36 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2026-09-19T11:41:36 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX"
+(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB"
+(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "The Boys S05E06 Though the Heavens Fall 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB"
+(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "The Boys S05E02 1080p WEB h264-ETHEL"
+(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "The Boys S05E01 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX"
+(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "The Boys S05E03 1080p WEB h264-ETHEL"
+(W) 2026-09-19T11:41:36 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E02 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E02.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E02.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
+(W) 2026-09-19T11:41:36 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E01 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX". Reason: "The.Boys.S05E01.Fifteen.Inches.of.Sheer.Dynamite.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv fast resume rejected. file_stat(/data/torrents/The.Boys.S05E01.Fifteen.Inches.of.Sheer.Dynamite.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv): mismatching file size"
+(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb"
+(W) 2026-09-19T11:41:36 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E03 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E03.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E03.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
+(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "The Boys S05E04 1080p WEB h264-ETHEL"
+(W) 2026-09-19T11:41:36 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E04 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E04.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E04.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
+(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "Euphoria US S03E07 1080p WEB h264-GRACE"
+(I) 2026-09-19T11:41:36 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Mon Aug 31 22:32:45 2026.
+(N) 2026-09-19T11:41:36 - Using built-in WebUI.
+(N) 2026-09-19T11:41:36 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2026-09-19T11:41:36 - WebUI: Now listening on IP: *, port: 8081
+(W) 2026-09-19T11:41:41 - Couldn't download IP geolocation database file. Reason: The remote host name was not found (invalid hostname)
+(N) 2026-09-19T11:41:48 - WebAPI login success. IP: ::ffff:172.18.0.1
+(I) 2026-09-19T11:41:48 - Detected external IP. IP: "138.97.21.218"
+(N) 2026-09-19T11:41:48 - WebAPI login success. IP: ::ffff:172.18.0.1
+(N) 2026-09-19T13:43:27 - qBittorrent termination initiated
+(N) 2026-09-19T13:43:27 - Saving resume data completed.
+(N) 2026-09-19T13:43:29 - BitTorrent session successfully finished.
+(C) 2026-09-19T13:43:29 - An access error occurred while trying to write the configuration file.
+(N) 2026-09-19T13:43:29 - qBittorrent is now ready to exit

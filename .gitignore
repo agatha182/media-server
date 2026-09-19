@@ -1,0 +1,14 @@
+# Ignore all media files and folders under media/
+media/**/*
+
+# Retain directory structure via .gitkeep
+!media/**/
+!media/**/.gitkeep
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Jellyfin cache
+config/jellyfin/cache/
+config/jellyfin/.cache/

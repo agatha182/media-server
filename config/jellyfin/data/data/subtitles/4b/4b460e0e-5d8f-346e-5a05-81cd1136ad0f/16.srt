@@ -1,0 +1,4532 @@
+1
+00:00:06,006 --> 00:00:06,882
+Je vais te buter.
+
+2
+00:00:11,095 --> 00:00:12,303
+PRÉCÉDEMMENT
+
+3
+00:00:12,304 --> 00:00:14,097
+- Cadeau.
+- Il grimpe sur tout ?
+
+4
+00:00:14,098 --> 00:00:15,306
+Il fait de son mieux.
+
+5
+00:00:15,307 --> 00:00:17,517
+Ma grand-mère a eu une leucémie.
+
+6
+00:00:17,518 --> 00:00:19,936
+J'ai trouvé un remède.
+Ils m'ont ri au nez.
+
+7
+00:00:19,937 --> 00:00:22,188
+Qu'ils aillent tous se faire foutre !
+
+8
+00:00:22,189 --> 00:00:23,523
+Par tous les saints !
+
+9
+00:00:23,524 --> 00:00:25,483
+Ça sent quoi ?
+C'est Petit Soldat.
+
+10
+00:00:25,484 --> 00:00:26,443
+Je le sens sur toi.
+
+11
+00:00:26,444 --> 00:00:27,569
+Où est Noir ?
+
+12
+00:00:27,570 --> 00:00:28,862
+Il disparaît
+chaque aprèm.
+
+13
+00:00:28,863 --> 00:00:30,447
+On ignore où. Il dit rien.
+
+14
+00:00:30,448 --> 00:00:31,364
+J'avais confiance.
+
+15
+00:00:31,365 --> 00:00:33,241
+Toujours les glandes
+pour Stan Edgar ?
+
+16
+00:00:33,242 --> 00:00:34,451
+Je nous croyais amis.
+
+17
+00:00:34,452 --> 00:00:36,870
+Edgar m'a permis
+de marquer des points.
+
+18
+00:00:36,871 --> 00:00:39,414
+Si on dégote le V1,
+on sauve Annie, Kimiko.
+
+19
+00:00:39,415 --> 00:00:40,707
+Le Protecteur sera immortel.
+
+20
+00:00:40,708 --> 00:00:43,960
+Des masses en guise de main
+et un amateur de came.
+
+21
+00:00:43,961 --> 00:00:44,837
+Bombsight.
+
+22
+00:00:45,588 --> 00:00:46,504
+Uranium enrichi.
+
+23
+00:00:46,505 --> 00:00:50,383
+Bonne chance pour sortir d'une cellule
+pour Super en saignant du cul.
+
+24
+00:00:50,384 --> 00:00:51,801
+Le V1 n'était pas ici.
+
+25
+00:00:51,802 --> 00:00:53,721
+Vas-y, putain, fais-le.
+
+26
+00:00:54,597 --> 00:00:56,264
+<i>J'ai reçu la visite d'un ange.</i>
+
+27
+00:00:56,265 --> 00:01:01,060
+Nous engageons
+un changement d'image divin.
+
+28
+00:01:01,061 --> 00:01:02,103
+Je suis le Messie.
+
+29
+00:01:02,104 --> 00:01:05,273
+L'Église démocratique d'Amérique !
+
+30
+00:01:05,274 --> 00:01:07,193
+<i>Protecteur, Protecteur…</i>
+
+31
+00:01:09,403 --> 00:01:11,613
+{\an8}<i>Debout avant l'aube.</i>
+
+32
+00:01:11,614 --> 00:01:13,991
+{\an8}<i>Des centaines
+de têtes de bétail à réunir.</i>
+
+33
+00:01:14,575 --> 00:01:18,036
+{\an8}<i>Dur labeur et café corsé.</i>
+
+34
+00:01:18,037 --> 00:01:22,665
+{\an8}<i>Vieilles selles en cuir
+et la crosse usée d'un fidèle Remington.</i>
+
+35
+00:01:22,666 --> 00:01:25,668
+{\an8}<i>Et quand le soleil se lève enfin au loin,</i>
+
+36
+00:01:25,669 --> 00:01:30,173
+{\an8}<i>les cow-boys savent
+que l'Amérique est le pays de Dieu</i>
+
+37
+00:01:30,174 --> 00:01:33,426
+{\an8}<i>et que les Américains sont
+le peuple élu de Dieu.</i>
+
+38
+00:01:33,427 --> 00:01:36,429
+{\an8}<i>Ne devrait-on pas avoir
+une église pour Américains,</i>
+
+39
+00:01:36,430 --> 00:01:39,474
+{\an8}<i>brave comme l'Amérique
+et aux valeurs américaines…</i>
+
+40
+00:01:39,475 --> 00:01:41,142
+{\an8}#PROTECTEUR
+
+41
+00:01:41,143 --> 00:01:45,230
+{\an8}<i>… fondée par le plus grand Américain,
+un vrai prophète ?</i>
+
+42
+00:01:45,231 --> 00:01:48,650
+{\an8}<i>Rejoignez l'Église
+démocratique d'Amérique.</i>
+
+43
+00:01:48,651 --> 00:01:50,902
+<i>Rejoignez le Protecteur.</i>
+
+44
+00:01:50,903 --> 00:01:57,325
+La notoriété assistée de la campagne
+dépasse la norme de plus de 22 points,
+
+45
+00:01:57,326 --> 00:02:01,955
+notamment chez les hommes
+et femmes blancs entre 36 et 54 ans
+
+46
+00:02:01,956 --> 00:02:03,373
+et entre 55 et 72 ans.
+
+47
+00:02:03,374 --> 00:02:07,168
+On assiste à une croissance énorme
+à la base.
+
+48
+00:02:07,169 --> 00:02:10,047
+Ah oui ? J'assiste aussi
+à une croissance énorme.
+
+49
+00:02:13,884 --> 00:02:19,389
+La fréquentation à l'église augmente,
+et notre taux de clic en ligne est à 44 %.
+
+50
+00:02:19,390 --> 00:02:22,308
+- Un nouveau record. Amen.
+- Amen.
+
+51
+00:02:22,309 --> 00:02:27,021
+On va enchaîner
+sur une campagne de pubs choc
+
+52
+00:02:27,022 --> 00:02:30,525
+dans l'espace public,
+e-mails, papier et numérique.
+
+53
+00:02:30,526 --> 00:02:34,446
+Tout le monde connaîtra
+l'Église démocratique d'Amérique…
+
+54
+00:02:35,698 --> 00:02:37,283
+et son prophète élu.
+
+55
+00:02:40,911 --> 00:02:44,205
+Les prophètes… sont des serviteurs.
+
+56
+00:02:44,206 --> 00:02:47,208
+Bien sûr. Très juste.
+
+57
+00:02:47,209 --> 00:02:49,419
+On veut faciliter la…
+
+58
+00:02:49,420 --> 00:02:50,879
+Non, non.
+
+59
+00:02:50,880 --> 00:02:54,883
+On doit préparer
+l'Amérique à mon Ascension.
+
+60
+00:02:54,884 --> 00:02:57,844
+On doit être honnêtes. Et directs.
+
+61
+00:02:57,845 --> 00:03:00,847
+J'aime bien « sauveur » ou…
+
+62
+00:03:00,848 --> 00:03:02,140
+Seigneur.
+
+63
+00:03:02,141 --> 00:03:04,809
+Oui, on ne peut plus d'accord.
+
+64
+00:03:04,810 --> 00:03:07,270
+Religion et douceur ne vont pas de paire.
+
+65
+00:03:07,271 --> 00:03:11,274
+Nous devons dominer
+les sept montagnes de la société,
+
+66
+00:03:11,275 --> 00:03:13,318
+apporter le royaume
+des cieux ici-bas !
+
+67
+00:03:13,319 --> 00:03:16,154
+- Amen.
+- Amen. J'adore.
+
+68
+00:03:16,155 --> 00:03:17,447
+Grave de la balle.
+
+69
+00:03:17,448 --> 00:03:18,823
+Pâques approche.
+
+70
+00:03:18,824 --> 00:03:21,242
+Ce serait parfait
+si votre second avènement
+
+71
+00:03:21,243 --> 00:03:24,371
+coïncidait avec la Résurrection de Jésus.
+
+72
+00:03:26,290 --> 00:03:27,291
+Second avènement ?
+
+73
+00:03:27,875 --> 00:03:31,670
+Soyons clairs.
+Je ne suis pas le fils de Dieu.
+
+74
+00:03:32,254 --> 00:03:34,047
+Oui… Bien sûr.
+
+75
+00:03:34,048 --> 00:03:38,635
+D'aucuns croient que Jésus
+est Dieu incarné et le Fils.
+
+76
+00:03:38,636 --> 00:03:39,928
+C'est pas clair.
+
+77
+00:03:39,929 --> 00:03:43,264
+Je veux pas
+que mon église se mêle à tout ça.
+
+78
+00:03:43,265 --> 00:03:46,184
+Exactement. Et si on chamboule
+notre chronologie,
+
+79
+00:03:46,185 --> 00:03:49,563
+vous n'aurez pas… ça.
+
+80
+00:03:58,864 --> 00:04:00,199
+LA BIBLE DU PROTECTEUR
+
+81
+00:04:01,241 --> 00:04:02,992
+Perdre du temps pour un livre…
+
+82
+00:04:02,993 --> 00:04:07,497
+Pas un livre. Le livre.
+
+83
+00:04:07,498 --> 00:04:10,084
+La Bible du Protecteur.
+
+84
+00:04:14,505 --> 00:04:15,880
+C'est lourd.
+
+85
+00:04:15,881 --> 00:04:17,132
+- Sérieux ?
+- Bien.
+
+86
+00:04:17,716 --> 00:04:21,010
+Il y a l'Ancien Testament,
+le Nouveau Testament
+
+87
+00:04:21,011 --> 00:04:24,555
+et le tout nouveau Testament américain,
+
+88
+00:04:24,556 --> 00:04:27,183
+rédigé par I.A.
+sur les œuvres de Pat Robertson.
+
+89
+00:04:27,184 --> 00:04:32,648
+Nous allons transmettre le flambeau
+de Jésus à vous.
+
+90
+00:04:33,148 --> 00:04:37,235
+La première impression est capitale.
+
+91
+00:04:37,236 --> 00:04:42,573
+Va-t-on vraiment précipiter
+une chose si importante ?
+
+92
+00:04:42,574 --> 00:04:45,410
+On n'est pas
+un vulgaire fast-food, après tout.
+
+93
+00:04:45,411 --> 00:04:46,412
+Non.
+
+94
+00:04:47,371 --> 00:04:49,039
+Mais LE Cheesecake Factory.
+
+95
+00:04:53,377 --> 00:04:54,211
+D'accord.
+
+96
+00:04:55,963 --> 00:04:57,131
+Faisons comme ça.
+
+97
+00:04:59,341 --> 00:05:00,509
+Merci.
+
+98
+00:05:01,927 --> 00:05:06,097
+Vous réalisez qu'un bouleversement
+religieux aussi soudain
+
+99
+00:05:06,098 --> 00:05:08,516
+va sûrement causer
+des remous partout ?
+
+100
+00:05:08,517 --> 00:05:10,643
+La police en banlieue,
+
+101
+00:05:10,644 --> 00:05:12,771
+les métropoles, il faudra de l'aide.
+
+102
+00:05:13,355 --> 00:05:15,773
+Rappelez tous les Supers à l'étranger.
+
+103
+00:05:15,774 --> 00:05:18,484
+Nos héros américains doivent
+protéger l'Amérique,
+
+104
+00:05:18,485 --> 00:05:19,694
+pas le Balekistan.
+
+105
+00:05:19,695 --> 00:05:20,988
+Super idée.
+
+106
+00:05:26,493 --> 00:05:28,870
+APPEL ENTRANT
+DAYTONA, FLORIDE
+
+107
+00:05:28,871 --> 00:05:31,915
+- Un souci ?
+- Tout roule.
+
+108
+00:05:39,631 --> 00:05:43,676
+C'est bien la ville qui ne dort jamais.
+
+109
+00:05:43,677 --> 00:05:45,763
+Y a toujours un de ces raffuts.
+
+110
+00:05:46,805 --> 00:05:48,097
+On s'y fait.
+
+111
+00:05:48,098 --> 00:05:49,223
+Je vois ça.
+
+112
+00:05:49,224 --> 00:05:50,726
+La ville te va bien.
+
+113
+00:05:51,393 --> 00:05:52,436
+J'imagine.
+
+114
+00:05:54,938 --> 00:05:56,939
+Votre appel m'a surprise, révérend.
+
+115
+00:05:56,940 --> 00:05:58,858
+Que tu décroches m'a surpris.
+
+116
+00:05:58,859 --> 00:06:01,778
+Depuis le temps.
+J'ai dit des choses que je regrette…
+
+117
+00:06:01,779 --> 00:06:02,821
+Moi aussi.
+
+118
+00:06:06,617 --> 00:06:09,911
+Quand tu passais
+par l'église après l'école,
+
+119
+00:06:09,912 --> 00:06:12,705
+tu allumais les bougies
+avec ton pouvoir.
+
+120
+00:06:12,706 --> 00:06:14,541
+Je restais pour le souper.
+
+121
+00:06:15,334 --> 00:06:18,669
+Et ces vendredis poissons frits ?
+
+122
+00:06:18,670 --> 00:06:20,296
+Je déteste manger seul.
+
+123
+00:06:20,297 --> 00:06:23,842
+Ou c'était pour que je mange
+au moins un repas par jour ?
+
+124
+00:06:27,096 --> 00:06:28,597
+Révérend, qu'y a-t-il ?
+
+125
+00:06:29,306 --> 00:06:33,184
+Ça me gêne de t'embêter avec tout ça,
+
+126
+00:06:33,185 --> 00:06:35,645
+mais ces dernières semaines
+ont été dures.
+
+127
+00:06:35,646 --> 00:06:38,856
+Nos fidèles rejoignent
+l'Église démocratique d'Amérique,
+
+128
+00:06:38,857 --> 00:06:41,485
+et ceux qui restent ont peur.
+
+129
+00:06:42,152 --> 00:06:43,111
+Pourquoi ?
+
+130
+00:06:43,112 --> 00:06:48,449
+Dimanche dernier, quelqu'un a fait
+fondre notre vitrail de Marie.
+
+131
+00:06:48,450 --> 00:06:49,451
+Fondre ?
+
+132
+00:06:50,702 --> 00:06:53,497
+Un Super du coin. Praying Mantis.
+
+133
+00:06:54,456 --> 00:06:58,835
+Il a expulsé de l'acide de son cul.
+Ou de ses glandes, je ne sais pas.
+
+134
+00:06:58,836 --> 00:07:00,378
+Oui, je le connais.
+
+135
+00:07:00,379 --> 00:07:01,712
+C'était un message.
+
+136
+00:07:01,713 --> 00:07:05,884
+J'ai appelé le shérif.
+Le maire. La moitié de la Floride.
+
+137
+00:07:06,426 --> 00:07:07,594
+Ne reste que toi.
+
+138
+00:07:09,304 --> 00:07:11,013
+Révérend, que puis-je faire ?
+
+139
+00:07:11,014 --> 00:07:12,683
+Tu dois bien pouvoir m'aider.
+
+140
+00:07:14,101 --> 00:07:15,853
+Tu es le bras droit
+du Protecteur.
+
+141
+00:07:17,187 --> 00:07:20,774
+Il n'apprécie pas trop qu'on le défie.
+
+142
+00:07:23,235 --> 00:07:25,112
+Payez la redevance de franchise.
+
+143
+00:07:25,696 --> 00:07:27,739
+On a du mal
+à payer la facture d'eau.
+
+144
+00:07:29,241 --> 00:07:33,245
+Et l'Église démocratique d'Amérique ?
+
+145
+00:07:33,787 --> 00:07:36,080
+Dieu ne préfère pas
+une nation à une autre.
+
+146
+00:07:36,081 --> 00:07:37,749
+- Quand même un peu.
+- Non.
+
+147
+00:07:38,417 --> 00:07:41,295
+Avez-vous déjà vu
+Dieu bénir le Canada ?
+
+148
+00:07:44,965 --> 00:07:48,969
+Le Protecteur peut dire
+que le ciel est rouge, ça restera faux.
+
+149
+00:07:52,389 --> 00:07:55,267
+Tu as toujours…
+cette figurine de Jésus ?
+
+150
+00:07:56,685 --> 00:07:58,060
+Vous vous en souvenez ?
+
+151
+00:07:58,061 --> 00:08:00,438
+Comment oublier ?
+Tu l'emmenais partout.
+
+152
+00:08:00,439 --> 00:08:02,107
+Tu as usé son visage.
+
+153
+00:08:03,025 --> 00:08:04,359
+Il est toujours avec toi ?
+
+154
+00:08:10,199 --> 00:08:11,158
+C'est compliqué.
+
+155
+00:08:11,742 --> 00:08:13,410
+Non… C'est très simple.
+
+156
+00:08:14,661 --> 00:08:17,455
+Le Protecteur est un grand Américain.
+
+157
+00:08:17,456 --> 00:08:21,792
+Il arrête les balles, il vole,
+il fait des choses incroyables.
+
+158
+00:08:21,793 --> 00:08:25,672
+Ce ne sont pas des miracles.
+Et il n'est pas Dieu.
+
+159
+00:08:27,507 --> 00:08:31,053
+Si tu es la Misty Tucker Gray
+à qui j'ai enseigné la Bible,
+
+160
+00:08:31,762 --> 00:08:33,096
+tu le sais aussi.
+
+161
+00:08:48,987 --> 00:08:50,489
+On arrête là.
+
+162
+00:08:51,615 --> 00:08:53,783
+T'as déjà dix ça six fois.
+
+163
+00:08:53,784 --> 00:08:55,202
+Cette fois, c'est sérieux.
+
+164
+00:08:58,997 --> 00:09:00,957
+T'as l'air ailleurs.
+
+165
+00:09:00,958 --> 00:09:03,543
+T'as joui ? D'habitude, tu jouis.
+
+166
+00:09:07,714 --> 00:09:09,049
+Tu as été baptisé ?
+
+167
+00:09:13,595 --> 00:09:15,429
+Devant la moitié
+de Chestnut Hill.
+
+168
+00:09:15,430 --> 00:09:17,682
+Le gouverneur Sproul a officié.
+
+169
+00:09:17,683 --> 00:09:20,476
+Ma famille sauvait les apparences,
+bien sûr.
+
+170
+00:09:20,477 --> 00:09:22,479
+On n'est plus retournés à l'église.
+
+171
+00:09:23,313 --> 00:09:25,481
+J'ai vu le révérend
+qui m'a baptisée.
+
+172
+00:09:25,482 --> 00:09:28,652
+On lui a mis la pression
+pour rejoindre notre église.
+
+173
+00:09:30,362 --> 00:09:32,905
+Tu crois que le Protecteur le ménagera ?
+
+174
+00:09:32,906 --> 00:09:35,909
+Qu'il… lui accordera un peu de temps ?
+
+175
+00:09:36,493 --> 00:09:40,414
+Je demanderais pas ça pour n'importe qui,
+il m'a quasiment élevée.
+
+176
+00:09:42,291 --> 00:09:43,750
+Alors, t'as pas joui.
+
+177
+00:09:46,878 --> 00:09:49,423
+Cette connerie de « Protecteur est Dieu »…
+
+178
+00:09:50,507 --> 00:09:51,717
+c'est ridicule.
+
+179
+00:09:52,926 --> 00:09:54,176
+Oui ? Tu trouves ?
+
+180
+00:09:54,177 --> 00:09:58,139
+S'il est le second avènement,
+alors, je suis qui ? Joseph ?
+
+181
+00:09:58,140 --> 00:10:00,725
+Le plus grand cocu de l'histoire.
+
+182
+00:10:00,726 --> 00:10:04,228
+Il échange sa meilleure vache
+pour baiser une vierge canon.
+
+183
+00:10:04,229 --> 00:10:09,317
+Et Dieu débarque et balance
+la purée dans sa femme à sa place.
+
+184
+00:10:09,318 --> 00:10:10,652
+De la merde.
+
+185
+00:10:11,903 --> 00:10:16,407
+J'ai du mal à déterminer
+la place du Protecteur dans mon cœur
+
+186
+00:10:16,408 --> 00:10:18,285
+vis-à-vis de Jésus et Dieu.
+
+187
+00:10:19,119 --> 00:10:20,120
+D'accord.
+
+188
+00:10:21,121 --> 00:10:22,956
+Je vénère le Protecteur.
+
+189
+00:10:23,790 --> 00:10:25,292
+Je l'ai toujours idolâtré.
+
+190
+00:10:25,876 --> 00:10:27,043
+Bon, écoute-moi.
+
+191
+00:10:27,044 --> 00:10:28,337
+S'il existe un dieu…
+
+192
+00:10:30,547 --> 00:10:32,299
+il est pas sorti de mes couilles.
+
+193
+00:10:33,675 --> 00:10:35,634
+- Je dois y aller.
+- Où tu vas ?
+
+194
+00:10:35,635 --> 00:10:36,970
+À L.A.
+
+195
+00:10:38,889 --> 00:10:40,307
+Je peux pas blairer L.A.
+
+196
+00:10:44,519 --> 00:10:45,479
+Protecteur ?
+
+197
+00:10:47,397 --> 00:10:48,482
+Protecteur ?
+
+198
+00:10:51,693 --> 00:10:52,611
+Y a quelqu'un ?
+
+199
+00:10:56,198 --> 00:10:57,574
+Il sait que tu es là ?
+
+200
+00:10:58,742 --> 00:10:59,909
+Bien sûr.
+
+201
+00:10:59,910 --> 00:11:01,702
+Certaines de nos fidèles
+
+202
+00:11:01,703 --> 00:11:05,164
+ont fait généreusement don
+de leur lait pour notre Sauveur.
+
+203
+00:11:05,165 --> 00:11:07,667
+Faut bien qu'il trouve son or liquide.
+
+204
+00:11:09,628 --> 00:11:10,753
+Tu désires ?
+
+205
+00:11:10,754 --> 00:11:12,214
+Où est le Protecteur ?
+
+206
+00:11:12,839 --> 00:11:14,423
+Il ne t'a pas dit ?
+
+207
+00:11:14,424 --> 00:11:16,176
+Il a dû se rendre à L.A.
+
+208
+00:11:16,843 --> 00:11:18,511
+Étrange qu'il n'ait rien dit.
+
+209
+00:11:18,512 --> 00:11:20,721
+J'étais occupée à le glorifier,
+
+210
+00:11:20,722 --> 00:11:22,390
+pas le temps de papoter.
+
+211
+00:11:22,391 --> 00:11:24,266
+Bien sûr. Regarde-nous.
+
+212
+00:11:24,267 --> 00:11:28,062
+Tels Pierre et Jean,
+ses témoins qui diffusent sa bonne parole.
+
+213
+00:11:28,063 --> 00:11:29,772
+- Une bénédiction.
+- Amen.
+
+214
+00:11:29,773 --> 00:11:32,191
+- Amen.
+- Une bénédiction.
+
+215
+00:11:32,192 --> 00:11:34,194
+J'y pense…
+
+216
+00:11:34,986 --> 00:11:39,032
+après notre réunion, j'ai vérifié
+les délais pour la Bible du Protecteur,
+
+217
+00:11:39,908 --> 00:11:43,703
+et les imprimeurs ont accepté
+d'accélérer pour Pâques.
+
+218
+00:11:44,788 --> 00:11:47,331
+Mais quel allant, ma parole !
+
+219
+00:11:47,332 --> 00:11:50,251
+Ils n'y ont vu aucun problème,
+
+220
+00:11:50,252 --> 00:11:54,089
+je me suis donc demandé
+pourquoi tu tenais tant à repousser.
+
+221
+00:11:55,924 --> 00:11:57,092
+Pas du tout.
+
+222
+00:11:57,884 --> 00:12:01,429
+Je voulais m'assurer
+que tout soit parfait.
+
+223
+00:12:01,430 --> 00:12:06,016
+Écoute, si jamais le doute t'étreint,
+
+224
+00:12:06,017 --> 00:12:07,852
+viens me voir.
+
+225
+00:12:07,853 --> 00:12:10,188
+Je saurai être une oreille compatissante.
+
+226
+00:12:11,648 --> 00:12:13,024
+Dieu te bénisse.
+
+227
+00:12:15,318 --> 00:12:16,445
+J'y manquerai pas.
+
+228
+00:12:19,781 --> 00:12:22,241
+De quoi voulais-tu
+parler au Protecteur ?
+
+229
+00:12:22,242 --> 00:12:23,410
+Je pourrais t'aider.
+
+230
+00:12:23,994 --> 00:12:26,079
+C'est très gentil de ta part.
+
+231
+00:12:27,831 --> 00:12:29,124
+Ce n'était pas important.
+
+232
+00:12:40,010 --> 00:12:40,844
+Salut !
+
+233
+00:12:43,180 --> 00:12:45,015
+Tuyau de notre pigiste dans le sud.
+
+234
+00:12:45,724 --> 00:12:48,685
+Praying Mantis s'est attaqué
+à des églises à Daytona.
+
+235
+00:12:49,853 --> 00:12:51,354
+L'église Baptiste ?
+
+236
+00:12:53,356 --> 00:12:57,943
+Le grand chef veut que tu en parles
+en primeur dans l'émission.
+
+237
+00:12:57,944 --> 00:13:01,281
+Comme c'est ton église familiale,
+ça aura plus d'impact.
+
+238
+00:13:02,073 --> 00:13:04,075
+Chris peut charger
+les graphiques ?
+
+239
+00:13:05,577 --> 00:13:06,828
+Je finis de me préparer.
+
+240
+00:13:16,588 --> 00:13:18,632
+{\an8}Bienvenue dans <i>La Vérité explose.</i>
+
+241
+00:13:19,799 --> 00:13:22,426
+{\an8}Notre sujet ce soir me touche de près.
+
+242
+00:13:22,427 --> 00:13:27,223
+{\an8}« L'histoire dans ma ville natale
+de l'église Baptiste de Daytona.
+
+243
+00:13:27,224 --> 00:13:29,016
+L'église où j'ai grandi,
+
+244
+00:13:29,017 --> 00:13:31,478
+où j'ai chanté des cantiques le dimanche.
+
+245
+00:13:32,812 --> 00:13:33,980
+Mais cette église…
+
+246
+00:13:38,527 --> 00:13:39,860
+Cette église… »
+
+247
+00:13:39,861 --> 00:13:42,781
+Cette église est devenue
+le foyer des Stellactivistes.
+
+248
+00:13:44,241 --> 00:13:45,408
+« Cette église…
+
+249
+00:13:48,995 --> 00:13:55,543
+est devenue
+le foyer des Stellactivistes.
+
+250
+00:13:55,544 --> 00:13:59,838
+{\an8}Et mon ancien pasteur,
+le révérend Greg Dupree,
+
+251
+00:13:59,839 --> 00:14:04,051
+{\an8}a été infecté
+par la propagande subversive de Stella. »
+
+252
+00:14:04,052 --> 00:14:05,804
+{\an8}UN PASTEUR CORROMPU
+
+253
+00:14:08,682 --> 00:14:09,683
+« Alors…
+
+254
+00:14:12,477 --> 00:14:15,938
+Je n'ai jamais parlé
+de ceci à personne, mais enfant,
+
+255
+00:14:15,939 --> 00:14:21,695
+{\an8}le révérend m'invitait souvent
+à souper. Seule. »
+
+256
+00:14:22,779 --> 00:14:25,782
+Il ne m'est jamais rien arrivé, mais…
+
+257
+00:14:28,201 --> 00:14:33,747
+j'ai entendu parler
+de ses vendredis poissons frits.
+
+258
+00:14:33,748 --> 00:14:39,504
+Si ça n'est pas un terreau propice
+à la prédation sexuelle, je m'y perds.
+
+259
+00:14:41,590 --> 00:14:44,842
+{\an8}Combien de temps encore va-t-on laisser
+
+260
+00:14:44,843 --> 00:14:50,056
+{\an8}ces églises institutionnelles pédos
+abuser de nos bébés ?
+
+261
+00:14:52,601 --> 00:14:54,769
+{\an8}Les Américains méritent mieux.
+
+262
+00:14:58,106 --> 00:15:01,693
+{\an8}Ils méritent… le Protecteur.
+
+263
+00:15:03,945 --> 00:15:09,534
+{\an8}Ils méritent
+l'Église démocratique d'Amérique.
+
+264
+00:15:24,299 --> 00:15:27,510
+- Un souci ?
+- Tout roule.
+
+265
+00:15:31,348 --> 00:15:33,599
+- Tu veux des genouillères ?
+- Pardon ?
+
+266
+00:15:33,600 --> 00:15:35,769
+On dirait que
+tu veux me pomper le dard.
+
+267
+00:15:37,562 --> 00:15:39,980
+Alors, tu veux des genouillères ?
+
+268
+00:15:39,981 --> 00:15:41,273
+Je…
+
+269
+00:15:41,274 --> 00:15:44,110
+Vas-y mollo avec lui.
+Il m'a amené Stan Edgar.
+
+270
+00:15:47,197 --> 00:15:49,366
+Merci.
+
+271
+00:16:10,011 --> 00:16:14,264
+{\an8}Barry Gibb. B.G.
+Y a pas de Bee Gees sans moi.
+
+272
+00:16:14,265 --> 00:16:16,058
+B.G. veut dire « Brothers Gibb ».
+
+273
+00:16:16,059 --> 00:16:18,352
+Ta voix de fausset fait de toi le boss ?
+
+274
+00:16:18,353 --> 00:16:21,939
+<i>Saturday Night Fever</i> 16 fois platine
+fait de moi le boss.
+
+275
+00:16:21,940 --> 00:16:23,565
+Album qu'on a fait ensemble.
+
+276
+00:16:23,566 --> 00:16:25,901
+T'es rien sans Maurice et moi.
+
+277
+00:16:25,902 --> 00:16:27,946
+Je t'interdis
+de parler de Maurice !
+
+278
+00:16:29,322 --> 00:16:32,783
+Je trouve pas ça naturel
+que Barry bouge comme ça.
+
+279
+00:16:32,784 --> 00:16:33,785
+Ah, oui ?
+
+280
+00:16:36,788 --> 00:16:37,830
+Comment ça ?
+
+281
+00:16:37,831 --> 00:16:41,500
+Les égocentriques comme Barry
+manquent d'assurance.
+
+282
+00:16:41,501 --> 00:16:44,002
+Il se sent menacé par le talent de Robin.
+
+283
+00:16:44,003 --> 00:16:48,216
+Il l'exprime peut-être…
+en faisant un roulé-boulé.
+
+284
+00:16:52,011 --> 00:16:53,971
+Désolé. Je reste dans le perso.
+
+285
+00:16:53,972 --> 00:16:58,017
+Oui. Tu fais bien de t'excuser.
+
+286
+00:16:58,935 --> 00:17:01,229
+D'être un putain de génie.
+
+287
+00:17:01,896 --> 00:17:04,815
+Tu te fous de moi ? Un roulé-boulé ?
+
+288
+00:17:04,816 --> 00:17:08,486
+Bordel de merde. C'est brillant.
+
+289
+00:17:09,362 --> 00:17:11,740
+Justin, j'ignore qui tu es,
+
+290
+00:17:12,323 --> 00:17:14,450
+d'où tu viens,
+je sais rien de toi,
+
+291
+00:17:14,451 --> 00:17:17,703
+mais tu as un putain de talent.
+
+292
+00:17:17,704 --> 00:17:19,414
+- Ouah. Merci.
+- Non.
+
+293
+00:17:20,707 --> 00:17:21,666
+Merci à toi.
+
+294
+00:17:22,751 --> 00:17:23,835
+Faisons une pause.
+
+295
+00:17:27,505 --> 00:17:31,759
+D'accord. Dis-moi tout, Justin.
+
+296
+00:17:31,760 --> 00:17:32,801
+Comment ça ?
+
+297
+00:17:32,802 --> 00:17:37,514
+Arrête de jouer sur scène.
+Arrête de jouer.
+
+298
+00:17:37,515 --> 00:17:41,518
+Ne joue pas.
+
+299
+00:17:41,519 --> 00:17:43,730
+J'ai pas besoin d'un acteur.
+
+300
+00:17:45,148 --> 00:17:48,609
+- Mais de Barry Gibb.
+- C'est vrai. Désolé.
+
+301
+00:17:48,610 --> 00:17:51,445
+Je pars dans tous les sens, mais cette…
+
+302
+00:17:51,446 --> 00:17:52,947
+cette scène me touche trop.
+
+303
+00:17:54,741 --> 00:17:56,784
+Ne me dis rien. L'égocentrique
+
+304
+00:17:56,785 --> 00:17:58,285
+est un proche ?
+
+305
+00:17:58,286 --> 00:18:02,164
+Un collègue dans mon boulot régulier.
+
+306
+00:18:02,165 --> 00:18:05,918
+Alors, démissionne. Le théâtre est
+plus important que ce boulot.
+
+307
+00:18:05,919 --> 00:18:07,252
+C'était comme mon frère,
+
+308
+00:18:07,253 --> 00:18:09,379
+mais il me l'a fait à l'envers
+
+309
+00:18:09,380 --> 00:18:10,964
+et s'en est attribué le mérite.
+
+310
+00:18:10,965 --> 00:18:11,966
+D'accord.
+
+311
+00:18:14,469 --> 00:18:16,679
+Je garde ça secret, mais…
+
+312
+00:18:18,056 --> 00:18:22,434
+en plus du théâtre,
+je suis un grand réalisateur.
+
+313
+00:18:22,435 --> 00:18:24,020
+Quatre Saturn Awards.
+
+314
+00:18:24,604 --> 00:18:25,979
+Sur un petit film,
+
+315
+00:18:25,980 --> 00:18:28,690
+tu dois connaître
+<i>Les Sept l'Avènement.</i>
+
+316
+00:18:28,691 --> 00:18:30,360
+Un milliard de recettes, bref…
+
+317
+00:18:31,903 --> 00:18:35,239
+Il y avait un connard, l'Homme-Poisson.
+
+318
+00:18:35,240 --> 00:18:40,118
+Il volait la vedette à tout le monde
+avec ses impros bidon et pourries.
+
+319
+00:18:40,119 --> 00:18:41,829
+On le dit puéril.
+
+320
+00:18:41,830 --> 00:18:44,998
+Une petite fiotte puérile
+du niveau d'un Jared Leto.
+
+321
+00:18:44,999 --> 00:18:48,336
+Mais il faut remettre
+les gens comme ça à leur place.
+
+322
+00:18:48,920 --> 00:18:52,257
+J'ignore qui te fait le coup,
+mais rends-lui la pareille.
+
+323
+00:18:52,882 --> 00:18:54,216
+- D'accord ?
+- Oui.
+
+324
+00:18:54,217 --> 00:18:56,219
+Tu peux le faire, <i>bubeleh.</i>
+
+325
+00:18:58,596 --> 00:18:59,555
+<i>Test. Ducon.</i>
+
+326
+00:18:59,556 --> 00:19:00,889
+MALMENÉ
+
+327
+00:19:00,890 --> 00:19:03,016
+<i>- Alpha. Sigma. Bêta.</i>
+- Ravi de te voir.
+
+328
+00:19:03,017 --> 00:19:06,937
+On doit parler aux jeunes
+là où ils se trouvent
+
+329
+00:19:06,938 --> 00:19:09,648
+si on veut les conduire
+vers notre Seigneur.
+
+330
+00:19:09,649 --> 00:19:10,859
+Grave, vieux.
+
+331
+00:19:11,693 --> 00:19:13,485
+Bon. J'ai des idées pour faire
+
+332
+00:19:13,486 --> 00:19:16,446
+passer cette histoire d'église
+au niveau supérieur.
+
+333
+00:19:16,447 --> 00:19:17,406
+Ah oui ?
+
+334
+00:19:17,407 --> 00:19:20,660
+Tu sais, les hosties ont
+un goût de merde séchée.
+
+335
+00:19:21,870 --> 00:19:24,497
+Si on les remplaçait par des gaufrettes ?
+
+336
+00:19:26,624 --> 00:19:28,750
+Et qu'on ajoutait un commandement
+
+337
+00:19:28,751 --> 00:19:31,796
+façon « c'est pas cool
+de se taper la meuf d'un mec » ?
+
+338
+00:19:33,256 --> 00:19:36,049
+C'est déjà le cas. Ça existe.
+
+339
+00:19:36,050 --> 00:19:37,385
+Les grands esprits.
+
+340
+00:19:38,845 --> 00:19:40,304
+Avec le Protecteur,
+ça remonte.
+
+341
+00:19:40,305 --> 00:19:44,141
+Je connais ses goûts.
+Si tu veux me soumettre des idées ?
+
+342
+00:19:44,142 --> 00:19:47,854
+- Ne l'écoute pas.
+- Oh, merde !
+
+343
+00:19:48,438 --> 00:19:50,188
+- Il parle.
+- Pas du tout.
+
+344
+00:19:50,189 --> 00:19:52,774
+Il est comme un poisson
+qui lave les baleines.
+
+345
+00:19:52,775 --> 00:19:54,651
+T'y connais quoi,
+en poissons ?
+
+346
+00:19:54,652 --> 00:19:59,072
+Il s'accroche à tous les nouveaux Supers,
+Stella, moi, Sage.
+
+347
+00:19:59,073 --> 00:20:02,534
+Il se la raconte,
+mais c'est du pipeau. Il est bidon.
+
+348
+00:20:02,535 --> 00:20:05,621
+Son haleine de moule ?
+Il a bouffé de la moule.
+
+349
+00:20:05,622 --> 00:20:08,498
+- Sur des vraies moules !
+- Jamais de la vie.
+
+350
+00:20:08,499 --> 00:20:10,208
+Je n'ai jamais fait ça.
+
+351
+00:20:10,209 --> 00:20:12,419
+Pour impressionner le Protecteur,
+
+352
+00:20:12,420 --> 00:20:14,171
+mets-moi sur scène pour Pâques.
+
+353
+00:20:14,172 --> 00:20:16,632
+Le Protecteur guérira ma voix,
+
+354
+00:20:16,633 --> 00:20:17,967
+puis je m'envolerai.
+
+355
+00:20:18,927 --> 00:20:20,010
+Car je sais voler.
+
+356
+00:20:20,011 --> 00:20:21,845
+C'est trop débile, putain.
+
+357
+00:20:21,846 --> 00:20:24,848
+Je dois en parler au Protecteur, mais…
+
+358
+00:20:24,849 --> 00:20:26,516
+une authentique guérison ?
+
+359
+00:20:26,517 --> 00:20:29,270
+Ça nous vaudra l'aval des pentecôtistes.
+
+360
+00:20:31,356 --> 00:20:32,315
+Ben, merde !
+
+361
+00:20:35,193 --> 00:20:37,445
+PROCHAINEMENT
+
+362
+00:20:48,748 --> 00:20:52,418
+Voilà ma star !
+On marche avec enthousiasme ?
+
+363
+00:20:53,836 --> 00:20:57,507
+J'ai fait ce que vous m'avez dit
+et j'ai éclipsé cet enfoiré.
+
+364
+00:20:58,383 --> 00:20:59,675
+Je suis fier de toi.
+
+365
+00:20:59,676 --> 00:21:02,844
+J'ai fait pareil
+avec cet enculé de Paul Rudd.
+
+366
+00:21:02,845 --> 00:21:04,262
+Il cache bien son jeu.
+
+367
+00:21:04,263 --> 00:21:05,806
+Merci pour votre aide.
+
+368
+00:21:05,807 --> 00:21:08,433
+Tu… Mince alors, petit.
+
+369
+00:21:08,434 --> 00:21:10,018
+N'en parle à personne.
+
+370
+00:21:10,019 --> 00:21:12,646
+Mais Vought Studios
+m'a planté sur la touche
+
+371
+00:21:12,647 --> 00:21:14,064
+après <i>Training A-Train.</i>
+
+372
+00:21:14,065 --> 00:21:15,691
+Oh, oui.
+
+373
+00:21:15,692 --> 00:21:17,902
+J'ai noyé mon chagrin
+dans plein de trucs : crack,
+
+374
+00:21:18,903 --> 00:21:22,114
+gaz hilarant, sniffage de colle,
+peinture, diluant, médocs,
+
+375
+00:21:22,115 --> 00:21:24,157
+armes, sexe risqué, codéine.
+
+376
+00:21:24,158 --> 00:21:25,952
+T'as déjà baisé sous codéine ?
+
+377
+00:21:28,454 --> 00:21:29,789
+C'est pas la solution.
+
+378
+00:21:32,500 --> 00:21:35,878
+Cette pièce… m'a sauvé.
+
+379
+00:21:36,671 --> 00:21:39,756
+- Tu m'as sauvé.
+- Ouah.
+
+380
+00:21:39,757 --> 00:21:42,760
+- Merci…
+- Non. Merci à toi.
+
+381
+00:21:43,845 --> 00:21:45,054
+Grande nouvelle.
+
+382
+00:21:46,180 --> 00:21:50,392
+On va à Broadway. Oui !
+Fini les conneries insipides des studios.
+
+383
+00:21:50,393 --> 00:21:52,519
+Je serai l'artiste dont je rêve…
+
+384
+00:21:52,520 --> 00:21:56,149
+Tu ne le réalises pas,
+mais tu seras une putain de star.
+
+385
+00:21:56,733 --> 00:21:59,109
+Lâche ce boulot régulier,
+car toi et moi,
+
+386
+00:21:59,110 --> 00:22:03,530
+on va sauver le monde…
+grâce à notre talent.
+
+387
+00:22:03,531 --> 00:22:06,284
+Mince ! Vous ne savez pas
+combien ça me touche.
+
+388
+00:22:08,494 --> 00:22:09,454
+Je t'aime, petit.
+
+389
+00:22:12,123 --> 00:22:14,374
+Échauffe-toi la voix.
+
+390
+00:22:14,375 --> 00:22:16,543
+- Oui.
+- Je vais poser une pêche.
+
+391
+00:22:16,544 --> 00:22:17,545
+D'accord.
+
+392
+00:22:23,009 --> 00:22:24,761
+Enfoiré de Tony Gilroy.
+
+393
+00:22:33,352 --> 00:22:36,355
+Bon sang ! Sortez-moi ça ! Putain !
+
+394
+00:22:37,356 --> 00:22:38,316
+Adam ?
+
+395
+00:22:41,235 --> 00:22:43,696
+- Bordel de merde !
+- Sors-moi ça !
+
+396
+00:22:51,871 --> 00:22:52,914
+Approche.
+
+397
+00:22:55,666 --> 00:22:56,584
+Plus près.
+
+398
+00:23:01,380 --> 00:23:03,674
+J'ai trop mal au cul.
+
+399
+00:23:24,278 --> 00:23:27,115
+VACCINÉS-NON VACCINÉS : LA SCIENCE PARLE
+
+400
+00:23:28,407 --> 00:23:29,491
+Salut, mec.
+
+401
+00:23:29,492 --> 00:23:32,537
+Épargne-moi tes « salut, mec ».
+T'es taré ou quoi ?
+
+402
+00:23:33,871 --> 00:23:35,580
+Non. Pourquoi ? Qu'y a-t-il ?
+
+403
+00:23:35,581 --> 00:23:39,584
+Je te traite de bouffeur de moule
+et t'encules Adam Bourke à mort ?
+
+404
+00:23:39,585 --> 00:23:42,129
+Un truc grave s'est produit
+en répétition ?
+
+405
+00:23:42,130 --> 00:23:43,839
+Ce qui n'est pas ton job.
+
+406
+00:23:43,840 --> 00:23:46,883
+Le producteur nous lâche.
+La production s'arrête.
+
+407
+00:23:46,884 --> 00:23:48,969
+Il a eu ce qu'il mérite.
+
+408
+00:23:48,970 --> 00:23:51,138
+L'enfoiré a pas utilisé mes impros.
+
+409
+00:23:51,139 --> 00:23:53,056
+Il croyait en moi, connard.
+
+410
+00:23:53,057 --> 00:23:55,893
+Tout ça parce que
+je t'ai éclipsé avec Oh Father ?
+
+411
+00:23:57,770 --> 00:23:59,479
+Bon, je vais t'expliquer.
+
+412
+00:23:59,480 --> 00:24:03,109
+Tu vas faire ce que je te dis,
+quand je te le dis.
+
+413
+00:24:03,693 --> 00:24:06,695
+Ou je parle au Protecteur
+de ta pièce de pédale,
+
+414
+00:24:06,696 --> 00:24:08,738
+qui pose un conflit d'intérêt
+
+415
+00:24:08,739 --> 00:24:11,951
+vu qu'il a proscrit
+le Fonds national pour les arts.
+
+416
+00:24:14,495 --> 00:24:15,872
+Tu n'as rien à dire ?
+
+417
+00:24:16,622 --> 00:24:17,498
+Chouette.
+
+418
+00:24:18,624 --> 00:24:21,043
+Tu maîtrises la technique de Meisner.
+
+419
+00:24:27,550 --> 00:24:34,182
+Salut, mon grand. Brave garçon.
+Brave garçon. Salut !
+
+420
+00:24:37,643 --> 00:24:43,273
+Tu veux me culbuter ? Tu veux
+me culbuter comme un brave garçon ?
+
+421
+00:24:43,274 --> 00:24:46,151
+<i>… que les Américains sont
+le peuple élu de Dieu.</i>
+
+422
+00:24:46,152 --> 00:24:49,779
+<i>Ne devrait-on pas avoir
+une église pour Américains…</i>
+
+423
+00:24:49,780 --> 00:24:52,115
+TERREUR
+
+424
+00:24:52,116 --> 00:24:56,078
+<i>… fondée par le plus grand Américain…</i>
+
+425
+00:24:59,749 --> 00:25:02,167
+- Attends.
+- Tu fais quoi ?
+
+426
+00:25:02,168 --> 00:25:04,586
+Le Français cuit mon steak
+au mieux à point.
+
+427
+00:25:04,587 --> 00:25:06,504
+Je l'aime calciné avec du ketchup.
+
+428
+00:25:06,505 --> 00:25:08,256
+Tu n'as qu'à lui dire.
+
+429
+00:25:08,257 --> 00:25:09,675
+Je l'ai fait.
+
+430
+00:25:10,635 --> 00:25:15,431
+C'est juste que chacun de nous
+aime son steak… à sa façon.
+
+431
+00:25:18,392 --> 00:25:22,562
+Bon Dieu. Est-ce que
+Butcher a déjà lavé ce machin ?
+
+432
+00:25:22,563 --> 00:25:26,358
+Recouvert de sperme de chien,
+on dirait un donut glacé au foutre.
+
+433
+00:25:26,359 --> 00:25:29,110
+Un foutrenut ? J'ai inventé un mot ?
+
+434
+00:25:29,111 --> 00:25:31,738
+Je vais nous rendre service
+à tous et le laver.
+
+435
+00:25:31,739 --> 00:25:36,326
+Terreur, ton petit copain va
+se racheter une virginité.
+
+436
+00:25:36,327 --> 00:25:37,286
+Brave garçon.
+
+437
+00:25:56,472 --> 00:25:59,557
+C'est quoi ?
+Tu te fabriques enfin un robot sexuel ?
+
+438
+00:25:59,558 --> 00:26:01,686
+Un projet du Français et moi.
+
+439
+00:26:02,770 --> 00:26:05,063
+Préparation et organisation, mon fils.
+
+440
+00:26:05,064 --> 00:26:06,564
+Pas mes oignons. Pigé.
+
+441
+00:26:06,565 --> 00:26:08,233
+C'est bien ça.
+
+442
+00:26:08,234 --> 00:26:10,568
+- Du nouveau sur Bombsight ?
+- Que dalle.
+
+443
+00:26:10,569 --> 00:26:13,780
+Un enculé invincible qui vole ?
+C'est pas sorcier.
+
+444
+00:26:13,781 --> 00:26:16,825
+Si c'est si facile, t'as qu'à le trouver.
+
+445
+00:26:16,826 --> 00:26:19,494
+J'ai enchaîné impasse sur impasse.
+
+446
+00:26:19,495 --> 00:26:20,662
+Et la Légende ?
+
+447
+00:26:20,663 --> 00:26:22,956
+- Ce salopard sait tout.
+- Insaisissable.
+
+448
+00:26:22,957 --> 00:26:25,918
+Normal, avec tout ce qu'il a sur Vought.
+
+449
+00:26:27,586 --> 00:26:29,754
+Merde. Attends.
+
+450
+00:26:29,755 --> 00:26:31,131
+Hé ! Terreur, non !
+
+451
+00:26:31,132 --> 00:26:32,757
+Arrête ! Non, Terreur.
+
+452
+00:26:32,758 --> 00:26:34,385
+- Vilain chien.
+- Hé, hé.
+
+453
+00:26:35,136 --> 00:26:36,761
+Pas de chocolat pour toi.
+
+454
+00:26:36,762 --> 00:26:38,264
+Trouve-toi ton chocolat.
+
+455
+00:26:44,645 --> 00:26:47,022
+Quoi ? Moins de trois secondes au sol.
+
+456
+00:26:47,023 --> 00:26:49,649
+Bordel. Jamais j'aurais cru
+voir ça un jour.
+
+457
+00:26:49,650 --> 00:26:51,609
+Y a même un poil pubien dessus.
+
+458
+00:26:51,610 --> 00:26:53,404
+Et c'est bon.
+
+459
+00:26:56,991 --> 00:26:58,409
+Tu sais le plus drôle ?
+
+460
+00:26:59,285 --> 00:27:02,538
+On est dans une situation
+pourrie jusqu'à l'os,
+
+461
+00:27:03,122 --> 00:27:06,791
+mais j'ai jamais aussi bien dormi
+ou chié de toute ma vie.
+
+462
+00:27:06,792 --> 00:27:09,294
+- Qu'est-ce qui a changé ?
+- Comme toi,
+
+463
+00:27:09,295 --> 00:27:12,715
+j'ai enfin réalisé que je suis déjà mort.
+
+464
+00:27:14,133 --> 00:27:18,303
+Et en renonçant au stress
+du besoin de rester en vie,
+
+465
+00:27:18,304 --> 00:27:21,724
+tout est devenu plus facile.
+
+466
+00:27:22,308 --> 00:27:25,477
+J'ai passé ma vie à traquer Petit Soldat
+
+467
+00:27:25,478 --> 00:27:27,270
+pour ce qu'il a fait à ma famille.
+
+468
+00:27:27,271 --> 00:27:32,234
+Mais lui est immortel ?
+Lui est immunisé au virus ?
+
+469
+00:27:33,694 --> 00:27:35,780
+L'univers se fout de ma gueule !
+
+470
+00:27:36,447 --> 00:27:41,326
+Alors, dis-moi, Butcher,
+pourquoi je devrais garder espoir ?
+
+471
+00:27:41,327 --> 00:27:45,830
+Tu gardes espoir pour Monique.
+Pour Janine.
+
+472
+00:27:45,831 --> 00:27:47,332
+Elles vont mieux sans moi.
+
+473
+00:27:47,333 --> 00:27:50,043
+Comment un mec intelligent
+peut être si bête ?
+
+474
+00:27:50,044 --> 00:27:51,461
+C'est la vérité.
+
+475
+00:27:51,462 --> 00:27:54,215
+Et je suis mieux sans elles.
+
+476
+00:27:54,799 --> 00:27:58,134
+Car si je pensais
+qu'il y avait la moindre chance
+
+477
+00:27:58,135 --> 00:27:59,970
+que je puisse les revoir,
+
+478
+00:28:02,264 --> 00:28:07,603
+alors, j'aurais trop peur de faire
+ce que toi et moi devons faire.
+
+479
+00:28:30,835 --> 00:28:33,086
+Tu te demandes ce que je fais ?
+
+480
+00:28:33,087 --> 00:28:39,050
+Tout d'abord, j'ai fait
+la noix d'entrecôte parfaite pour Kimiko.
+
+481
+00:28:39,051 --> 00:28:42,137
+Tu sais, elle adore mon steak.
+
+482
+00:28:42,138 --> 00:28:48,185
+Et comme dessert, mon soufflé
+au chocolat. Il est légendaire.
+
+483
+00:28:55,568 --> 00:28:59,237
+Elle veut un chien comme toi,
+
+484
+00:28:59,238 --> 00:29:02,825
+pour faire quoi ?
+Que fais-tu, au juste ?
+
+485
+00:29:03,492 --> 00:29:05,995
+Tu manges, tu dors ? Tu vas chercher.
+
+486
+00:29:07,872 --> 00:29:13,626
+Je jette la balle, tu la rapportes.
+Je jette la balle, tu la rapportes.
+
+487
+00:29:13,627 --> 00:29:15,713
+Un cauchemar de futilités.
+
+488
+00:29:16,213 --> 00:29:18,048
+Je ferais quoi avec un chien ?
+
+489
+00:29:18,674 --> 00:29:23,554
+J'ai tué toutes mes plantes.
+Je te tuerais aussi, c'est sûr.
+
+490
+00:29:28,434 --> 00:29:30,311
+Elle mérite la paix.
+
+491
+00:29:32,521 --> 00:29:36,192
+Une vie normale, mais moi…
+
+492
+00:29:41,363 --> 00:29:43,532
+je ne sais pas
+comment lui offrir ça.
+
+493
+00:29:47,036 --> 00:29:48,370
+Ni même
+si je pourrais.
+
+494
+00:30:08,140 --> 00:30:11,185
+Faut que je prenne l'air.
+Tu viens ? On sort ?
+
+495
+00:30:11,769 --> 00:30:13,771
+Non ? D'accord.
+
+496
+00:30:19,318 --> 00:30:22,070
+- Si toi et la Crème croyez…
+- Bordel, Hughie.
+
+497
+00:30:22,071 --> 00:30:25,282
+Lâche-moi les baskets avec le V1.
+Tu me prends la tête.
+
+498
+00:30:26,408 --> 00:30:30,370
+Hé, Terreur, arrête ça. Allez.
+
+499
+00:30:30,371 --> 00:30:32,497
+Bon, écoute, si on le trouve,
+
+500
+00:30:32,498 --> 00:30:35,041
+on n'en fera pas
+un putain de vaccin, vu ?
+
+501
+00:30:35,042 --> 00:30:36,876
+C'est pas le ministère de la Santé.
+
+502
+00:30:36,877 --> 00:30:40,046
+On le cramera
+avant que le Protecteur s'en empare.
+
+503
+00:30:40,047 --> 00:30:42,048
+Tu veux te suicider,
+libre à toi.
+
+504
+00:30:42,049 --> 00:30:43,591
+Mais tu décides pas pour nous.
+
+505
+00:30:43,592 --> 00:30:46,886
+J'ai raison.
+J'ai toujours eu raison, putain.
+
+506
+00:30:46,887 --> 00:30:49,138
+Je vous dis depuis le début
+
+507
+00:30:49,139 --> 00:30:50,640
+que c'est l'apocalypse.
+
+508
+00:30:50,641 --> 00:30:52,892
+Et devine quoi ? C'est l'apocalypse.
+
+509
+00:30:52,893 --> 00:30:56,563
+- T'as pas arrangé les choses.
+- Me sors pas cette connerie.
+
+510
+00:30:56,564 --> 00:31:00,024
+Le Protecteur se prend
+pour un dieu à la con.
+
+511
+00:31:00,025 --> 00:31:02,777
+Une fois immortel,
+comme un dieu,
+
+512
+00:31:02,778 --> 00:31:05,196
+il tuera des millions de gens.
+
+513
+00:31:05,197 --> 00:31:09,200
+Et tu es prêt à prendre un risque pareil
+
+514
+00:31:09,201 --> 00:31:11,828
+pour pouvoir vivre en cavale avec ta nana
+
+515
+00:31:11,829 --> 00:31:15,249
+en sachant que t'aurais pu
+y mettre un terme.
+
+516
+00:31:17,459 --> 00:31:19,169
+Tu pourras vivre avec ça ?
+
+517
+00:31:21,589 --> 00:31:22,923
+Et si c'était Becca ?
+
+518
+00:31:24,883 --> 00:31:26,468
+Tu la laisserais mourir ?
+
+519
+00:31:32,474 --> 00:31:33,892
+Je l'ai laissée mourir.
+
+520
+00:31:35,102 --> 00:31:40,773
+Écoute, je sais que la priorité,
+c'est le Protecteur. Je le sais.
+
+521
+00:31:40,774 --> 00:31:43,986
+Je demande simplement qu'on essaie.
+
+522
+00:31:45,654 --> 00:31:47,573
+Annie et Kimiko méritent
+au moins ça.
+
+523
+00:31:50,659 --> 00:31:54,746
+Hé, Terreur ! Non ! Sors de là.
+
+524
+00:31:54,747 --> 00:31:56,664
+Merde, c'est du chocolat ?
+
+525
+00:31:56,665 --> 00:31:58,249
+C'est mauvais pour les chiens.
+
+526
+00:31:58,250 --> 00:32:00,168
+À son âge, c'est fatal.
+
+527
+00:32:00,169 --> 00:32:03,296
+Le Français, espèce d'enculé !
+Apporte de l'eau oxygénée.
+
+528
+00:32:03,297 --> 00:32:05,840
+On en a dans la trousse de secours.
+
+529
+00:32:05,841 --> 00:32:07,925
+- Quoi ?
+- T'as empoisonné mon clebs !
+
+530
+00:32:07,926 --> 00:32:10,720
+Qu'y a-t-il ?
+
+531
+00:32:10,721 --> 00:32:12,805
+- Faut du charbon.
+- Appelons un véto.
+
+532
+00:32:12,806 --> 00:32:14,140
+Il te dira pareil.
+
+533
+00:32:14,141 --> 00:32:15,683
+C'est bon. Écartez-vous.
+
+534
+00:32:15,684 --> 00:32:17,352
+Je tiens sa gueule, verse.
+
+535
+00:32:17,353 --> 00:32:20,063
+- Entendu.
+- À trois. Un, deux, trois.
+
+536
+00:32:20,064 --> 00:32:22,983
+Désolé, mon vieux. Voilà.
+
+537
+00:32:24,193 --> 00:32:25,569
+Là… tout va bien.
+
+538
+00:32:29,490 --> 00:32:31,699
+Voilà. Brave garçon.
+
+539
+00:32:31,700 --> 00:32:33,452
+Ça va aller. Tout ira bien.
+
+540
+00:32:35,287 --> 00:32:36,455
+Bordel de merde.
+
+541
+00:32:41,085 --> 00:32:44,797
+Tu veux de la dinde ?
+
+542
+00:32:45,381 --> 00:32:51,011
+Mais d'abord, tu dois me baiser.
+Ensuite, je te donnerai la dinde.
+
+543
+00:32:56,225 --> 00:33:00,479
+Hé ! Te voilà.
+
+544
+00:33:01,355 --> 00:33:05,234
+Tu faisais un rêve, c'est ça ?
+C'était un beau rêve ?
+
+545
+00:33:08,195 --> 00:33:11,031
+- Comment va-t-il ?
+- Il va bien.
+
+546
+00:33:12,574 --> 00:33:13,992
+Merci pour…
+
+547
+00:33:14,618 --> 00:33:16,787
+Oui. T'inquiète.
+
+548
+00:33:27,631 --> 00:33:30,092
+Hé, Hughie !
+
+549
+00:33:33,137 --> 00:33:34,304
+Écoute…
+
+550
+00:33:35,639 --> 00:33:40,394
+si on dégote du V1
+et qu'il ne nous défonce pas la gueule,
+
+551
+00:33:42,396 --> 00:33:43,939
+tu pourras en avoir.
+
+552
+00:33:46,316 --> 00:33:49,653
+Pour Annie et… et Kimiko.
+
+553
+00:33:50,237 --> 00:33:51,488
+Et toi ?
+
+554
+00:33:54,032 --> 00:33:56,951
+Mais dès que le Français
+aura fait son travail,
+
+555
+00:33:56,952 --> 00:33:58,996
+on utilisera le virus. Prêt ou pas.
+
+556
+00:34:07,629 --> 00:34:08,630
+Oui.
+
+557
+00:34:13,010 --> 00:34:14,011
+Tu mates quoi ?
+
+558
+00:34:16,221 --> 00:34:17,222
+Rien.
+
+559
+00:34:22,019 --> 00:34:25,939
+Quant à toi, ne me refais
+jamais ça, c'est compris ?
+
+560
+00:34:26,732 --> 00:34:27,900
+Brave garçon.
+
+561
+00:34:28,817 --> 00:34:33,821
+J'ai chopé blondinette qui tentait
+de laver à 90 °C ta peluche à palucher.
+
+562
+00:34:33,822 --> 00:34:35,823
+Mais tu adores
+les petits morceaux.
+
+563
+00:34:35,824 --> 00:34:39,495
+Oh, oui. Je sais
+que tu adores les petits morceaux.
+
+564
+00:34:51,882 --> 00:34:56,719
+Vous réalisez qu'un bouleversement
+religieux aussi soudain
+
+565
+00:34:56,720 --> 00:34:58,888
+va sûrement causer
+des remous partout ?
+
+566
+00:34:58,889 --> 00:35:00,264
+La police en banlieue,
+
+567
+00:35:00,265 --> 00:35:02,558
+les métropoles, il faudra de l'aide.
+
+568
+00:35:02,559 --> 00:35:04,852
+Rappelez tous les Supers à l'étranger.
+
+569
+00:35:04,853 --> 00:35:07,814
+Nos héros américains doivent
+protéger l'Amérique,
+
+570
+00:35:07,815 --> 00:35:10,107
+pas le Balekistan.
+
+571
+00:35:10,108 --> 00:35:11,276
+Super idée.
+
+572
+00:35:23,121 --> 00:35:24,998
+- Étage ?
+- Analyse criminelle.
+
+573
+00:35:31,129 --> 00:35:33,382
+C'était excitant, pas vrai ?
+
+574
+00:35:34,842 --> 00:35:37,094
+Un avenir radieux nous attend.
+
+575
+00:35:38,053 --> 00:35:39,638
+Un taillage
+de pipes général.
+
+576
+00:35:40,889 --> 00:35:44,601
+Et imagine
+quand le Protecteur sera immortel.
+
+577
+00:35:47,521 --> 00:35:49,064
+Tu as trouvé le V1 ?
+
+578
+00:35:51,608 --> 00:35:52,442
+Non.
+
+579
+00:35:53,193 --> 00:35:55,987
+Le Protecteur n'a rien tiré
+de Stan Edgar ?
+
+580
+00:35:55,988 --> 00:35:58,907
+Non, mais je l'ai pas encore cuisiné.
+
+581
+00:36:09,668 --> 00:36:12,546
+Bon Dieu, laisse-moi un peu d'air, Garth.
+
+582
+00:36:14,381 --> 00:36:17,550
+Tous ces agents,
+ça doit être dur pour une scato.
+
+583
+00:36:17,551 --> 00:36:19,093
+Tu réalises que je bosse ?
+
+584
+00:36:19,094 --> 00:36:23,556
+J'étais à ça de convaincre la FCC
+de n'autoriser que VNN à diffuser.
+
+585
+00:36:23,557 --> 00:36:26,560
+Le Protecteur priorise ça.
+
+586
+00:36:28,353 --> 00:36:30,313
+Quoi encore ?
+
+587
+00:36:30,314 --> 00:36:31,939
+Le Président et moi approuvons.
+
+588
+00:36:31,940 --> 00:36:34,191
+On a besoin de nos Supers ici.
+
+589
+00:36:34,192 --> 00:36:35,443
+<i>Sale faux derche.</i>
+
+590
+00:36:35,444 --> 00:36:38,487
+Vous avez été envahis par votre faute.
+
+591
+00:36:38,488 --> 00:36:40,615
+Autant porter une minijupe.
+
+592
+00:36:40,616 --> 00:36:43,201
+Ces Ukrainiens sont d'une vulgarité.
+
+593
+00:36:44,202 --> 00:36:47,038
+N'oublie pas, tu œuvres pour le Seigneur.
+
+594
+00:36:47,039 --> 00:36:49,248
+L'action Vought plonge.
+
+595
+00:36:49,249 --> 00:36:53,044
+Les marchés internationaux sont
+en chute libre, et tu t'en fiches ?
+
+596
+00:36:53,045 --> 00:36:56,632
+Mon avis importe peu.
+C'est ce qu'il veut qui compte.
+
+597
+00:36:58,216 --> 00:36:59,885
+Toujours ce qu'il veut.
+
+598
+00:37:05,641 --> 00:37:06,642
+Un verre ?
+
+599
+00:37:07,184 --> 00:37:09,477
+Au sommet climatique à Reykjavík,
+
+600
+00:37:09,478 --> 00:37:13,481
+le chancelier suisse veut qu'on fasse
+la course avec nos Gulfstream.
+
+601
+00:37:13,482 --> 00:37:18,904
+La quantité de CO2 qu'on a balancée ?
+Le lendemain, l'air était pourri. LOL.
+
+602
+00:37:22,658 --> 00:37:25,034
+Alors, tu veux quoi, Sage ?
+
+603
+00:37:25,035 --> 00:37:26,911
+Qui te dit ça ?
+
+604
+00:37:26,912 --> 00:37:29,956
+Tu m'as pas appelée
+« le symbole de l'avortement ».
+
+605
+00:37:29,957 --> 00:37:32,167
+À dire vrai,
+je n'ai pas besoin de toi.
+
+606
+00:37:33,460 --> 00:37:35,795
+Tu sais ce que fait le Protecteur.
+
+607
+00:37:35,796 --> 00:37:38,756
+- Il veut le V1.
+- Attends. Quoi ?
+
+608
+00:37:38,757 --> 00:37:41,467
+- S'il s'en empare…
+- Il sera éternel.
+
+609
+00:37:41,468 --> 00:37:45,137
+C'est quoi, le V1 ? Et comment ça,
+le Protecteur sera éternel ?
+
+610
+00:37:45,138 --> 00:37:47,640
+J'ai fait le nécessaire
+pour l'en empêcher.
+
+611
+00:37:47,641 --> 00:37:49,935
+Tu sais ça et pas moi ?
+
+612
+00:37:50,602 --> 00:37:52,020
+Vous avez parlé sans moi ?
+
+613
+00:37:53,146 --> 00:37:56,148
+Le Protecteur est transparent,
+Petit Soldat par contre…
+
+614
+00:37:56,149 --> 00:37:57,525
+Lis dans ses pensées.
+
+615
+00:37:57,526 --> 00:38:00,861
+Vois ce qu'il sait,
+ce qu'ils préparent, et surtout,
+
+616
+00:38:00,862 --> 00:38:03,615
+s'il commence
+à apprécier son merdeux sadique.
+
+617
+00:38:05,033 --> 00:38:06,243
+D'accord.
+
+618
+00:38:06,868 --> 00:38:10,413
+De la merde. Je refuse
+qu'on complote contre le Protecteur.
+
+619
+00:38:10,414 --> 00:38:13,458
+La citation d'Aung San Suu Kyi
+est tatouée sur notre cul.
+
+620
+00:38:14,751 --> 00:38:16,293
+« La seule prison,
+c'est la peur. »
+
+621
+00:38:16,294 --> 00:38:18,963
+- La seule prison, c'est la prison.
+- Ashley…
+
+622
+00:38:18,964 --> 00:38:22,091
+Il t'arrivera quoi si je meurs ?
+
+623
+00:38:22,092 --> 00:38:23,676
+Je refuse
+de risquer ma peau,
+
+624
+00:38:23,677 --> 00:38:26,304
+car un furoncle géant
+réfléchit à ma place !
+
+625
+00:38:27,347 --> 00:38:31,017
+- D'accord. Mais reste.
+- Pour continuer à me manipuler ?
+
+626
+00:38:31,018 --> 00:38:33,477
+Tu m'as donné ta réponse.
+Je t'ai entendue.
+
+627
+00:38:33,478 --> 00:38:35,772
+Je ne veux pas boire seule.
+
+628
+00:38:39,151 --> 00:38:41,027
+J'ai la dalle. T'as la dalle ?
+
+629
+00:38:41,028 --> 00:38:43,487
+Je tuerais pour une chalupa.
+
+630
+00:38:43,488 --> 00:38:45,449
+Et moi, pour un gros zob juteux.
+
+631
+00:38:45,574 --> 00:38:48,367
+Appelons Gavin.
+Il en a une énorme !
+
+632
+00:38:48,368 --> 00:38:50,286
+Et tout le jus qu'il expulse ?
+
+633
+00:38:50,287 --> 00:38:51,579
+Il a failli nous noyer.
+
+634
+00:38:51,580 --> 00:38:54,373
+On n'appellera pas
+mon mec du lycée pour baiser.
+
+635
+00:38:54,374 --> 00:38:56,709
+Mais il était mignon.
+Et maman l'adorait.
+
+636
+00:38:56,710 --> 00:38:58,794
+Maman est morte,
+son avis, on s'en fout.
+
+637
+00:38:58,795 --> 00:39:00,922
+- Comme du tien.
+- Comment ?
+
+638
+00:39:01,715 --> 00:39:02,549
+Cancer.
+
+639
+00:39:03,133 --> 00:39:04,301
+Ma grand-mère aussi.
+
+640
+00:39:04,926 --> 00:39:07,471
+Comment était ta mère ?
+
+641
+00:39:08,513 --> 00:39:10,347
+Petite.
+
+642
+00:39:10,348 --> 00:39:11,349
+Et terrifiante.
+
+643
+00:39:12,142 --> 00:39:15,019
+Une salope, Harper Hewitt,
+se moquait de mon nez.
+
+644
+00:39:15,020 --> 00:39:19,940
+Ma mère a dit à M. Hewitt
+que sa femme se tapait le livreur d'UPS,
+
+645
+00:39:19,941 --> 00:39:21,692
+ce qui était vrai.
+
+646
+00:39:21,693 --> 00:39:24,613
+C'était maman,
+une bombe A à un combat au couteau.
+
+647
+00:39:28,033 --> 00:39:31,495
+Ils ont déménagé,
+ensuite, l'école a été facile.
+
+648
+00:39:32,079 --> 00:39:36,290
+Mes parents m'ont injecté du V
+pour que je sois leur vache à lait.
+
+649
+00:39:36,291 --> 00:39:38,502
+J'ai hérité d'une super intelligence,
+
+650
+00:39:39,419 --> 00:39:40,836
+ça pouvait pas être pire.
+
+651
+00:39:40,837 --> 00:39:43,214
+Si, savoir ce qu'on pense de toi.
+
+652
+00:39:43,215 --> 00:39:48,052
+Crois-moi. La chose
+que les gens détestent le plus, c'est
+
+653
+00:39:48,053 --> 00:39:49,178
+de passer pour bête.
+
+654
+00:39:49,179 --> 00:39:52,431
+Quand une gamine de trois ans
+corrige leur grammaire
+
+655
+00:39:52,432 --> 00:39:57,103
+ou leur dit que la boutique de yaourt
+dont ils rêvent sera un échec,
+
+656
+00:39:57,104 --> 00:39:58,938
+ils te haïssent.
+
+657
+00:39:58,939 --> 00:40:02,025
+Comme mes parents
+qui m'ont laissée chez ma grand-mère.
+
+658
+00:40:02,609 --> 00:40:04,110
+Mais grand-mère…
+
+659
+00:40:04,111 --> 00:40:07,239
+Elle seule a vu cela comme un don.
+
+660
+00:40:08,365 --> 00:40:11,325
+Je lui citais Othello dans le texte,
+
+661
+00:40:11,326 --> 00:40:16,498
+et… elle applaudissait
+et riait de son gros rire.
+
+662
+00:40:19,459 --> 00:40:21,920
+Je reste vénère qu'elle soit partie.
+
+663
+00:40:23,964 --> 00:40:26,674
+Moi, je voulais ressembler à ma mère.
+
+664
+00:40:26,675 --> 00:40:31,470
+Forte, pugnace à mort.
+Elle ne se laissait jamais emmerder.
+
+665
+00:40:31,471 --> 00:40:32,806
+C'est encore possible.
+
+666
+00:40:34,391 --> 00:40:35,725
+Si tu m'aides.
+
+667
+00:40:38,562 --> 00:40:41,689
+Va chier. Depuis le début,
+tu savais pour ma mère.
+
+668
+00:40:41,690 --> 00:40:43,858
+Tu m'en as fait parler
+pour m'amadouer.
+
+669
+00:40:43,859 --> 00:40:47,111
+- Ça a marché ?
+- Non ! J'ai du mal avec toi pour ça.
+
+670
+00:40:47,112 --> 00:40:49,363
+Tu as fait avancer ton plan
+toute l'année.
+
+671
+00:40:49,364 --> 00:40:53,159
+Comment me fier à toi si je suis
+qu'un pion dans ton jeu d'échecs ?
+
+672
+00:40:53,160 --> 00:40:54,119
+D'accord.
+
+673
+00:40:55,620 --> 00:40:57,289
+Si je te le dis,
+tu m'aides ?
+
+674
+00:40:58,456 --> 00:41:00,207
+J'y réfléchirai sérieusement.
+
+675
+00:41:00,208 --> 00:41:03,712
+Aider le Protecteur à contrôler
+le pays est la phase un.
+
+676
+00:41:04,421 --> 00:41:07,131
+C'est le début.
+La phase deux, c'est la fin.
+
+677
+00:41:07,132 --> 00:41:08,215
+La fin de quoi ?
+
+678
+00:41:08,216 --> 00:41:09,259
+Du monde.
+
+679
+00:41:10,468 --> 00:41:12,928
+Une fois ce virus
+tueur de Supers diffusé.
+
+680
+00:41:12,929 --> 00:41:14,346
+Tu veux le diffuser ?
+
+681
+00:41:14,347 --> 00:41:15,682
+Tu m'étonnes.
+
+682
+00:41:16,766 --> 00:41:21,770
+Quand les Supers verront que c'est l'œuvre
+des humains, l'enfer se déchaînera.
+
+683
+00:41:21,771 --> 00:41:25,149
+Massacre d'humains,
+massacre de Supers par le virus.
+
+684
+00:41:25,150 --> 00:41:26,775
+La Super Guerre mondiale.
+
+685
+00:41:26,776 --> 00:41:28,152
+Je ne te crois pas.
+
+686
+00:41:28,153 --> 00:41:30,154
+Sur la tête de ma grand-mère.
+
+687
+00:41:30,155 --> 00:41:32,281
+Pourquoi tu voudrais ça ?
+
+688
+00:41:32,282 --> 00:41:36,368
+J'y assisterai dans mon bunker douillet
+près de Colorado Springs.
+
+689
+00:41:36,369 --> 00:41:40,999
+Et quand ce sera fini, je pourrai lire
+tous les jours que Dieu fait.
+
+690
+00:41:41,708 --> 00:41:43,627
+Plus personne ne m'embêtera.
+
+691
+00:41:44,461 --> 00:41:47,172
+La paix et le calme pour l'éternité.
+
+692
+00:41:49,507 --> 00:41:51,509
+Le Protecteur ne peut pas survivre.
+
+693
+00:41:52,219 --> 00:41:55,096
+Cet enculé en manque d'affection
+me lâcherait pas.
+
+694
+00:41:55,972 --> 00:41:57,473
+C'est contre-productif.
+
+695
+00:41:57,474 --> 00:42:01,061
+Ne t'en fais pas.
+Je t'invite dans mon bunker.
+
+696
+00:42:02,020 --> 00:42:03,021
+Toi aussi, Ashley.
+
+697
+00:42:06,316 --> 00:42:08,068
+Putain.
+
+698
+00:42:10,528 --> 00:42:13,489
+- Tu veux des genouillères ?
+- Pardon ?
+
+699
+00:42:13,490 --> 00:42:16,201
+On dirait que
+tu veux me pomper le dard.
+
+700
+00:42:18,245 --> 00:42:20,621
+Alors, tu veux des genouillères ?
+
+701
+00:42:20,622 --> 00:42:23,040
+- Je…
+- Vas-y mollo avec lui.
+
+702
+00:42:23,041 --> 00:42:25,335
+- Il m'a amené Stan Edgar.
+- Merci.
+
+703
+00:42:26,002 --> 00:42:27,294
+Vous pouvez y aller.
+
+704
+00:42:27,295 --> 00:42:29,047
+PETIT SOLDAT
+
+705
+00:42:37,973 --> 00:42:39,723
+T'as un pet de travers ?
+
+706
+00:42:39,724 --> 00:42:41,100
+Je comprends pas.
+
+707
+00:42:41,101 --> 00:42:46,314
+Quand t'es énervé,
+tu pourris la vie de tout le monde.
+
+708
+00:42:47,148 --> 00:42:49,817
+Stan Edgar refuse toujours de répondre ?
+
+709
+00:42:49,818 --> 00:42:51,402
+Je lui ai parlé trois fois.
+
+710
+00:42:51,403 --> 00:42:55,656
+Il dit ignorer où se trouve le V1.
+Son rythme cardiaque ne bouge pas.
+
+711
+00:42:55,657 --> 00:42:57,157
+Je commence à le croire.
+
+712
+00:42:57,158 --> 00:42:59,869
+Cette putain d'anguille
+m'apportait ma coke.
+
+713
+00:43:03,081 --> 00:43:05,542
+Je vais te dire. J'ai une idée.
+
+714
+00:43:08,044 --> 00:43:09,713
+Laisse-moi essayer.
+
+715
+00:43:12,173 --> 00:43:14,717
+- T'as pas confiance ?
+- Tu m'as…
+
+716
+00:43:14,718 --> 00:43:17,219
+enfermé dans une pièce
+avec de l'uranium
+
+717
+00:43:17,220 --> 00:43:19,805
+pour… m'empêcher d'obtenir le V1.
+
+718
+00:43:19,806 --> 00:43:24,561
+Tu peux comprendre mon… hésitation.
+
+719
+00:43:25,145 --> 00:43:28,105
+T'aurais pu me tuer
+à Fort Harmony, mais non.
+
+720
+00:43:28,106 --> 00:43:30,524
+- J'ai peut-être une dette.
+- Ou tu mens.
+
+721
+00:43:30,525 --> 00:43:31,484
+Possible.
+
+722
+00:43:37,449 --> 00:43:41,369
+Accorde-moi une heure.
+Rendez-vous devant la cellule d'Edgar.
+
+723
+00:43:51,004 --> 00:43:56,509
+Mazette ! Comment des héros
+se sont enculés à sec ?
+
+724
+00:43:57,344 --> 00:43:58,927
+Chie pas dans la soupe.
+
+725
+00:43:58,928 --> 00:44:01,013
+Tu fais appel aux renforts.
+
+726
+00:44:01,014 --> 00:44:03,349
+L'enflure qui m'a vendu aux Rouges.
+
+727
+00:44:03,350 --> 00:44:05,726
+Rien de personnel.
+Décision professionnelle.
+
+728
+00:44:05,727 --> 00:44:08,645
+On avait le modèle
+qui allait te remplacer.
+
+729
+00:44:08,646 --> 00:44:12,859
+Même tout petit, le Protecteur était
+plus prometteur que toi.
+
+730
+00:44:13,985 --> 00:44:15,737
+Pour ce que ça a donné.
+
+731
+00:44:16,321 --> 00:44:23,077
+Quand as-tu fait une chose
+vaguement intéressante ou originale ?
+
+732
+00:44:23,078 --> 00:44:27,081
+Mon pouvoir est absolu, Stan.
+
+733
+00:44:27,082 --> 00:44:30,167
+À un point dont personne n'a jamais rêvé.
+
+734
+00:44:30,168 --> 00:44:32,086
+Plus original, tu meurs.
+
+735
+00:44:32,087 --> 00:44:35,422
+Rien que le plus médiocre
+de cette espèce futile
+
+736
+00:44:35,423 --> 00:44:37,299
+n'aurait pu imaginer,
+
+737
+00:44:37,300 --> 00:44:40,427
+s'il avait accès
+à un pouvoir de cette ampleur.
+
+738
+00:44:40,428 --> 00:44:44,181
+Pourquoi suis-je encore en vie ?
+
+739
+00:44:44,182 --> 00:44:46,726
+Car tu es utile, Stan, et j'ai toujours
+
+740
+00:44:47,727 --> 00:44:50,396
+- voulu un animal de compagnie.
+- Possible.
+
+741
+00:44:50,397 --> 00:44:53,732
+Ou ton besoin désespéré
+de figures paternelles
+
+742
+00:44:53,733 --> 00:44:57,903
+t'empêche de te résoudre
+à tuer celles qui te haïssent.
+
+743
+00:44:57,904 --> 00:45:00,782
+Au moins, lui et moi partageons
+ce point en commun.
+
+744
+00:45:01,991 --> 00:45:03,910
+Tu veux mourir, Stan ?
+
+745
+00:45:09,666 --> 00:45:12,961
+Vous risquez d'être en cloque
+à force de vous mater comme ça.
+
+746
+00:45:14,462 --> 00:45:16,004
+Tempe, Arizona.
+
+747
+00:45:16,005 --> 00:45:17,589
+Je suis censé comprendre ?
+
+748
+00:45:17,590 --> 00:45:19,842
+Les intellos
+de l'Analyse criminelle
+
+749
+00:45:19,843 --> 00:45:24,888
+ont pisté ta petite-fille Zoé et son papa.
+
+750
+00:45:24,889 --> 00:45:26,433
+Ils sont à Tempe, Arizona.
+
+751
+00:45:29,394 --> 00:45:33,731
+Alors, où est le V1 ?
+
+752
+00:45:35,275 --> 00:45:38,695
+Je te l'ai dit, je l'ignore.
+
+753
+00:45:44,701 --> 00:45:48,996
+Mais… je sais qui pourrait le savoir.
+
+754
+00:45:48,997 --> 00:45:51,875
+Vous devez aller voir
+Mr. Marathon à L.A.
+
+755
+00:45:53,084 --> 00:45:57,671
+Il s'est toujours intéressé de près
+à l'histoire de Vought.
+
+756
+00:45:57,672 --> 00:46:00,758
+Ça annonce de délicieuses retrouvailles.
+
+757
+00:46:15,482 --> 00:46:18,150
+Protecteur, ça fait… plaisir de te voir.
+
+758
+00:46:18,151 --> 00:46:20,819
+Pourquoi… qu'est-ce qui t'amène ici ?
+
+759
+00:46:20,820 --> 00:46:23,363
+- Détends-toi, on vient parler.
+- Génial.
+
+760
+00:46:23,364 --> 00:46:25,824
+Et Petit Soldat, je suis un grand fan.
+
+761
+00:46:25,825 --> 00:46:28,244
+Je portais ton slip
+quand j'ai été dépucelé.
+
+762
+00:46:28,870 --> 00:46:31,705
+Sympa. Tu faisais partie des Sept ?
+
+763
+00:46:31,706 --> 00:46:35,250
+Oui. Jusqu'à ce qu'il me fasse
+remplacer par A-Train.
+
+764
+00:46:35,251 --> 00:46:36,127
+Venez voir ça.
+
+765
+00:46:37,295 --> 00:46:39,129
+L'homme le plus rapide du monde
+
+766
+00:46:39,130 --> 00:46:42,257
+qui devient le 2e plus rapide,
+ça le fait plus.
+
+767
+00:46:42,258 --> 00:46:45,762
+Sur une course. Tu ne m'as jamais
+donné de 2e chance.
+
+768
+00:46:47,764 --> 00:46:48,680
+DANS LE VÉLOCE-VERS
+
+769
+00:46:48,681 --> 00:46:49,681
+{\an8}LES ORIGINES
+
+770
+00:46:49,682 --> 00:46:51,099
+Matez-moi ça.
+
+771
+00:46:51,100 --> 00:46:52,309
+CHASSEUR DE VAMPIRE
+
+772
+00:46:52,310 --> 00:46:53,602
+Recette de 35 millions.
+
+773
+00:46:53,603 --> 00:46:56,522
+Un budget de 250 millions.
+C'est pas des films Vought.
+
+774
+00:46:56,523 --> 00:46:57,481
+La différence ?
+
+775
+00:46:57,482 --> 00:46:59,943
+Des films pour Supers sur le déclin.
+
+776
+00:47:00,527 --> 00:47:02,236
+Sony Pictures TV.
+
+777
+00:47:02,237 --> 00:47:05,864
+C'est un vrai studio.
+Et j'ai 50 % de réduc sur leurs télés.
+
+778
+00:47:05,865 --> 00:47:07,074
+LE BOLIDE SURNATUREL
+
+779
+00:47:07,075 --> 00:47:08,992
+On n'est pas dans le VCU,
+
+780
+00:47:08,993 --> 00:47:12,287
+on ne peut pas mentionner Vought
+ni aucun héros Vought.
+
+781
+00:47:12,288 --> 00:47:15,457
+Mais on crée quand même de la magie.
+
+782
+00:47:15,458 --> 00:47:17,751
+Et en prime, je revends en douce.
+
+783
+00:47:17,752 --> 00:47:20,547
+Coke, cachetons, Ozempic.
+Le dealer le plus rapide.
+
+784
+00:47:21,506 --> 00:47:23,466
+Les autres seront ravis
+de vous voir.
+
+785
+00:47:28,888 --> 00:47:33,600
+Vous avez appris ça ? Ils ont arrêté
+Aziz, Macaulay, Joaquin, Kiefer, Meryl.
+
+786
+00:47:33,601 --> 00:47:36,144
+- Et Benedict aussi.
+- Wong ou Cumberbatch ?
+
+787
+00:47:36,145 --> 00:47:37,062
+- Les deux.
+- Merde !
+
+788
+00:47:37,063 --> 00:47:40,315
+C'est quoi, ce bordel, Malchemical ?
+Contrôle les tiens.
+
+789
+00:47:40,316 --> 00:47:43,151
+Je suis un Super
+qui cautionne pas le fascisme.
+
+790
+00:47:43,152 --> 00:47:44,069
+Faut réagir.
+
+791
+00:47:44,070 --> 00:47:45,529
+Mais pourquoi ?
+
+792
+00:47:45,530 --> 00:47:47,447
+- On est des conteurs.
+- Oui.
+
+793
+00:47:47,448 --> 00:47:50,117
+Notre super pouvoir,
+c'est d'inspirer les gens.
+
+794
+00:47:50,118 --> 00:47:51,577
+- Oui.
+- Regarde nos persos.
+
+795
+00:47:51,578 --> 00:47:53,620
+Luke Skywalker, Katniss, Gandhi…
+
+796
+00:47:53,621 --> 00:47:56,540
+Arrête ton char.
+Mark Hamill, Jennifer Lawrence
+
+797
+00:47:56,541 --> 00:48:00,669
+et Sir Ben Kingsley se contentent
+d'encaisser leurs putains de droits.
+
+798
+00:48:00,670 --> 00:48:03,088
+- Ils sont engagés.
+- Écoutez-moi.
+
+799
+00:48:03,089 --> 00:48:06,091
+On va tous poster simultanément
+
+800
+00:48:06,092 --> 00:48:07,175
+sur Instagram.
+
+801
+00:48:07,176 --> 00:48:08,802
+Des carrés noirs.
+
+802
+00:48:08,803 --> 00:48:11,389
+- Black Lives Matter l'a fait.
+- T'as raison.
+
+803
+00:48:11,973 --> 00:48:13,557
+Alors, des carrés bleus,
+
+804
+00:48:13,558 --> 00:48:14,641
+Blue Lives Matter.
+
+805
+00:48:14,642 --> 00:48:15,934
+Je refuse.
+
+806
+00:48:15,935 --> 00:48:19,062
+Toutes les couleurs ont été reprises ?
+
+807
+00:48:19,063 --> 00:48:20,063
+Et le blanc ?
+
+808
+00:48:20,064 --> 00:48:20,982
+Eh bien…
+
+809
+00:48:22,025 --> 00:48:24,985
+Lena Dunham écrira
+un éditorial dans <i>The Atlantic.</i>
+
+810
+00:48:24,986 --> 00:48:26,737
+- Oui.
+- Ça va…
+
+811
+00:48:26,738 --> 00:48:29,573
+Elle écrit bien. Tout le monde l'adore.
+
+812
+00:48:29,574 --> 00:48:30,824
+D'accord, les glands
+
+813
+00:48:30,825 --> 00:48:33,952
+Le plus beau jour de ma vie,
+l'exécution de Bill Hader.
+
+814
+00:48:33,953 --> 00:48:36,663
+Ça fait plus de rôles pour Will Forte.
+
+815
+00:48:36,664 --> 00:48:38,582
+Michael Cera est
+un Stellactiviste ?
+
+816
+00:48:38,583 --> 00:48:39,833
+On veut le même rôle,
+
+817
+00:48:39,834 --> 00:48:41,543
+et s'il pouvait disparaître.
+
+818
+00:48:41,544 --> 00:48:43,754
+Vous êtes potes
+depuis 20 ans, Chris.
+
+819
+00:48:43,755 --> 00:48:45,672
+Oui, mais il me faut ce rôle.
+
+820
+00:48:45,673 --> 00:48:48,133
+Oh, non, non. Salut !
+
+821
+00:48:48,134 --> 00:48:52,304
+Protecteur ! Petit Soldat !
+Moi, c'est Will. Tu te souviens ?
+
+822
+00:48:52,305 --> 00:48:54,682
+C'est moi qui ai dénoncé Channing Tatum.
+
+823
+00:48:57,518 --> 00:49:00,729
+Seth Rogen. On s'était rencontrés…
+avec Black Noir
+
+824
+00:49:00,730 --> 00:49:03,232
+à la première de
+<i>Vengeance silencieuse Reloaded.</i>
+
+825
+00:49:05,401 --> 00:49:08,528
+Je suis fan. Je témoigne
+devant le Congrès
+
+826
+00:49:08,529 --> 00:49:09,988
+contre les Stellactivistes.
+
+827
+00:49:09,989 --> 00:49:12,367
+Attention, spoiler : Post Malone.
+
+828
+00:49:13,284 --> 00:49:15,118
+Cassez-vous, fissa.
+
+829
+00:49:15,119 --> 00:49:16,079
+- Entendu.
+- Oui.
+
+830
+00:49:17,705 --> 00:49:19,332
+On cherche une chose.
+
+831
+00:49:19,916 --> 00:49:21,334
+Que sais-tu du V1 ?
+
+832
+00:49:23,878 --> 00:49:25,046
+Vous tombez bien.
+
+833
+00:49:33,388 --> 00:49:35,138
+Et voilà.
+
+834
+00:49:35,139 --> 00:49:36,474
+OBLIGATION VOUGHT AMERICAN
+
+835
+00:49:38,101 --> 00:49:39,851
+PETIT SOLDAT
+TU PROTESTES TROP !
+
+836
+00:49:39,852 --> 00:49:42,230
+Vought l'a retiré après Kent State U.
+
+837
+00:49:42,980 --> 00:49:45,607
+Le bon vieux temps.
+Comment tu l'as dégoté ?
+
+838
+00:49:45,608 --> 00:49:47,818
+Une vieille sur eBay. Pour 20 $.
+
+839
+00:49:47,819 --> 00:49:50,070
+{\an8}Il vaut bien 500 000 $ aux enchères.
+
+840
+00:49:50,071 --> 00:49:51,322
+{\an8}HUILE D'AMANDES DOUCES
+
+841
+00:49:59,455 --> 00:50:02,833
+Le Dr Vought était un titan,
+un vrai visionnaire.
+
+842
+00:50:02,834 --> 00:50:06,129
+Une pédale avec un accent allemand
+qui suait des mains.
+
+843
+00:50:06,963 --> 00:50:08,589
+Il était complexe.
+
+844
+00:50:16,180 --> 00:50:19,934
+Est-ce que tu as du V1 ou pas ?
+
+845
+00:50:21,394 --> 00:50:26,106
+Non. Mais Bombsight en a. C'est vrai.
+
+846
+00:50:26,107 --> 00:50:28,024
+Cette enflure est en vie ?
+
+847
+00:50:28,025 --> 00:50:30,277
+Oui. C'était mon meilleur client.
+
+848
+00:50:30,278 --> 00:50:31,653
+Qui te dit qu'il en a ?
+
+849
+00:50:31,654 --> 00:50:33,864
+Un soir qu'il était défoncé complet,
+
+850
+00:50:33,865 --> 00:50:35,824
+il m'a dit qu'il en avait.
+
+851
+00:50:35,825 --> 00:50:37,451
+- Où est-il ?
+- On est potes.
+
+852
+00:50:37,452 --> 00:50:41,372
+Restez là, et je l'appelle.
+Il va rappliquer fissa.
+
+853
+00:50:49,505 --> 00:50:51,715
+Je l'ai tirée à Bogotá
+quand tu pissais.
+
+854
+00:50:51,716 --> 00:50:55,386
+Rien que le meilleur
+pour le Petit Soldat.
+
+855
+00:51:00,767 --> 00:51:01,851
+Seth ?
+
+856
+00:51:02,810 --> 00:51:04,519
+Je déteste la beuh.
+
+857
+00:51:04,520 --> 00:51:07,774
+Je prétends aimer ça pour mon image
+et vendre des cendriers.
+
+858
+00:51:10,985 --> 00:51:13,070
+Yo, Protecteur ?
+
+859
+00:51:13,613 --> 00:51:14,988
+Tu veux une taffe ?
+
+860
+00:51:14,989 --> 00:51:17,950
+Mon rêve, c'est de méf avec toi, poto.
+
+861
+00:51:20,953 --> 00:51:22,163
+Me parle pas comme ça.
+
+862
+00:51:23,706 --> 00:51:26,584
+Protecteur, ravi de te revoir.
+
+863
+00:51:30,546 --> 00:51:33,465
+- Je te connais ?
+- On s'est vus six fois.
+
+864
+00:51:33,466 --> 00:51:34,591
+Malchemical.
+
+865
+00:51:34,592 --> 00:51:38,304
+J'émets des gaz mortels.
+La campagne contre les flatulences.
+
+866
+00:51:41,474 --> 00:51:43,392
+Maxi gênance.
+
+867
+00:51:43,976 --> 00:51:46,479
+Le Protecteur est toujours aussi chelou ?
+
+868
+00:51:47,104 --> 00:51:50,857
+- Avant, je peux pas dire, mais oui.
+- Écoute.
+
+869
+00:51:50,858 --> 00:51:54,361
+Une fois, à Les Deux,
+Mischa Barton voulait le pomper.
+
+870
+00:51:54,362 --> 00:51:56,530
+Il a parlé deux heures de Nietzsche,
+
+871
+00:51:56,531 --> 00:51:58,199
+et elle a marché sur sa cape.
+
+872
+00:51:59,200 --> 00:52:00,534
+Putain de cape.
+
+873
+00:52:00,535 --> 00:52:02,160
+On dirait un doudou.
+
+874
+00:52:02,161 --> 00:52:04,831
+Il doit se branler dedans
+vu qu'elle est raide.
+
+875
+00:52:05,623 --> 00:52:06,874
+Répète un peu.
+
+876
+00:52:10,294 --> 00:52:12,213
+T'as pas d'humour ?
+
+877
+00:52:15,174 --> 00:52:16,217
+Répète un peu.
+
+878
+00:52:18,553 --> 00:52:19,719
+Je m'en doutais.
+
+879
+00:52:19,720 --> 00:52:21,680
+Si Bombsight vient pas,
+je file.
+
+880
+00:52:21,681 --> 00:52:23,516
+Non. Il ne va pas tarder, juré.
+
+881
+00:52:27,395 --> 00:52:28,396
+Non, je me tire.
+
+882
+00:52:31,399 --> 00:52:35,652
+- Merde.
+- Au fait… je vous ai entendus.
+
+883
+00:52:35,653 --> 00:52:38,780
+Et sachez que très bientôt,
+
+884
+00:52:38,781 --> 00:52:43,202
+vous paierez vos posts immondes
+et vos mèmes haineux.
+
+885
+00:52:43,786 --> 00:52:45,246
+Surtout les mèmes.
+
+886
+00:52:48,082 --> 00:52:49,374
+Attends, non, non.
+
+887
+00:52:49,375 --> 00:52:51,042
+C'était Kumail et Seth.
+
+888
+00:52:51,043 --> 00:52:52,586
+- Va chier !
+- J'ai refusé !
+
+889
+00:52:52,587 --> 00:52:54,754
+C'était sa putain d'idée.
+
+890
+00:52:54,755 --> 00:52:57,424
+Il te suce la bite
+pour aider sa carrière pourrie.
+
+891
+00:52:57,425 --> 00:52:59,634
+Merde, je les liquiderai pour toi !
+
+892
+00:52:59,635 --> 00:53:01,177
+Tu veux me liquider, ducon ?
+
+893
+00:53:01,178 --> 00:53:02,262
+Je suis baraqué.
+
+894
+00:53:02,263 --> 00:53:04,097
+- Sérieux ?
+- T'empires tout !
+
+895
+00:53:04,098 --> 00:53:05,641
+- Non !
+- Arrêtez tous !
+
+896
+00:53:07,101 --> 00:53:08,686
+Faut arrêter Michael Cera.
+
+897
+00:53:11,188 --> 00:53:12,272
+Protecteur ?
+
+898
+00:53:12,273 --> 00:53:14,150
+- Petite question.
+- Quoi ?
+
+899
+00:53:15,902 --> 00:53:16,903
+Bordel de merde.
+
+900
+00:53:22,950 --> 00:53:24,117
+Tu me remets maintenant ?
+
+901
+00:53:24,118 --> 00:53:26,161
+- Sérieux ?
+- Du calme.
+
+902
+00:53:26,162 --> 00:53:27,996
+On peut se casser ?
+
+903
+00:53:27,997 --> 00:53:29,748
+MacGruber, tout roule.
+
+904
+00:53:29,749 --> 00:53:31,750
+On n'a aucun problème avec toi.
+
+905
+00:53:31,751 --> 00:53:33,335
+Mais j'emmerde cet enculé.
+
+906
+00:53:33,336 --> 00:53:34,794
+Il a bousillé ma vie.
+
+907
+00:53:34,795 --> 00:53:37,464
+Si tu nous aides à l'éliminer,
+on y gagne tous.
+
+908
+00:53:37,465 --> 00:53:40,008
+Et les Sept seront à toi.
+
+909
+00:53:40,009 --> 00:53:42,552
+Et je m'en fiche
+si tu ne me réintègres pas.
+
+910
+00:53:42,553 --> 00:53:44,220
+J'aurai les Sept sans le tuer.
+
+911
+00:53:44,221 --> 00:53:45,305
+Oui, bien sûr.
+
+912
+00:53:45,306 --> 00:53:47,349
+Et les trucs glauques
+de son église ?
+
+913
+00:53:47,350 --> 00:53:49,726
+Ils arrêtent tous les gens cool.
+
+914
+00:53:49,727 --> 00:53:52,604
+- Putes, dealeurs.
+- Ils sont contre le porno.
+
+915
+00:53:52,605 --> 00:53:55,273
+- Et contre l'avortement.
+- Oui.
+
+916
+00:53:55,274 --> 00:53:58,568
+Interdire l'avortement serait
+un souci pour moi.
+
+917
+00:53:58,569 --> 00:53:59,778
+Et pour nous tous.
+
+918
+00:53:59,779 --> 00:54:05,033
+Si on le tue, on n'aura plus
+à craindre les flics… les dieux ou…
+
+919
+00:54:05,034 --> 00:54:06,409
+les tordus asexuels.
+
+920
+00:54:06,410 --> 00:54:09,955
+On pourra baiser à nouveau tranquilles…
+et être géniaux.
+
+921
+00:54:09,956 --> 00:54:13,083
+On sait pour tes méga rafales.
+
+922
+00:54:13,084 --> 00:54:15,043
+J'étais à Hérogasme,
+je l'ai vu.
+
+923
+00:54:15,044 --> 00:54:17,087
+Achève-le. Ôte-lui ses pouvoirs
+
+924
+00:54:17,088 --> 00:54:19,966
+pour qu'on puisse lui exploser la gueule.
+
+925
+00:54:27,431 --> 00:54:29,599
+C'est un putain de tordu asexuel.
+
+926
+00:54:29,600 --> 00:54:30,893
+- Oui.
+- Oui.
+
+927
+00:54:32,019 --> 00:54:34,105
+Même si ça me fait
+mal de l'admettre,
+
+928
+00:54:35,064 --> 00:54:37,984
+c'est mon putain de tordu asexuel.
+
+929
+00:54:40,987 --> 00:54:43,196
+Y a que moi qui défonce mon fils.
+
+930
+00:54:43,197 --> 00:54:44,073
+Quoi ?
+
+931
+00:54:44,949 --> 00:54:46,575
+Pas ce que je voulais dire.
+
+932
+00:54:51,580 --> 00:54:52,581
+Non !
+
+933
+00:54:57,795 --> 00:54:58,963
+- Putain !
+- Merde.
+
+934
+00:55:08,431 --> 00:55:11,434
+Danny Trejo doit rester acteur.
+Ses tacos m'ont flingué.
+
+935
+00:55:12,977 --> 00:55:14,478
+Petit Soldat !
+
+936
+00:55:17,523 --> 00:55:19,149
+<i>Quelle est votre urgence ?</i>
+
+937
+00:55:19,150 --> 00:55:20,608
+Des gens meurent ici.
+
+938
+00:55:20,609 --> 00:55:21,818
+<i>Quelle adresse ?</i>
+
+939
+00:55:21,819 --> 00:55:23,069
+Je la connais pas.
+
+940
+00:55:23,070 --> 00:55:24,237
+Moi non plus.
+
+941
+00:55:24,238 --> 00:55:25,739
+Merde.
+
+942
+00:55:25,740 --> 00:55:27,198
+- Nous tue pas.
+- Ta gueule.
+
+943
+00:55:27,199 --> 00:55:29,701
+Je vais pas vous tuer.
+Mais vous sortir d'ici.
+
+944
+00:55:29,702 --> 00:55:32,329
+Vous devez m'obéir.
+
+945
+00:55:38,085 --> 00:55:39,170
+Filez !
+
+946
+00:55:43,758 --> 00:55:44,717
+Merde !
+
+947
+00:55:54,560 --> 00:55:56,062
+Non !
+
+948
+00:56:03,069 --> 00:56:04,487
+Tu m'as fait quoi ?
+
+949
+00:56:05,154 --> 00:56:06,113
+Seth !
+
+950
+00:56:07,156 --> 00:56:09,741
+Merde ! Hé, hé.
+
+951
+00:56:09,742 --> 00:56:11,786
+- C'est grave ?
+- Eh bien…
+
+952
+00:56:12,369 --> 00:56:13,870
+Je… ne voulais pas.
+
+953
+00:56:13,871 --> 00:56:16,916
+- Je veux pas mourir.
+- Ça va aller.
+
+954
+00:56:17,500 --> 00:56:21,294
+Je penserai à toi
+quand je regarderai <i>American Pickle.</i>
+
+955
+00:56:21,295 --> 00:56:22,254
+Quoi ?
+
+956
+00:57:04,630 --> 00:57:05,547
+Merde !
+
+957
+00:57:05,548 --> 00:57:06,757
+Bombsight a le V1 ?
+
+958
+00:57:07,883 --> 00:57:11,261
+Je vais t'arracher les couilles
+et t'étouffer avec !
+
+959
+00:57:11,262 --> 00:57:13,681
+Des pamplemousses
+dans un tuyau, bon courage.
+
+960
+00:57:15,683 --> 00:57:17,101
+Bombsight a le V1 ?
+
+961
+00:57:20,062 --> 00:57:22,313
+Bon sang ! Oui.
+
+962
+00:57:22,314 --> 00:57:24,691
+C'est la vérité.
+Je te le jure, putain.
+
+963
+00:57:24,692 --> 00:57:26,109
+- Il l'a.
+- Où est-il ?
+
+964
+00:57:26,110 --> 00:57:27,694
+- Je sais pas.
+- Où il est ?
+
+965
+00:57:27,695 --> 00:57:29,654
+Cinq ans
+que je lui ai pas parlé.
+
+966
+00:57:29,655 --> 00:57:31,115
+Je te le jure.
+
+967
+00:57:44,211 --> 00:57:45,337
+Que s'est-il passé ?
+
+968
+00:57:46,005 --> 00:57:46,922
+J'ai tout réglé.
+
+969
+00:57:50,259 --> 00:57:51,093
+Pourquoi ?
+
+970
+00:57:52,595 --> 00:57:56,182
+Parce que je les emmerde,
+voilà tout.
+
+971
+00:57:57,641 --> 00:57:59,767
+Je doute
+que ce minable mente.
+
+972
+00:57:59,768 --> 00:58:02,646
+Bombsight a le V1.
+Faut le trouver.
+
+973
+00:58:04,023 --> 00:58:05,941
+Et aussi…
+
+974
+00:58:08,277 --> 00:58:09,820
+je baise Firecracker.
+
+975
+00:58:11,447 --> 00:58:16,827
+Mais par respect pour toi, c'est… fini.
+
+976
+00:58:18,746 --> 00:58:22,833
+Et ses confidences
+sur l'oreiller sont chiantes.
+
+977
+00:58:24,418 --> 00:58:25,544
+Ses confidences ?
+
+978
+00:58:56,116 --> 00:58:57,076
+Protecteur.
+
+979
+00:59:00,496 --> 00:59:01,580
+Alors, L.A. ?
+
+980
+00:59:04,083 --> 00:59:06,125
+Vous avez vu mon émission ?
+
+981
+00:59:06,126 --> 00:59:09,921
+En effet. Une sacrée émission.
+
+982
+00:59:09,922 --> 00:59:13,092
+- Bravo.
+- Merci. Ça compte beaucoup.
+
+983
+00:59:14,843 --> 00:59:16,303
+Le sexe avec mon père ?
+
+984
+00:59:19,265 --> 00:59:20,724
+Il est doué ?
+
+985
+00:59:21,392 --> 00:59:26,522
+Tu penses à moi
+quand tu lui fais l'amour ?
+
+986
+00:59:28,357 --> 00:59:30,483
+J'ai jamais voulu franchir la limite
+
+987
+00:59:30,484 --> 00:59:32,277
+- ni vous blesser…
+- Oh, non.
+
+988
+00:59:32,278 --> 00:59:34,195
+Non, ne te fais pas de mouron.
+
+989
+00:59:34,196 --> 00:59:36,573
+Je me fiche du sexe. Vraiment.
+
+990
+00:59:38,284 --> 00:59:40,536
+Mais pas de tes discussions post-coït.
+
+991
+00:59:41,578 --> 00:59:44,038
+Quoi que Petit Soldat vous ait dit, je…
+
+992
+00:59:44,039 --> 00:59:47,208
+Tu parles… de ton trouble intérieur ?
+
+993
+00:59:47,209 --> 00:59:49,586
+En ce qui me concerne moi et…
+
+994
+00:59:52,131 --> 00:59:53,131
+Jésus ?
+
+995
+00:59:53,132 --> 00:59:56,467
+Tu penses à Jésus
+quand tu me portes aux nues ?
+
+996
+00:59:56,468 --> 01:00:00,138
+Non, vous êtes mon seul et unique sauveur.
+
+997
+01:00:00,139 --> 01:00:04,935
+Tu dis ça, mais ton petit cœur abîmé
+s'emballe comme un colibri.
+
+998
+01:00:09,315 --> 01:00:11,358
+Tu es censée me vénérer
+
+999
+01:00:12,151 --> 01:00:15,361
+et n'aimer que moi.
+
+1000
+01:00:15,362 --> 01:00:17,489
+- C'est le cas.
+- Je croyais en toi.
+
+1001
+01:00:18,073 --> 01:00:22,202
+Mais en définitive,
+tu ne crois pas en moi.
+
+1002
+01:00:25,706 --> 01:00:29,877
+Tu vas récupérer tes affaires et partir.
+
+1003
+01:00:32,254 --> 01:00:35,757
+Mais je crois en vous. Je vous aime.
+
+1004
+01:00:35,758 --> 01:00:38,969
+Je suis même la seule ici.
+
+1005
+01:00:39,553 --> 01:00:41,262
+Je vous ai tout donné.
+
+1006
+01:00:41,263 --> 01:00:45,975
+Je vous ai donné mon âme.
+Tous les autres…
+
+1007
+01:00:45,976 --> 01:00:47,977
+ils ont peur de vous.
+
+1008
+01:00:47,978 --> 01:00:53,900
+Ou veulent quelque chose de vous.
+Moi, je vous ai toujours aimé.
+
+1009
+01:00:53,901 --> 01:00:58,030
+Le plus fort, le plus intelligent
+
+1010
+01:00:58,947 --> 01:01:00,366
+et l'homme suprême.
+
+1011
+01:01:01,575 --> 01:01:04,285
+- « L'homme » ?
+- Non, non. Un dieu. Non.
+
+1012
+01:01:04,286 --> 01:01:06,330
+Le Dieu.
+
+1013
+01:01:07,748 --> 01:01:11,377
+Seigneur, votre regard
+quand vous me tétiez…
+
+1014
+01:01:12,419 --> 01:01:15,296
+J'avais l'impression
+d'être Marie en personne.
+
+1015
+01:01:15,297 --> 01:01:22,262
+Bénie de pouvoir nourrir
+quelqu'un d'aussi important que vous.
+
+1016
+01:01:26,350 --> 01:01:28,644
+Mais ce que j'ai fait
+n'a jamais été assez.
+
+1017
+01:01:29,728 --> 01:01:31,397
+Vous me chassez dans le froid,
+
+1018
+01:01:32,523 --> 01:01:36,443
+ce qui est bien pire que si
+je n'avais jamais ressenti votre chaleur.
+
+1019
+01:01:37,194 --> 01:01:39,946
+Je me suis simplement
+efforcée de faire en sorte
+
+1020
+01:01:39,947 --> 01:01:42,991
+que vous me voyiez comme auparavant.
+
+1021
+01:01:44,201 --> 01:01:48,872
+J'ai couché avec Petit Soldat,
+car même votre lumière par procuration
+
+1022
+01:01:50,749 --> 01:01:52,583
+est préférable à aucune lumière.
+
+1023
+01:01:52,584 --> 01:01:54,670
+Je vous en prie.
+
+1024
+01:01:56,839 --> 01:01:57,965
+Je vous aime.
+
+1025
+01:01:58,549 --> 01:02:00,717
+Nous avons tous
+besoin d'amour, non ?
+
+1026
+01:02:03,345 --> 01:02:04,346
+Même Dieu.
+
+1027
+01:02:53,479 --> 01:02:54,520
+Un comic de
+GARTH ENNIS
+
+1028
+01:02:54,521 --> 01:02:55,439
+et DARICK ROBERTSON
+
+1029
+01:04:55,934 --> 01:04:58,019
+Sous-titres : Luc Kenoufi
+
+1030
+01:04:58,020 --> 01:05:00,022
+Supervision créative Anouch Danielian
+

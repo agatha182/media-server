@@ -1,0 +1,1 @@
+{"StartTimeUtc":"2026-09-19T05:00:00.500907Z","EndTimeUtc":"2026-09-19T05:00:00.7095614Z","Status":"Completed","Name":"Extrair imagens dos cap\u00EDtulos","Key":"RefreshChapterImages","Id":"4e6637c832ed644d1af3370a2506e80a"}

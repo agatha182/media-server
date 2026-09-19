@@ -1,0 +1,1 @@
+{"StartTimeUtc":"2026-09-19T14:41:42.8965043Z","EndTimeUtc":"2026-09-19T14:41:52.6730901Z","Status":"Completed","Name":"Atualizar Plugins","Key":"PluginUpdates","Id":"f9b057c054e9e6daee4a88ffd146a403"}

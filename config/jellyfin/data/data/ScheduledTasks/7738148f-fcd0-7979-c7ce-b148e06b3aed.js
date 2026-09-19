@@ -1,0 +1,1 @@
+{"StartTimeUtc":"2026-09-18T02:11:15.3975678Z","EndTimeUtc":"2026-09-18T02:11:16.6001925Z","Status":"Completed","Name":"Escanear a Biblioteca de M\u00EDdia","Key":"RefreshLibrary","Id":"7738148ffcd07979c7ceb148e06b3aed"}

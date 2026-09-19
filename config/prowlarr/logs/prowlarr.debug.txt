@@ -1,0 +1,253 @@
+2026-09-18 22:05:35.5|Warn|ApplicationService|NzbDrone.Core.Applications.ApplicationService HTTP request failed: [400:BadRequest] [POST] at [http://192.168.31.178:7878/api/v3/indexer?forceSave=true]
+
+[v2.3.0.5236] NzbDrone.Common.Http.HttpException: HTTP request failed: [400:BadRequest] [POST] at [http://192.168.31.178:7878/api/v3/indexer?forceSave=true]
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 137
+   at NzbDrone.Core.Applications.Radarr.RadarrV3Proxy.Execute[TResource](HttpRequest request) in ./NzbDrone.Core/Applications/Radarr/RadarrV3Proxy.cs:line 228
+   at NzbDrone.Core.Applications.Radarr.RadarrV3Proxy.ExecuteIndexerRequest(HttpRequest request) in ./NzbDrone.Core/Applications/Radarr/RadarrV3Proxy.cs:line 163
+   at NzbDrone.Core.Applications.Radarr.RadarrV3Proxy.AddIndexer(RadarrIndexer indexer, RadarrSettings settings) in ./NzbDrone.Core/Applications/Radarr/RadarrV3Proxy.cs:line 100
+   at NzbDrone.Core.Applications.Radarr.Radarr.AddIndexer(IndexerDefinition indexer) in ./NzbDrone.Core/Applications/Radarr/Radarr.cs:line 142
+   at NzbDrone.Core.Applications.ApplicationService.<>c__DisplayClass14_2.<SyncIndexers>b__5(IApplication a) in ./NzbDrone.Core/Applications/ApplicationService.cs:line 177
+   at NzbDrone.Core.Applications.ApplicationService.ExecuteAction(Action`1 applicationAction, IApplication application) in ./NzbDrone.Core/Applications/ApplicationService.cs:line 239
+[
+  {
+    "isWarning": false,
+    "propertyName": "",
+    "errorMessage": "Query successful, but no results in the configured categories were returned from your indexer. This may be an issue with the indexer or your indexer category settings.",
+    "severity": "error"
+  }
+]
+
+
+2026-09-18 22:11:04.2|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-18 22:11:04.2|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-18 22:11:04.2|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-18 22:11:04.4|Debug|ReleaseSearchService|Total of 37 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-18 22:26:34.4|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-18 22:26:34.4|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-18 22:26:34.4|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-18 22:26:34.6|Debug|ReleaseSearchService|Total of 36 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-18 22:42:04.5|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-18 22:42:04.5|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-18 22:42:04.5|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-18 22:42:04.7|Debug|ReleaseSearchService|Total of 42 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-18 22:57:34.7|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-18 22:57:34.7|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-18 22:57:34.7|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-18 22:57:34.9|Debug|ReleaseSearchService|Total of 36 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-18 23:13:04.9|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-18 23:13:04.9|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-18 23:13:04.9|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-18 23:13:05.1|Debug|ReleaseSearchService|Total of 36 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-18 23:28:35.0|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-18 23:28:35.0|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-18 23:28:35.0|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-18 23:28:35.2|Debug|ReleaseSearchService|Total of 42 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-18 23:44:05.2|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-18 23:44:05.2|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-18 23:44:05.2|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-18 23:44:05.4|Debug|ReleaseSearchService|Total of 53 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-18 23:59:35.4|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-18 23:59:35.4|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-18 23:59:35.4|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-18 23:59:35.6|Debug|ReleaseSearchService|Total of 57 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 00:15:05.6|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 00:15:05.6|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 00:15:05.6|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 00:15:05.8|Debug|ReleaseSearchService|Total of 60 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 00:30:35.7|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 00:30:35.7|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 00:30:35.7|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 00:30:35.9|Debug|ReleaseSearchService|Total of 44 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 00:46:05.9|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 00:46:05.9|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 00:46:05.9|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 00:46:06.1|Debug|ReleaseSearchService|Total of 38 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 01:01:36.0|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 01:01:36.0|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 01:01:36.0|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 01:01:36.3|Debug|ReleaseSearchService|Total of 38 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 01:17:06.2|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 01:17:06.2|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 01:17:06.2|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 01:17:06.4|Debug|ReleaseSearchService|Total of 38 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 01:32:36.4|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 01:32:36.4|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 01:32:36.4|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 01:32:36.6|Debug|ReleaseSearchService|Total of 18 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 01:48:06.5|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 01:48:06.5|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 01:48:06.5|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 01:48:06.7|Debug|ReleaseSearchService|Total of 19 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 02:03:36.7|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 02:03:36.7|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 02:03:36.7|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 02:03:36.8|Debug|ReleaseSearchService|Total of 19 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 02:19:06.8|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 02:19:06.9|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 02:19:06.9|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 02:19:08.0|Debug|ReleaseSearchService|Total of 17 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 02:34:37.0|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 02:34:37.0|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 02:34:37.0|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 02:34:38.1|Debug|ReleaseSearchService|Total of 8 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 02:40:19.1|Info|Microsoft.Hosting.Lifetime|Application is shutting down...
+2026-09-19 02:40:19.3|Info|ConsoleApp|Exiting main.
+2026-09-19 11:41:38.1|Debug|ProcessProvider|Found 0 processes with the name: Prowlarr.Console
+2026-09-19 11:41:38.1|Debug|ProcessProvider|Found 1 processes with the name: Prowlarr
+2026-09-19 11:41:38.1|Debug|ProcessProvider| - [149] Prowlarr
+2026-09-19 11:41:38.1|Info|MigrationController|*** Migrating data source=/config/prowlarr.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=100 ***
+2026-09-19 11:41:38.2|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-19 11:41:38.2|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-19 11:41:38.2|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-19 11:41:38.3|Info|DatabaseEngineVersionCheck|SQLite 3.50.4
+2026-09-19 11:41:38.3|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0462648s
+2026-09-19 11:41:38.3|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-19 11:41:38.3|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0492523s
+2026-09-19 11:41:38.3|Debug|MigrationController|Took: 00:00:00.1366225
+2026-09-19 11:41:38.3|Info|MigrationController|*** Migrating data source=/config/logs.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=100 ***
+2026-09-19 11:41:38.3|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-19 11:41:38.3|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-19 11:41:38.3|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-19 11:41:38.3|Info|DatabaseEngineVersionCheck|SQLite 3.50.4
+2026-09-19 11:41:38.3|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0041797s
+2026-09-19 11:41:38.3|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-19 11:41:38.3|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0044487s
+2026-09-19 11:41:38.3|Debug|MigrationController|Took: 00:00:00.0237950
+2026-09-19 11:41:38.6|Info|Microsoft.Hosting.Lifetime|Now listening on: http://[::]:9696
+2026-09-19 11:41:38.7|Debug|NotificationFactory|Initializing Providers. Count 20
+2026-09-19 11:41:38.7|Info|CommandExecutor|Starting 3 threads for tasks.
+2026-09-19 11:41:38.8|Debug|HttpClient|Downloading [https://indexers.prowlarr.com/master/11/package.zip] to [/config/Definitions/indexers.zip]
+2026-09-19 11:41:43.8|Info|ManagedHttpDispatcher|IPv4 is available: True, IPv6 will be disabled
+2026-09-19 11:41:48.2|Debug|HttpClient|Downloading Completed. took 9s
+2026-09-19 11:41:48.2|Debug|IndexerDefinitionUpdateService|Updated indexer definitions
+2026-09-19 11:41:48.2|Debug|IndexerFactory|Initializing Providers. Count 67
+2026-09-19 11:41:48.3|Debug|IndexerProxyFactory|Initializing Providers. Count 4
+2026-09-19 11:41:48.3|Debug|DownloadClientFactory|Initializing Providers. Count 18
+2026-09-19 11:41:48.3|Debug|ApplicationFactory|Initializing Providers. Count 7
+2026-09-19 11:41:48.3|Info|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+2026-09-19 11:41:48.3|Info|Microsoft.Hosting.Lifetime|Hosting environment: Production
+2026-09-19 11:41:48.3|Info|Microsoft.Hosting.Lifetime|Content root path: /app/prowlarr/bin
+2026-09-19 11:42:09.4|Debug|InstallUpdateService|Checking for updates
+2026-09-19 11:42:09.5|Debug|ApplicationService|No tags set to application Sonarr.
+2026-09-19 11:42:09.5|Debug|Sonarr|Updating indexer LimeTorrents [1]
+2026-09-19 11:42:09.5|Debug|InstallUpdateService|Auto-update not enabled, not installing available update.
+2026-09-19 11:42:09.6|Debug|Sonarr|Remote indexer LimeTorrents (Prowlarr) [1] found
+2026-09-19 11:42:09.6|Debug|ApplicationService|No tags set to application Sonarr.
+2026-09-19 11:42:09.7|Debug|ApplicationService|No tags set to application Radarr.
+2026-09-19 11:42:09.9|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [], Offset: 0, Limit: 100, Categories: [2000]
+2026-09-19 11:42:09.9|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 11:42:09.9|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 11:42:09.9|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 11:42:09.9|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 11:42:09.9|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 11:42:10.3|Debug|ReleaseSearchService|Total of 0 reports were found for Term: [], Offset: 0, Limit: 100, Categories: [2000] from 1 indexer(s)
+2026-09-19 11:42:10.3|Warn|HttpClient|HTTP Error - Res: HTTP/1.1 [POST] http://192.168.31.178:7878/api/v3/indexer: 400.BadRequest (274 bytes)
+[
+  {
+    "isWarning": false,
+    "propertyName": "",
+    "errorMessage": "Query successful, but no results in the configured categories were returned from your indexer. This may be an issue with the indexer or your indexer category settings.",
+    "severity": "error"
+  }
+]
+2026-09-19 11:42:10.3|Warn|RadarrV3Proxy|No Results in configured categories. See FAQ Entry: Prowlarr will not sync X Indexer to App
+
+[v2.3.0.5236] NzbDrone.Common.Http.HttpException: HTTP request failed: [400:BadRequest] [POST] at [http://192.168.31.178:7878/api/v3/indexer]
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 137
+   at NzbDrone.Core.Applications.Radarr.RadarrV3Proxy.Execute[TResource](HttpRequest request) in ./NzbDrone.Core/Applications/Radarr/RadarrV3Proxy.cs:line 228
+   at NzbDrone.Core.Applications.Radarr.RadarrV3Proxy.ExecuteIndexerRequest(HttpRequest request) in ./NzbDrone.Core/Applications/Radarr/RadarrV3Proxy.cs:line 163
+[
+  {
+    "isWarning": false,
+    "propertyName": "",
+    "errorMessage": "Query successful, but no results in the configured categories were returned from your indexer. This may be an issue with the indexer or your indexer category settings.",
+    "severity": "error"
+  }
+]
+
+
+2026-09-19 11:42:10.3|Debug|RadarrV3Proxy|Retrying to add indexer forcefully
+2026-09-19 11:42:11.9|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [], Offset: 0, Limit: 100, Categories: [2000]
+2026-09-19 11:42:11.9|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 11:42:11.9|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 11:42:12.1|Debug|ReleaseSearchService|Total of 29 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 11:42:14.1|Debug|ReleaseSearchService|Total of 0 reports were found for Term: [], Offset: 0, Limit: 100, Categories: [2000] from 1 indexer(s)
+2026-09-19 11:42:14.1|Warn|HttpClient|HTTP Error - Res: HTTP/1.1 [POST] http://192.168.31.178:7878/api/v3/indexer?forceSave=true: 400.BadRequest (274 bytes)
+[
+  {
+    "isWarning": false,
+    "propertyName": "",
+    "errorMessage": "Query successful, but no results in the configured categories were returned from your indexer. This may be an issue with the indexer or your indexer category settings.",
+    "severity": "error"
+  }
+]
+2026-09-19 11:42:14.1|Warn|RadarrV3Proxy|No Results in configured categories. See FAQ Entry: Prowlarr will not sync X Indexer to App
+
+[v2.3.0.5236] NzbDrone.Common.Http.HttpException: HTTP request failed: [400:BadRequest] [POST] at [http://192.168.31.178:7878/api/v3/indexer?forceSave=true]
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 137
+   at NzbDrone.Core.Applications.Radarr.RadarrV3Proxy.Execute[TResource](HttpRequest request) in ./NzbDrone.Core/Applications/Radarr/RadarrV3Proxy.cs:line 228
+   at NzbDrone.Core.Applications.Radarr.RadarrV3Proxy.ExecuteIndexerRequest(HttpRequest request) in ./NzbDrone.Core/Applications/Radarr/RadarrV3Proxy.cs:line 163
+[
+  {
+    "isWarning": false,
+    "propertyName": "",
+    "errorMessage": "Query successful, but no results in the configured categories were returned from your indexer. This may be an issue with the indexer or your indexer category settings.",
+    "severity": "error"
+  }
+]
+
+
+2026-09-19 11:42:14.1|Warn|ApplicationService|NzbDrone.Core.Applications.ApplicationService HTTP request failed: [400:BadRequest] [POST] at [http://192.168.31.178:7878/api/v3/indexer?forceSave=true]
+
+[v2.3.0.5236] NzbDrone.Common.Http.HttpException: HTTP request failed: [400:BadRequest] [POST] at [http://192.168.31.178:7878/api/v3/indexer?forceSave=true]
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 137
+   at NzbDrone.Core.Applications.Radarr.RadarrV3Proxy.Execute[TResource](HttpRequest request) in ./NzbDrone.Core/Applications/Radarr/RadarrV3Proxy.cs:line 228
+   at NzbDrone.Core.Applications.Radarr.RadarrV3Proxy.ExecuteIndexerRequest(HttpRequest request) in ./NzbDrone.Core/Applications/Radarr/RadarrV3Proxy.cs:line 163
+   at NzbDrone.Core.Applications.Radarr.RadarrV3Proxy.AddIndexer(RadarrIndexer indexer, RadarrSettings settings) in ./NzbDrone.Core/Applications/Radarr/RadarrV3Proxy.cs:line 100
+   at NzbDrone.Core.Applications.Radarr.Radarr.AddIndexer(IndexerDefinition indexer) in ./NzbDrone.Core/Applications/Radarr/Radarr.cs:line 142
+   at NzbDrone.Core.Applications.ApplicationService.<>c__DisplayClass14_2.<SyncIndexers>b__5(IApplication a) in ./NzbDrone.Core/Applications/ApplicationService.cs:line 177
+   at NzbDrone.Core.Applications.ApplicationService.ExecuteAction(Action`1 applicationAction, IApplication application) in ./NzbDrone.Core/Applications/ApplicationService.cs:line 239
+[
+  {
+    "isWarning": false,
+    "propertyName": "",
+    "errorMessage": "Query successful, but no results in the configured categories were returned from your indexer. This may be an issue with the indexer or your indexer category settings.",
+    "severity": "error"
+  }
+]
+
+
+2026-09-19 11:57:39.1|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 11:57:39.1|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 11:57:39.1|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 11:57:39.3|Debug|ReleaseSearchService|Total of 28 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 12:13:09.3|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 12:13:09.3|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 12:13:09.3|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 12:13:09.5|Debug|ReleaseSearchService|Total of 28 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 12:28:39.5|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 12:28:39.5|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 12:28:39.5|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 12:28:39.7|Debug|ReleaseSearchService|Total of 29 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 12:44:09.7|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 12:44:09.7|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 12:44:09.7|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 12:44:09.8|Debug|ReleaseSearchService|Total of 24 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 12:59:39.8|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 12:59:39.8|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 12:59:39.8|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 12:59:40.0|Debug|ReleaseSearchService|Total of 35 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 13:15:10.0|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 13:15:10.0|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 13:15:10.0|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 13:15:10.2|Debug|ReleaseSearchService|Total of 35 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 13:30:40.2|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-09-19 13:30:40.2|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-09-19 13:30:40.2|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-09-19 13:30:40.4|Debug|ReleaseSearchService|Total of 39 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-09-19 13:43:27.1|Info|Microsoft.Hosting.Lifetime|Application is shutting down...
+2026-09-19 13:43:28.1|Info|ConsoleApp|Exiting main.

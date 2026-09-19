@@ -1,0 +1,240 @@
+{"Protocol":0,"Id":"14ade41be695372f582a41339306ea41","Path":"/data/series/The Boys/Season 5/The Boys S05E01 1080p HEVC x265-MeGusta.mkv","EncoderPath":null,"EncoderProtocol":null,"Type":0,"Container":"mkv","Size":690806649,"Name":"The Boys S05E01 1080p HEVC x265-MeGusta","IsRemote":false,"ETag":"81c9b735141a8496876d490be5300aa1","RunTimeTicks":38236160000,"ReadAtNativeFramerate":false,"IgnoreDts":false,"IgnoreIndex":false,"GenPtsInput":false,"SupportsTranscoding":true,"SupportsDirectStream":true,"SupportsDirectPlay":true,"IsInfiniteStream":false,"UseMostCompatibleTranscodingProfile":false,"RequiresOpening":false,"OpenToken":null,"RequiresClosing":false,"LiveStreamId":null,"BufferMs":null,"RequiresLooping":false,"SupportsProbing":true,"VideoType":0,"IsoType":null,"Video3DFormat":null,"MediaStreams":[{"Codec":"subrip","CodecTag":null,"Language":"eng","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"English - SUBRIP - Externo","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":0,"Score":null,"IsExternal":true,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":"/data/series/The Boys/Season 5/The Boys S05E01 1080p HEVC x265-MeGusta.en.srt","PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"pt-br","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Portuguese - SUBRIP - Externo","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":1,"Score":null,"IsExternal":true,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":"/data/series/The Boys/Season 5/The Boys S05E01 1080p HEVC x265-MeGusta.pt-BR.srt","PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"hevc","CodecTag":null,"Language":null,"ColorRange":null,"ColorSpace":"bt709","ColorTransfer":"bt709","ColorPrimaries":"bt709","DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":1,"VideoRangeType":1,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":null,"LocalizedDefault":null,"LocalizedForced":null,"LocalizedExternal":null,"LocalizedHearingImpaired":null,"DisplayTitle":"1080p HEVC SDR","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":1445347,"BitDepth":10,"RefFrames":1,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":true,"IsForced":false,"IsHearingImpaired":false,"Height":800,"Width":1920,"AverageFrameRate":23.976025,"RealFrameRate":23.976025,"ReferenceFrameRate":23.976025,"Profile":"Main 10","Type":1,"AspectRatio":"2.40:1","Index":2,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":false,"SupportsExternalStream":false,"Path":null,"PixelFormat":"yuv420p10le","Level":120,"IsAnamorphic":false},{"Codec":"eac3","CodecTag":null,"Language":"eng","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":null,"LocalizedDefault":"Padr\u00E3o","LocalizedForced":null,"LocalizedExternal":"Externo","LocalizedHearingImpaired":null,"DisplayTitle":"English - Dolby Digital\u002B - 5.1 - Padr\u00E3o","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":"5.1","BitRate":640000,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":6,"SampleRate":48000,"IsDefault":true,"IsForced":false,"IsHearingImpaired":false,"Height":null,"Width":null,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":0,"AspectRatio":null,"Index":3,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":false,"SupportsExternalStream":false,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"ass","CodecTag":null,"Language":"eng","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":"English (forced)","Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"English (forced) - Padr\u00E3o - For\u00E7ado - ASS","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":true,"IsForced":true,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":4,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null}],"MediaAttachments":[],"Formats":[],"Bitrate":2085347,"FallbackMaxStreamingBitrate":null,"Timestamp":null,"RequiredHttpHeaders":{},"TranscodingUrl":null,"TranscodingSubProtocol":0,"TranscodingContainer":null,"AnalyzeDurationMs":null,"DefaultAudioStreamIndex":null,"DefaultSubtitleStreamIndex":null,"HasSegments":false}
+
+/usr/lib/jellyfin-ffmpeg/ffmpeg -analyzeduration 200M -probesize 1G -ss 00:01:24.000 -noaccurate_seek  -i file:"/data/series/The Boys/Season 5/The Boys S05E01 1080p HEVC x265-MeGusta.mkv" -map_metadata -1 -map_chapters -1 -threads 0 -map 0:0 -map 0:1 -map -0:s -codec:v:0 libx264 -preset veryfast -crf 23 -maxrate 6022280 -bufsize 12044560 -profile:v:0 high -level 41 -x264opts:0 subme=0:me_range=16:rc_lookahead=10:me=hex:open_gop=0 -force_key_frames:0 "expr:gte(t,n_forced*3)" -sc_threshold:v:0 0 -vf "setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709,scale=trunc(min(max(iw\,ih*a)\,min(1920\,800*a))/2)*2:trunc(min(max(iw/a\,ih)\,min(1920/a\,800))/2)*2,format=yuv420p" -codec:a:0 libfdk_aac -ac 2 -ab 256000 -af "volume=2" -copyts -avoid_negative_ts disabled -max_muxing_queue_size 2048 -f hls -max_delay 5000000 -hls_time 3 -hls_segment_type fmp4 -hls_fmp4_init_filename "f219c11e3c9e8eacae198bba493d792c-1.mp4" -start_number 28 -hls_segment_filename "/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c%d.mp4" -hls_playlist_type vod -hls_list_size 0 -hls_segment_options movflags=+frag_discont -y "/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c.m3u8"
+
+
+ffmpeg version 7.1.3-Jellyfin Copyright (c) 2000-2025 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.3.0-6ubuntu2~24.04)
+  configuration: --prefix=/usr/lib/jellyfin-ffmpeg --target-os=linux --extra-version=Jellyfin --disable-doc --disable-ffplay --disable-static --disable-libxcb --disable-sdl2 --disable-xlib --enable-lto=auto --enable-gpl --enable-version3 --enable-shared --enable-gmp --enable-gnutls --enable-chromaprint --enable-opencl --enable-libdrm --enable-libxml2 --enable-libass --enable-libfreetype --enable-libfribidi --enable-libfontconfig --enable-libharfbuzz --enable-libbluray --enable-libmp3lame --enable-libopus --enable-libtheora --enable-libvorbis --enable-libopenmpt --enable-libdav1d --enable-libsvtav1 --enable-libwebp --enable-libvpx --enable-libx264 --enable-libx265 --enable-libzvbi --enable-libzimg --enable-libfdk-aac --arch=amd64 --enable-libshaderc --enable-libplacebo --enable-vulkan --enable-vaapi --enable-amf --enable-libvpl --enable-ffnvcodec --enable-cuda --enable-cuda-llvm --enable-cuvid --enable-nvdec --enable-nvenc
+  libavutil      59. 39.100 / 59. 39.100
+  libavcodec     61. 19.101 / 61. 19.101
+  libavformat    61.  7.100 / 61.  7.100
+  libavdevice    61.  3.100 / 61.  3.100
+  libavfilter    10.  4.100 / 10.  4.100
+  libswscale      8.  3.100 /  8.  3.100
+  libswresample   5.  3.100 /  5.  3.100
+  libpostproc    58.  3.100 / 58.  3.100
+Input #0, matroska,webm, from 'file:/data/series/The Boys/Season 5/The Boys S05E01 1080p HEVC x265-MeGusta.mkv':
+  Metadata:
+    ENCODER         : Lavf61.5.101
+  Duration: 01:03:43.62, start: 0.000000, bitrate: 1445 kb/s
+  Stream #0:0: Video: hevc (Main 10), yuv420p10le(tv, bt709, progressive), 1920x800 [SAR 1:1 DAR 12:5], 23.98 fps, 23.98 tbr, 1k tbn (default)
+      Metadata:
+        BPS             : 8832962
+        NUMBER_OF_FRAMES: 91675
+        NUMBER_OF_BYTES : 4221727581
+        _STATISTICS_WRITING_APP: mkvmerge v90.0 ('Hanging On') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+        ENCODER         : Lavc61.11.100 libx265
+        DURATION        : 01:03:43.612000000
+  Stream #0:1(eng): Audio: eac3, 48000 Hz, 5.1(side), fltp, 640 kb/s (default)
+      Metadata:
+        BPS             : 640000
+        NUMBER_OF_FRAMES: 119488
+        NUMBER_OF_BYTES : 305889280
+        _STATISTICS_WRITING_APP: mkvmerge v90.0 ('Hanging On') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+        DURATION        : 01:03:43.616000000
+  Stream #0:2(eng): Subtitle: ass (ssa) (default) (forced)
+      Metadata:
+        title           : English (forced)
+        BPS             : 46
+        NUMBER_OF_FRAMES: 3
+        NUMBER_OF_BYTES : 100
+        _STATISTICS_WRITING_APP: mkvmerge v90.0 ('Hanging On') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+        ENCODER         : Lavc61.11.100 ssa
+        DURATION        : 00:19:11.651000000
+Stream mapping:
+  Stream #0:0 -> #0:0 (hevc (native) -> h264 (libx264))
+  Stream #0:1 -> #0:1 (eac3 (native) -> aac (libfdk_aac))
+Press [q] to stop, [?] for help
+[libx264 @ 0x55b5f4d28040] using SAR=1/1
+[libx264 @ 0x55b5f4d28040] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0x55b5f4d28040] profile High, level 4.1, 4:2:0, 8-bit
+[libx264 @ 0x55b5f4d28040] 264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=1 ref=1 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=0 psy=1 psy_rd=1.00:0.00 mixed_ref=0 me_range=16 chroma_me=1 trellis=0 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=0 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=23 scenecut=0 intra_refresh=0 rc_lookahead=10 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 vbv_maxrate=6022 vbv_bufsize=12044 crf_max=0.0 nal_hrd=none filler=0 ip_ratio=1.40 aq=1:1.00
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c-1.mp4' for writing
+Output #0, hls, to '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c.m3u8':
+  Metadata:
+    encoder         : Lavf61.7.100
+  Stream #0:0: Video: h264, yuv420p(tv, bt709, progressive), 1920x800 [SAR 1:1 DAR 12:5], q=2-31, 23.98 fps, 24k tbn (default)
+      Metadata:
+        encoder         : Lavc61.19.101 libx264
+      Side data:
+        cpb: bitrate max/min/avg: 6022000/0/0 buffer size: 12044000 vbv_delay: N/A
+  Stream #0:1: Audio: aac, 48000 Hz, stereo, s16, 256 kb/s (default)
+      Metadata:
+        encoder         : Lavc61.19.101 libfdk_aac
+      Side data:
+        cpb: bitrate max/min/avg: 256000/256000/256000 buffer size: 0 vbv_delay: N/A
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c28.mp4' for writing
+frame=   84 fps=0.0 q=28.0 size=N/A time=00:00:00.00 bitrate=N/A speed=   0x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c29.mp4' for writing
+frame=  205 fps=205 q=28.0 size=N/A time=00:00:05.04 bitrate=N/A speed=5.05x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c30.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c31.mp4' for writing
+frame=  331 fps=221 q=28.0 size=N/A time=00:00:10.30 bitrate=N/A speed=6.87x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c32.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c33.mp4' for writing
+frame=  444 fps=222 q=28.0 size=N/A time=00:00:15.01 bitrate=N/A speed=7.51x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c34.mp4' for writing
+frame=  570 fps=228 q=28.0 size=N/A time=00:00:20.27 bitrate=N/A speed=8.11x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c35.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c36.mp4' for writing
+frame=  687 fps=229 q=28.0 size=N/A time=00:00:25.15 bitrate=N/A speed=8.38x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c37.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c38.mp4' for writing
+frame=  843 fps=241 q=28.0 size=N/A time=00:00:31.65 bitrate=N/A speed=9.04x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c39.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c40.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c41.mp4' for writing
+frame= 1024 fps=256 q=28.0 size=N/A time=00:00:39.20 bitrate=N/A speed= 9.8x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c42.mp4' for writing
+frame= 1146 fps=255 q=28.0 size=N/A time=00:00:44.29 bitrate=N/A speed=9.84x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c43.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c44.mp4' for writing
+frame= 1270 fps=254 q=28.0 size=N/A time=00:00:49.46 bitrate=N/A speed=9.89x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c45.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c46.mp4' for writing
+frame= 1388 fps=252 q=28.0 size=N/A time=00:00:54.38 bitrate=N/A speed=9.89x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c47.mp4' for writing
+frame= 1499 fps=250 q=28.0 size=N/A time=00:00:59.01 bitrate=N/A speed=9.83x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c48.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c49.mp4' for writing
+frame= 1614 fps=248 q=28.0 size=N/A time=00:01:03.85 bitrate=N/A speed=9.82x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c50.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c51.mp4' for writing
+frame= 1747 fps=249 q=28.0 size=N/A time=00:01:09.36 bitrate=N/A speed= 9.9x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c52.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c53.mp4' for writing
+frame= 1875 fps=250 q=28.0 size=N/A time=00:01:14.69 bitrate=N/A speed=9.95x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c54.mp4' for writing
+frame= 2010 fps=251 q=28.0 size=N/A time=00:01:20.33 bitrate=N/A speed=  10x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c55.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c56.mp4' for writing
+frame= 2123 fps=250 q=28.0 size=N/A time=00:01:25.04 bitrate=N/A speed=  10x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c57.mp4' for writing
+frame= 2231 fps=248 q=28.0 size=N/A time=00:01:29.54 bitrate=N/A speed=9.94x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c58.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c59.mp4' for writing
+frame= 2338 fps=246 q=28.0 size=N/A time=00:01:34.01 bitrate=N/A speed=9.89x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c60.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c61.mp4' for writing
+frame= 2450 fps=245 q=28.0 size=N/A time=00:01:38.68 bitrate=N/A speed=9.86x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c62.mp4' for writing
+frame= 2582 fps=246 q=28.0 size=N/A time=00:01:44.18 bitrate=N/A speed=9.92x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c63.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c64.mp4' for writing
+frame= 2706 fps=246 q=28.0 size=N/A time=00:01:49.35 bitrate=N/A speed=9.94x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c65.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c66.mp4' for writing
+frame= 2842 fps=247 q=28.0 size=N/A time=00:01:55.03 bitrate=N/A speed=  10x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c67.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c68.mp4' for writing
+frame= 2987 fps=249 q=28.0 size=N/A time=00:02:01.07 bitrate=N/A speed=10.1x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c69.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c70.mp4' for writing
+frame= 3138 fps=251 q=28.0 size=N/A time=00:02:07.37 bitrate=N/A speed=10.2x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c71.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c72.mp4' for writing
+frame= 3285 fps=253 q=28.0 size=N/A time=00:02:13.50 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c73.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c74.mp4' for writing
+frame= 3404 fps=252 q=28.0 size=N/A time=00:02:18.47 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c75.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c76.mp4' for writing
+frame= 3530 fps=252 q=28.0 size=N/A time=00:02:23.72 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c77.mp4' for writing
+frame= 3661 fps=252 q=28.0 size=N/A time=00:02:29.19 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c78.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c79.mp4' for writing
+frame= 3791 fps=253 q=28.0 size=N/A time=00:02:34.61 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c80.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c81.mp4' for writing
+frame= 3911 fps=252 q=28.0 size=N/A time=00:02:39.61 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c82.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c83.mp4' for writing
+frame= 4031 fps=252 q=28.0 size=N/A time=00:02:44.62 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c84.mp4' for writing
+frame= 4164 fps=252 q=28.0 size=N/A time=00:02:50.17 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c85.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c86.mp4' for writing
+frame= 4278 fps=252 q=28.0 size=N/A time=00:02:54.92 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c87.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c88.mp4' for writing
+frame= 4400 fps=251 q=28.0 size=N/A time=00:03:00.01 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c89.mp4' for writing
+frame= 4514 fps=251 q=28.0 size=N/A time=00:03:04.80 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c90.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c91.mp4' for writing
+frame= 4634 fps=250 q=28.0 size=N/A time=00:03:09.77 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c92.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c93.mp4' for writing
+frame= 4761 fps=250 q=28.0 size=N/A time=00:03:15.06 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c94.mp4' for writing
+frame= 4875 fps=250 q=28.0 size=N/A time=00:03:19.82 bitrate=N/A speed=10.2x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c95.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c96.mp4' for writing
+frame= 4989 fps=249 q=28.0 size=N/A time=00:03:24.57 bitrate=N/A speed=10.2x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c97.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c98.mp4' for writing
+frame= 5115 fps=249 q=28.0 size=N/A time=00:03:29.83 bitrate=N/A speed=10.2x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c99.mp4' for writing
+frame= 5231 fps=249 q=28.0 size=N/A time=00:03:34.67 bitrate=N/A speed=10.2x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c100.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c101.mp4' for writing
+frame= 5347 fps=249 q=28.0 size=N/A time=00:03:39.51 bitrate=N/A speed=10.2x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c102.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c103.mp4' for writing
+frame= 5487 fps=249 q=28.0 size=N/A time=00:03:45.35 bitrate=N/A speed=10.2x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c104.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c105.mp4' for writing
+frame= 5615 fps=249 q=28.0 size=N/A time=00:03:50.68 bitrate=N/A speed=10.2x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c106.mp4' for writing
+frame= 5754 fps=250 q=28.0 size=N/A time=00:03:56.48 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c107.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c108.mp4' for writing
+frame= 5882 fps=250 q=28.0 size=N/A time=00:04:01.82 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c109.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c110.mp4' for writing
+frame= 6008 fps=250 q=28.0 size=N/A time=00:04:07.08 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c111.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c112.mp4' for writing
+frame= 6120 fps=250 q=28.0 size=N/A time=00:04:11.75 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c113.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c114.mp4' for writing
+frame= 6271 fps=251 q=28.0 size=N/A time=00:04:18.04 bitrate=N/A speed=10.3x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c115.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c116.mp4' for writing
+frame= 6447 fps=253 q=28.0 size=N/A time=00:04:25.39 bitrate=N/A speed=10.4x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c117.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c118.mp4' for writing
+frame= 6610 fps=254 q=28.0 size=N/A time=00:04:32.18 bitrate=N/A speed=10.5x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c119.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c120.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c121.mp4' for writing
+frame= 6764 fps=255 q=28.0 size=N/A time=00:04:38.61 bitrate=N/A speed=10.5x    
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c122.mp4' for writing
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c123.mp4' for writing
+
+
+[q] command received. Exiting.
+
+[hls @ 0x55b5f4d5a3c0] Opening '/config/cache/transcodes/f219c11e3c9e8eacae198bba493d792c124.mp4' for writing
+[out#0/hls @ 0x55b5f4d5a1c0] video:72343KiB audio:9085KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 6970 fps=257 q=-1.0 Lsize=N/A time=00:04:47.08 bitrate=N/A dup=2 drop=0 speed=10.6x    
+[libx264 @ 0x55b5f4d28040] frame I:97    Avg QP:17.10  size: 59325
+[libx264 @ 0x55b5f4d28040] frame P:2248  Avg QP:21.17  size: 19562
+[libx264 @ 0x55b5f4d28040] frame B:4625  Avg QP:24.04  size:  5265
+[libx264 @ 0x55b5f4d28040] consecutive B-frames:  7.9%  8.8%  6.5% 76.8%
+[libx264 @ 0x55b5f4d28040] mb I  I16..4: 37.0% 41.6% 21.4%
+[libx264 @ 0x55b5f4d28040] mb P  I16..4: 14.8% 21.5%  2.8%  P16..4: 14.8%  5.4%  2.1%  0.0%  0.0%    skip:38.7%
+[libx264 @ 0x55b5f4d28040] mb B  I16..4:  1.6%  3.0%  0.2%  B16..8: 11.4%  3.1%  0.2%  direct: 4.3%  skip:76.2%  L0:41.6% L1:47.4% BI:11.0%
+[libx264 @ 0x55b5f4d28040] 8x8 transform intra:55.3% inter:55.3%
+[libx264 @ 0x55b5f4d28040] coded y,uvDC,uvAC intra: 32.2% 48.9% 14.7% inter: 3.4% 9.1% 0.2%
+[libx264 @ 0x55b5f4d28040] i16 v,h,dc,p: 54% 23%  8% 15%
+[libx264 @ 0x55b5f4d28040] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 17% 18%  8%  8%  8%  7%  7%  7%
+[libx264 @ 0x55b5f4d28040] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 21%  9%  8%  7%  8%  7%  7%  7%
+[libx264 @ 0x55b5f4d28040] i8c dc,h,v,p: 44% 21% 24% 11%
+[libx264 @ 0x55b5f4d28040] Weighted P-Frames: Y:4.2% UV:2.6%
+[libx264 @ 0x55b5f4d28040] kb/s:2038.57

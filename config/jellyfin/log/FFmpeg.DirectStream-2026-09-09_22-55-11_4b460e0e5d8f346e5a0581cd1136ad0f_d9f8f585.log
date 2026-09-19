@@ -1,0 +1,797 @@
+{"Protocol":0,"Id":"4b460e0e5d8f346e5a0581cd1136ad0f","Path":"/data/series/The Boys/Season 5/The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb.mkv","EncoderPath":null,"EncoderProtocol":null,"Type":0,"Container":"mkv","Size":4943329277,"Name":"The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb","IsRemote":false,"ETag":"e40aa0540194d4e48f9b4b265fdd97e6","RunTimeTicks":41118580000,"ReadAtNativeFramerate":false,"IgnoreDts":false,"IgnoreIndex":false,"GenPtsInput":false,"SupportsTranscoding":true,"SupportsDirectStream":true,"SupportsDirectPlay":true,"IsInfiniteStream":false,"UseMostCompatibleTranscodingProfile":false,"RequiresOpening":false,"OpenToken":null,"RequiresClosing":false,"LiveStreamId":null,"BufferMs":null,"RequiresLooping":false,"SupportsProbing":true,"VideoType":0,"IsoType":null,"Video3DFormat":null,"MediaStreams":[{"Codec":"h264","CodecTag":null,"Language":null,"ColorRange":null,"ColorSpace":"bt709","ColorTransfer":"bt709","ColorPrimaries":"bt709","DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":1,"VideoRangeType":1,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":null,"LocalizedDefault":null,"LocalizedForced":null,"LocalizedExternal":null,"LocalizedHearingImpaired":null,"DisplayTitle":"1080p H264 SDR","NalLengthSize":"4","IsInterlaced":false,"IsAVC":true,"ChannelLayout":null,"BitRate":9617704,"BitDepth":8,"RefFrames":1,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":true,"IsForced":false,"IsHearingImpaired":false,"Height":800,"Width":1920,"AverageFrameRate":23.976025,"RealFrameRate":23.976025,"ReferenceFrameRate":23.976025,"Profile":"High","Type":1,"AspectRatio":"2.40:1","Index":0,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":false,"SupportsExternalStream":false,"Path":null,"PixelFormat":"yuv420p","Level":40,"IsAnamorphic":false},{"Codec":"eac3","CodecTag":null,"Language":"eng","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":1,"LocalizedUndefined":null,"LocalizedDefault":"Padr\u00E3o","LocalizedForced":null,"LocalizedExternal":"Externo","LocalizedHearingImpaired":null,"DisplayTitle":"English - Dolby Digital Plus \u002B Dolby Atmos - 5.1 - Padr\u00E3o","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":"5.1","BitRate":576000,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":6,"SampleRate":48000,"IsDefault":true,"IsForced":false,"IsHearingImpaired":false,"Height":null,"Width":null,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":"Dolby Digital Plus \u002B Dolby Atmos","Type":0,"AspectRatio":null,"Index":1,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":false,"SupportsExternalStream":false,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"eng","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"English - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":2,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"eng","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":"SDH","Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"SDH - English - Defici\u00EAncia Auditiva - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":true,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":3,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"ara","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Arabic - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":4,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"cat","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Catalan - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":5,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"ces","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Czech - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":6,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"dan","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Danish - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":7,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"deu","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"German - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":8,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"ell","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Greek - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":9,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"spa","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":"Spanish (Latin America)","Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Spanish (Latin America) - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":10,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"spa","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":"Spanish (Spain)","Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Spanish (Spain) - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":11,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"eus","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Basque - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":12,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"fin","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Finnish - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":13,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"fil","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Filipino - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":14,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"fra","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":"French (Canada)","Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"French (Canada) - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":15,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"fra","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":"French (France)","Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"French (France) - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":16,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"glg","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Galician - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":17,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"heb","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Hebrew - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":18,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"hin","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Hindi - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":19,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"hun","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Hungarian - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":20,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"ind","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Indonesian - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":21,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"ita","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Italian - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":22,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"jpn","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Japanese - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":23,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"kan","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Kannada - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":24,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"kor","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Korean - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":25,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"mal","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Malayalam - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":26,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"msa","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Malay - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":27,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"nob","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Norwegian Bokm\u00E5l - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":28,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"nld","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Dutch - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":29,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"pol","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Polish - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":30,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"por","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":"Portuguese (Brazil)","Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Portuguese (Brazil) - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":31,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"por","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":"Portuguese (Portugal)","Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Portuguese (Portugal) - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":32,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"ron","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Romanian - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":33,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"rus","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Russian - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":34,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"swe","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Swedish - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":35,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"tam","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Tamil - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":36,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"tel","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Telugu - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":37,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"tha","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Thai - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":38,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"tur","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Turkish - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":39,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"ukr","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Ukrainian - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":40,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"vie","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":null,"Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Vietnamese - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":41,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"zho","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":"Chinese (Simplified)","Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Chinese (Simplified) - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":42,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null},{"Codec":"subrip","CodecTag":null,"Language":"zho","ColorRange":null,"ColorSpace":null,"ColorTransfer":null,"ColorPrimaries":null,"DvVersionMajor":null,"DvVersionMinor":null,"DvProfile":null,"DvLevel":null,"RpuPresentFlag":null,"ElPresentFlag":null,"BlPresentFlag":null,"DvBlSignalCompatibilityId":null,"Rotation":null,"Comment":null,"TimeBase":"1/1000","CodecTimeBase":null,"Title":"Chinese (Traditional)","Hdr10PlusPresentFlag":null,"VideoRange":0,"VideoRangeType":0,"VideoDoViTitle":null,"AudioSpatialFormat":0,"LocalizedUndefined":"Indefinido","LocalizedDefault":"Padr\u00E3o","LocalizedForced":"For\u00E7ado","LocalizedExternal":"Externo","LocalizedHearingImpaired":"Defici\u00EAncia Auditiva","DisplayTitle":"Chinese (Traditional) - SUBRIP","NalLengthSize":null,"IsInterlaced":false,"IsAVC":false,"ChannelLayout":null,"BitRate":null,"BitDepth":null,"RefFrames":null,"PacketLength":null,"Channels":null,"SampleRate":null,"IsDefault":false,"IsForced":false,"IsHearingImpaired":false,"Height":0,"Width":0,"AverageFrameRate":null,"RealFrameRate":null,"ReferenceFrameRate":null,"Profile":null,"Type":2,"AspectRatio":null,"Index":43,"Score":null,"IsExternal":false,"DeliveryMethod":null,"DeliveryUrl":null,"IsExternalUrl":null,"IsTextSubtitleStream":true,"SupportsExternalStream":true,"Path":null,"PixelFormat":null,"Level":0,"IsAnamorphic":null}],"MediaAttachments":[],"Formats":[],"Bitrate":10193704,"FallbackMaxStreamingBitrate":null,"Timestamp":null,"RequiredHttpHeaders":{},"TranscodingUrl":null,"TranscodingSubProtocol":0,"TranscodingContainer":null,"AnalyzeDurationMs":null,"DefaultAudioStreamIndex":null,"DefaultSubtitleStreamIndex":null,"HasSegments":false}
+
+/usr/lib/jellyfin-ffmpeg/ffmpeg -analyzeduration 200M -probesize 1G -ss 00:32:26.444 -noaccurate_seek -fflags +genpts  -i file:"/data/series/The Boys/Season 5/The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb.mkv" -map_metadata -1 -map_chapters -1 -threads 0 -map 0:0 -map 0:1 -map -0:s -codec:v:0 copy -bsf:v h264_mp4toannexb -start_at_zero -codec:a:0 libfdk_aac -ac 2 -ab 256000 -af "volume=2" -copyts -avoid_negative_ts disabled -max_muxing_queue_size 2048 -f hls -max_delay 5000000 -hls_time 6 -hls_segment_type fmp4 -hls_fmp4_init_filename "933c577566576d5cb077f99672c58f6c-1.mp4" -start_number 324 -hls_segment_filename "/config/cache/transcodes/933c577566576d5cb077f99672c58f6c%d.mp4" -hls_playlist_type vod -hls_list_size 0 -hls_segment_options movflags=+frag_discont -y "/config/cache/transcodes/933c577566576d5cb077f99672c58f6c.m3u8"
+
+
+ffmpeg version 7.1.3-Jellyfin Copyright (c) 2000-2025 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.3.0-6ubuntu2~24.04)
+  configuration: --prefix=/usr/lib/jellyfin-ffmpeg --target-os=linux --extra-version=Jellyfin --disable-doc --disable-ffplay --disable-static --disable-libxcb --disable-sdl2 --disable-xlib --enable-lto=auto --enable-gpl --enable-version3 --enable-shared --enable-gmp --enable-gnutls --enable-chromaprint --enable-opencl --enable-libdrm --enable-libxml2 --enable-libass --enable-libfreetype --enable-libfribidi --enable-libfontconfig --enable-libharfbuzz --enable-libbluray --enable-libmp3lame --enable-libopus --enable-libtheora --enable-libvorbis --enable-libopenmpt --enable-libdav1d --enable-libsvtav1 --enable-libwebp --enable-libvpx --enable-libx264 --enable-libx265 --enable-libzvbi --enable-libzimg --enable-libfdk-aac --arch=amd64 --enable-libshaderc --enable-libplacebo --enable-vulkan --enable-vaapi --enable-amf --enable-libvpl --enable-ffnvcodec --enable-cuda --enable-cuda-llvm --enable-cuvid --enable-nvdec --enable-nvenc
+  libavutil      59. 39.100 / 59. 39.100
+  libavcodec     61. 19.101 / 61. 19.101
+  libavformat    61.  7.100 / 61.  7.100
+  libavdevice    61.  3.100 / 61.  3.100
+  libavfilter    10.  4.100 / 10.  4.100
+  libswscale      8.  3.100 /  8.  3.100
+  libswresample   5.  3.100 /  5.  3.100
+  libpostproc    58.  3.100 / 58.  3.100
+Input #0, matroska,webm, from 'file:/data/series/The Boys/Season 5/The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb.mkv':
+  Metadata:
+    encoder         : libebml v1.4.5 + libmatroska v1.7.1
+  Duration: 01:08:31.86, start: 0.000000, bitrate: 9617 kb/s
+  Stream #0:0: Video: h264 (High), yuv420p(tv, bt709, progressive), 1920x800 [SAR 1:1 DAR 12:5], 23.98 fps, 23.98 tbr, 1k tbn (default)
+      Metadata:
+        BPS             : 9032345
+        DURATION        : 01:08:31.858000000
+        NUMBER_OF_FRAMES: 98586
+        NUMBER_OF_BYTES : 4642465016
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:1(eng): Audio: eac3 (Dolby Digital Plus + Dolby Atmos), 48000 Hz, 5.1(side), fltp, 576 kb/s (default)
+      Metadata:
+        BPS             : 576000
+        DURATION        : 01:08:31.840000000
+        NUMBER_OF_FRAMES: 128495
+        NUMBER_OF_BYTES : 296052480
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:2(eng): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 86
+        DURATION        : 01:04:46.633000000
+        NUMBER_OF_FRAMES: 1158
+        NUMBER_OF_BYTES : 41866
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:3(eng): Subtitle: subrip (srt) (hearing impaired)
+      Metadata:
+        title           : SDH
+        BPS             : 95
+        DURATION        : 01:04:46.633000000
+        NUMBER_OF_FRAMES: 1303
+        NUMBER_OF_BYTES : 46534
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:4(ara): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 118
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1040
+        NUMBER_OF_BYTES : 57620
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:5(cat): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 76
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1034
+        NUMBER_OF_BYTES : 37243
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:6(cze): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 76
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1028
+        NUMBER_OF_BYTES : 37078
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:7(dan): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 71
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1025
+        NUMBER_OF_BYTES : 34868
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:8(ger): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 75
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1028
+        NUMBER_OF_BYTES : 36827
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:9(gre): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 128
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1038
+        NUMBER_OF_BYTES : 62344
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:10(spa): Subtitle: subrip (srt)
+      Metadata:
+        title           : Spanish (Latin America)
+        BPS             : 72
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1033
+        NUMBER_OF_BYTES : 35167
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:11(spa): Subtitle: subrip (srt)
+      Metadata:
+        title           : Spanish (Spain)
+        BPS             : 74
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1033
+        NUMBER_OF_BYTES : 36497
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:12(baq): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 68
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1032
+        NUMBER_OF_BYTES : 33535
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:13(fin): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 69
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1020
+        NUMBER_OF_BYTES : 34025
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:14(fil): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 74
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1022
+        NUMBER_OF_BYTES : 36247
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:15(fre): Subtitle: subrip (srt)
+      Metadata:
+        title           : French (Canada)
+        BPS             : 75
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1038
+        NUMBER_OF_BYTES : 36699
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:16(fre): Subtitle: subrip (srt)
+      Metadata:
+        title           : French (France)
+        BPS             : 73
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1030
+        NUMBER_OF_BYTES : 35952
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:17(glg): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 73
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1035
+        NUMBER_OF_BYTES : 35840
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:18(heb): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 111
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1039
+        NUMBER_OF_BYTES : 54368
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:19(hin): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 201
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1040
+        NUMBER_OF_BYTES : 98286
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:20(hun): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 71
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1038
+        NUMBER_OF_BYTES : 34983
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:21(ind): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 72
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1032
+        NUMBER_OF_BYTES : 35226
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:22(ita): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 75
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1036
+        NUMBER_OF_BYTES : 36922
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:23(jpn): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 70
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1069
+        NUMBER_OF_BYTES : 34254
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:24(kan): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 218
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1040
+        NUMBER_OF_BYTES : 106360
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:25(kor): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 84
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1039
+        NUMBER_OF_BYTES : 41151
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:26(mal): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 227
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1040
+        NUMBER_OF_BYTES : 110672
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:27(may): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 73
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1032
+        NUMBER_OF_BYTES : 35824
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:28(nob): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 73
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1031
+        NUMBER_OF_BYTES : 35759
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:29(dut): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 65
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1003
+        NUMBER_OF_BYTES : 32061
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:30(pol): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 70
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1021
+        NUMBER_OF_BYTES : 34122
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:31(por): Subtitle: subrip (srt)
+      Metadata:
+        title           : Portuguese (Brazil)
+        BPS             : 74
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1034
+        NUMBER_OF_BYTES : 36223
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:32(por): Subtitle: subrip (srt)
+      Metadata:
+        title           : Portuguese (Portugal)
+        BPS             : 77
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1035
+        NUMBER_OF_BYTES : 37664
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:33(rum): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 76
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1032
+        NUMBER_OF_BYTES : 37293
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:34(rus): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 128
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1040
+        NUMBER_OF_BYTES : 62690
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:35(swe): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 75
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1022
+        NUMBER_OF_BYTES : 36564
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:36(tam): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 223
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1040
+        NUMBER_OF_BYTES : 108671
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:37(tel): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 218
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1040
+        NUMBER_OF_BYTES : 106336
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:38(tha): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 187
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1040
+        NUMBER_OF_BYTES : 91217
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:39(tur): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 75
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1038
+        NUMBER_OF_BYTES : 36729
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:40(ukr): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 118
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1040
+        NUMBER_OF_BYTES : 57659
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:41(vie): Subtitle: subrip (srt)
+      Metadata:
+        BPS             : 94
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1027
+        NUMBER_OF_BYTES : 46187
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:42(chi): Subtitle: subrip (srt)
+      Metadata:
+        title           : Chinese (Simplified)
+        BPS             : 79
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1036
+        NUMBER_OF_BYTES : 38531
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+  Stream #0:43(chi): Subtitle: subrip (srt)
+      Metadata:
+        title           : Chinese (Traditional)
+        BPS             : 68
+        DURATION        : 01:04:54.016000000
+        NUMBER_OF_FRAMES: 1036
+        NUMBER_OF_BYTES : 33270
+        _STATISTICS_WRITING_APP: mkvmerge v93.0 ('Goblu') 64-bit
+        _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (eac3 (native) -> aac (libfdk_aac))
+Press [q] to stop, [?] for help
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c-1.mp4' for writing
+Output #0, hls, to '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c.m3u8':
+  Metadata:
+    encoder         : Lavf61.7.100
+  Stream #0:0: Video: h264 (High), yuv420p(tv, bt709, progressive), 1920x800 [SAR 1:1 DAR 12:5], q=2-31, 23.98 fps, 23.98 tbr, 16k tbn (default)
+  Stream #0:1: Audio: aac, 48000 Hz, stereo, s16, 256 kb/s (default)
+      Metadata:
+        encoder         : Lavc61.19.101 libfdk_aac
+      Side data:
+        cpb: bitrate max/min/avg: 256000/256000/256000 buffer size: 0 vbv_delay: N/A
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c324.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c325.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c326.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c327.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c328.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c329.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c330.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c331.mp4' for writing
+frame= 1181 fps=0.0 q=-1.0 size=N/A time=00:00:00.00 bitrate=N/A speed=   0x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c332.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c333.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c334.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c335.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c336.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c337.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c338.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c339.mp4' for writing
+frame= 2316 fps=2316 q=-1.0 size=N/A time=00:00:47.36 bitrate=N/A speed=47.4x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c340.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c341.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c342.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c343.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c344.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c345.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c346.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c347.mp4' for writing
+frame= 3552 fps=2368 q=-1.0 size=N/A time=00:01:38.98 bitrate=N/A speed=  66x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c348.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c349.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c350.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c351.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c352.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c353.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c354.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c355.mp4' for writing
+frame= 4720 fps=2360 q=-1.0 size=N/A time=00:02:27.69 bitrate=N/A speed=73.8x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c356.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c357.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c358.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c359.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c360.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c361.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c362.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c363.mp4' for writing
+frame= 5872 fps=2348 q=-1.0 size=N/A time=00:03:15.71 bitrate=N/A speed=78.3x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c364.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c365.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c366.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c367.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c368.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c369.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c370.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c371.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c372.mp4' for writing
+frame= 7096 fps=2365 q=-1.0 size=N/A time=00:04:06.84 bitrate=N/A speed=82.3x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c373.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c374.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c375.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c376.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c377.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c378.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c379.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c380.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c381.mp4' for writing
+frame= 8401 fps=2400 q=-1.0 size=N/A time=00:05:01.26 bitrate=N/A speed=86.1x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c382.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c383.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c384.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c385.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c386.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c387.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c388.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c389.mp4' for writing
+frame= 9625 fps=2406 q=-1.0 size=N/A time=00:05:52.17 bitrate=N/A speed=  88x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c390.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c391.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c392.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c393.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c394.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c395.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c396.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c397.mp4' for writing
+frame=10805 fps=2401 q=-1.0 size=N/A time=00:06:41.66 bitrate=N/A speed=89.2x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c398.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c399.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c400.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c401.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c402.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c403.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c404.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c405.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c406.mp4' for writing
+frame=12018 fps=2403 q=-1.0 size=N/A time=00:07:32.18 bitrate=N/A speed=90.4x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c407.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c408.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c409.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c410.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c411.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c412.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c413.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c414.mp4' for writing
+frame=13212 fps=2402 q=-1.0 size=N/A time=00:08:21.86 bitrate=N/A speed=91.2x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c415.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c416.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c417.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c418.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c419.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c420.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c421.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c422.mp4' for writing
+frame=14395 fps=2399 q=-1.0 size=N/A time=00:09:11.18 bitrate=N/A speed=91.9x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c423.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c424.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c425.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c426.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c427.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c428.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c429.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c430.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c431.mp4' for writing
+frame=15632 fps=2405 q=-1.0 size=N/A time=00:10:02.92 bitrate=N/A speed=92.7x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c432.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c433.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c434.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c435.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c436.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c437.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c438.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c439.mp4' for writing
+frame=16849 fps=2407 q=-1.0 size=N/A time=00:10:53.63 bitrate=N/A speed=93.4x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c440.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c441.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c442.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c443.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c444.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c445.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c446.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c447.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c448.mp4' for writing
+frame=18025 fps=2403 q=-1.0 size=N/A time=00:11:42.65 bitrate=N/A speed=93.7x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c449.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c450.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c451.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c452.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c453.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c454.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c455.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c456.mp4' for writing
+frame=19192 fps=2399 q=-1.0 size=N/A time=00:12:31.38 bitrate=N/A speed=93.9x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c457.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c458.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c459.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c460.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c461.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c462.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c463.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c464.mp4' for writing
+frame=20380 fps=2397 q=-1.0 size=N/A time=00:13:20.96 bitrate=N/A speed=94.2x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c465.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c466.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c467.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c468.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c469.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c470.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c471.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c472.mp4' for writing
+frame=21536 fps=2393 q=-1.0 size=N/A time=00:14:09.13 bitrate=N/A speed=94.3x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c473.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c474.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c475.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c476.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c477.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c478.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c479.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c480.mp4' for writing
+frame=22690 fps=2388 q=-1.0 size=N/A time=00:14:57.30 bitrate=N/A speed=94.4x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c481.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c482.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c483.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c484.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c485.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c486.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c487.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c488.mp4' for writing
+frame=23861 fps=2386 q=-1.0 size=N/A time=00:15:46.13 bitrate=N/A speed=94.6x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c489.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c490.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c491.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c492.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c493.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c494.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c495.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c496.mp4' for writing
+frame=25041 fps=2385 q=-1.0 size=N/A time=00:16:35.20 bitrate=N/A speed=94.8x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c497.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c498.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c499.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c500.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c501.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c502.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c503.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c504.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c505.mp4' for writing
+frame=26256 fps=2387 q=-1.0 size=N/A time=00:17:25.80 bitrate=N/A speed=95.1x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c506.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c507.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c508.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c509.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c510.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c511.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c512.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c513.mp4' for writing
+frame=27439 fps=2386 q=-1.0 size=N/A time=00:18:15.25 bitrate=N/A speed=95.2x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c514.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c515.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c516.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c517.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c518.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c519.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c520.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c521.mp4' for writing
+frame=28609 fps=2384 q=-1.0 size=N/A time=00:19:03.97 bitrate=N/A speed=95.3x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c522.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c523.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c524.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c525.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c526.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c527.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c528.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c529.mp4' for writing
+frame=29761 fps=2381 q=-1.0 size=N/A time=00:19:52.12 bitrate=N/A speed=95.4x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c530.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c531.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c532.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c533.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c534.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c535.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c536.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c537.mp4' for writing
+frame=30917 fps=2378 q=-1.0 size=N/A time=00:20:40.38 bitrate=N/A speed=95.4x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c538.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c539.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c540.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c541.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c542.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c543.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c544.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c545.mp4' for writing
+frame=32081 fps=2376 q=-1.0 size=N/A time=00:21:28.93 bitrate=N/A speed=95.5x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c546.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c547.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c548.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c549.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c550.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c551.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c552.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c553.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c554.mp4' for writing
+frame=33271 fps=2376 q=-1.0 size=N/A time=00:22:18.58 bitrate=N/A speed=95.6x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c555.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c556.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c557.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c558.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c559.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c560.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c561.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c562.mp4' for writing
+frame=34454 fps=2376 q=-1.0 size=N/A time=00:23:07.81 bitrate=N/A speed=95.7x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c563.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c564.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c565.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c566.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c567.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c568.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c569.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c570.mp4' for writing
+frame=35636 fps=2375 q=-1.0 size=N/A time=00:23:57.18 bitrate=N/A speed=95.8x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c571.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c572.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c573.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c574.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c575.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c576.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c577.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c578.mp4' for writing
+frame=36822 fps=2375 q=-1.0 size=N/A time=00:24:46.74 bitrate=N/A speed=95.9x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c579.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c580.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c581.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c582.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c583.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c584.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c585.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c586.mp4' for writing
+frame=38021 fps=2376 q=-1.0 size=N/A time=00:25:36.78 bitrate=N/A speed=  96x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c587.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c588.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c589.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c590.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c591.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c592.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c593.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c594.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c595.mp4' for writing
+frame=39235 fps=2378 q=-1.0 size=N/A time=00:26:27.11 bitrate=N/A speed=96.2x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c596.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c597.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c598.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c599.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c600.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c601.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c602.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c603.mp4' for writing
+frame=40417 fps=2377 q=-1.0 size=N/A time=00:27:16.45 bitrate=N/A speed=96.2x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c604.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c605.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c606.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c607.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c608.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c609.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c610.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c611.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c612.mp4' for writing
+frame=41634 fps=2379 q=-1.0 size=N/A time=00:28:07.33 bitrate=N/A speed=96.4x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c613.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c614.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c615.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c616.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c617.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c618.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c619.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c620.mp4' for writing
+frame=42823 fps=2379 q=-1.0 size=N/A time=00:28:56.91 bitrate=N/A speed=96.5x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c621.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c622.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c623.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c624.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c625.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c626.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c627.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c628.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c629.mp4' for writing
+frame=44077 fps=2382 q=-1.0 size=N/A time=00:29:49.12 bitrate=N/A speed=96.7x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c630.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c631.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c632.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c633.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c634.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c635.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c636.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c637.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c638.mp4' for writing
+frame=45377 fps=2388 q=-1.0 size=N/A time=00:30:43.34 bitrate=N/A speed=  97x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c639.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c640.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c641.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c642.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c643.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c644.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c645.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c646.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c647.mp4' for writing
+frame=46668 fps=2393 q=-1.0 size=N/A time=00:31:37.21 bitrate=N/A speed=97.3x    
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c648.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c649.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c650.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c651.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c652.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c653.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c654.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c655.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c656.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c657.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c658.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c659.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c660.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c661.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c662.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c663.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c664.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c665.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c666.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c667.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c668.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c669.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c670.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c671.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c672.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c673.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c674.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c675.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c676.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c677.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c678.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c679.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c680.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c681.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c682.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c683.mp4' for writing
+[hls @ 0x556c7ed94940] Opening '/config/cache/transcodes/933c577566576d5cb077f99672c58f6c684.mp4' for writing
+[out#0/hls @ 0x556c7ec71000] video:2221801KiB audio:67685KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=51930 fps=2600 q=-1.0 Lsize=N/A time=00:35:16.94 bitrate=N/A speed= 106x    
