@@ -34,6 +34,8 @@ backup:
   retention: 31
 betaseries:
   token: ''
+captchaai:
+  captchaai_key: ''
 cinemaz:
   cookies: ''
   user_agent: ''
@@ -63,6 +65,7 @@ general:
   debug: false
   default_und_audio_lang: ''
   default_und_embedded_subtitles_lang: ''
+  disable_all_providers_ssl_verify: false
   dont_notify_manual_actions: false
   embedded_subs_show_desired: true
   embedded_subtitles_parser: ffprobe
@@ -89,6 +92,7 @@ general:
   movie_default_profile: ''
   movie_tag_enabled: false
   multithreading: true
+  notify_if_nothing_is_missing_for_signalr_event: false
   page_size: 25
   parse_embedded_audio_track: false
   path_mappings: []
@@ -101,6 +105,7 @@ general:
   serie_default_enabled: false
   serie_default_profile: ''
   serie_tag_enabled: false
+  show_live_badge: true
   single_language: false
   skip_hashing: false
   subfolder: current
@@ -112,6 +117,7 @@ general:
   upgrade_subs: true
   use_embedded_subs: true
   use_external_webhook: false
+  use_jellyfin: false
   use_plex: false
   use_postprocessing: false
   use_postprocessing_threshold: false
@@ -119,12 +125,24 @@ general:
   use_radarr: false
   use_scenename: true
   use_sonarr: true
+  use_whisper_fallback: false
+  use_whisper_fallback_series: false
   utf8_encode: true
   wanted_search_frequency: 6
   wanted_search_frequency_movie: 6
 hdbits:
   passkey: ''
   username: ''
+jellyfin:
+  apikey: ''
+  movie_library: []
+  movie_library_ids: []
+  refresh_method: immediate
+  series_library: []
+  series_library_ids: []
+  update_movie_library: false
+  update_series_library: false
+  url: ''
 jimaku:
   api_key: ''
   enable_ai_subs: false
@@ -150,18 +168,6 @@ log:
   ignore_case: false
   include_filter: ''
   use_regex: false
-movie_scores:
-  audio_codec: 3
-  edition: 1
-  hash: 119
-  hearing_impaired: 1
-  release_group: 13
-  resolution: 2
-  source: 7
-  streaming_service: 1
-  title: 60
-  video_codec: 2
-  year: 30
 napiprojekt:
   only_authors: false
   only_real_names: false
@@ -174,6 +180,9 @@ opensubtitlescom:
   password: t&S8$f89dOoYlSS
   use_hash: true
   username: agatha_182
+pipocas:
+  password: ''
+  username: ''
 plex:
   apikey: ''
   auth_method: apikey
@@ -202,8 +211,6 @@ plex:
   update_series_library: false
   user_id: ''
   username: ''
-podnapisi:
-  verify_ssl: true
 postgresql:
   database: ''
   enabled: false
@@ -238,19 +245,6 @@ radarr:
   ssl: false
   sync_only_monitored_movies: false
   use_ffprobe_cache: true
-series_scores:
-  audio_codec: 3
-  episode: 30
-  hash: 359
-  hearing_impaired: 1
-  release_group: 14
-  resolution: 2
-  season: 30
-  series: 180
-  source: 7
-  streaming_service: 1
-  video_codec: 2
-  year: 90
 sonarr:
   apikey: ecaa796027114489a1d5434e2d586ebe
   base_url: ''
@@ -272,13 +266,23 @@ sonarr:
   sync_only_monitored_series: false
   use_ffprobe_cache: true
 subdl:
+  ai_translate: false
   api_key: ''
+  include_ai_translated: false
 subf2m:
   user_agent: ''
   verify_ssl: true
+subsarr:
+  base_url: ''
+subsdump:
+  api_key: ''
+  base_url: ''
 subsource:
   apikey: ''
+subsro:
+  api_key: ''
 subsync:
+  auto_use_original_language: false
   checker:
     blacklisted_languages: []
     blacklisted_providers: []
@@ -289,9 +293,12 @@ subsync:
   no_fix_framerate: true
   subsync_movie_threshold: 70
   subsync_threshold: 90
+  use_original_language: false
   use_subsync: false
   use_subsync_movie_threshold: false
   use_subsync_threshold: false
+subtitlecat:
+  include_machine_translated: false
 subx:
   api_key: ''
 titlovi:
@@ -304,7 +311,8 @@ titulky:
   username: ''
 translator:
   default_score: 50
-  gemini_key: ''
+  gemini_batch_size: 300
+  gemini_keys: []
   gemini_model: gemini-2.0-flash
   lingarr_token: ''
   lingarr_url: http://lingarr:9876

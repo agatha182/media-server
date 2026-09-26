@@ -4222,3 +4222,631 @@
 2026-09-19 13:42:15.6|Info|RssSyncService|RSS Sync Completed. Reports found: 0, Reports grabbed: 0
 2026-09-19 13:43:27.1|Info|Microsoft.Hosting.Lifetime|Application is shutting down...
 2026-09-19 13:43:28.1|Info|ConsoleApp|Exiting main.
+2026-09-24 22:45:31.5|Info|Bootstrap|Starting Radarr - /app/radarr/bin/Radarr - Version 6.4.4.10685
+2026-09-24 22:45:31.5|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 22:45:31.5|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 22:45:31.8|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 22:45:31.9|Info|MigrationController|*** Migrating data source=/config/radarr.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-24 22:45:32.0|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-24 22:45:32.0|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-24 22:45:32.0|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-24 22:45:32.0|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-24 22:45:32.0|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0406589s
+2026-09-24 22:45:32.0|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-24 22:45:32.0|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0435029s
+2026-09-24 22:45:32.1|Info|MigrationController|*** Migrating data source=/config/logs.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-24 22:45:32.1|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-24 22:45:32.1|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-24 22:45:32.1|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-24 22:45:32.1|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-24 22:45:32.1|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0023871s
+2026-09-24 22:45:32.1|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-24 22:45:32.1|Info|FluentMigrator.Runner.MigrationRunner|=> 0.006713s
+2026-09-24 22:45:32.4|Info|ConfigureHostFilteringOptions|Allowed Hosts is not configured, accepting requests for any host
+2026-09-24 22:45:32.4|Info|Microsoft.Hosting.Lifetime|Now listening on: http://[::]:7878
+2026-09-24 22:45:32.6|Info|CommandExecutor|Starting 2 threads for tasks.
+2026-09-24 22:45:32.7|Info|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+2026-09-24 22:45:32.7|Info|Microsoft.Hosting.Lifetime|Hosting environment: Production
+2026-09-24 22:45:32.7|Info|Microsoft.Hosting.Lifetime|Content root path: /app/radarr/bin
+2026-09-24 22:45:32.7|Info|ManagedHttpDispatcher|IPv4 is available: True, IPv6 will be disabled
+2026-09-24 22:45:33.0|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-24 22:46:02.8|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-24 22:46:04.9|Info|RssSyncService|Starting RSS Sync
+2026-09-24 22:46:04.9|Warn|FetchAndParseRssService|No available indexers. check your configuration.
+2026-09-24 22:46:04.9|Info|DownloadDecisionMaker|No results found
+2026-09-24 22:46:04.9|Info|RssSyncService|RSS Sync Completed. Reports found: 0, Reports grabbed: 0
+2026-09-24 22:46:05.2|Info|RecycleBinProvider|Recycle Bin has not been configured, cannot cleanup.
+2026-09-24 22:46:05.2|Info|HousekeepingService|Running housecleaning tasks
+2026-09-24 22:46:05.2|Info|Database|Vacuuming Log database
+2026-09-24 22:46:05.2|Info|Database|Log database compressed
+2026-09-24 22:46:05.2|Info|Database|Vacuuming Main database
+2026-09-24 22:46:05.2|Info|Database|Main database compressed
+2026-09-24 22:47:42.7|Warn|DownloadMonitoringService|Unable to retrieve queue and history items from qBittorrent
+
+[v6.4.4.10685] NzbDrone.Core.Download.Clients.DownloadClientException: Failed to connect to qBittorrent, check your settings.
+ ---> System.Net.WebException: Http request timed out
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 113
+   --- End of inner exception stack trace ---
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 141
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./NzbDrone.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 35
+   --- End of inner exception stack trace ---
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 67
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.FetchProxy(QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 81
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.<>c__DisplayClass7_0.<GetProxyCache>b__0() in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 76
+   at NzbDrone.Common.Cache.Cached`1.Get(String key, Func`1 function, Nullable`1 lifeTime) in ./NzbDrone.Common/Cache/Cached.cs:line 98
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxyCache(QBittorrentSettings settings, Boolean force) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 76
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxy(QBittorrentSettings settings, Boolean force) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 59
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.get_Proxy() in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 49
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.GetItems() in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 220
+   at NzbDrone.Core.Download.TrackedDownloads.DownloadMonitoringService.ProcessClientDownloads(IDownloadClient downloadClient) in ./NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:line 94
+
+
+2026-09-24 22:47:43.8|Warn|RadarrErrorPipeline|Invalid request Validation failed: 
+ -- Path: 'Path' must not be empty.
+ -- RootFolderPath: 'Root Folder Path' must not be empty.
+2026-09-24 22:48:35.9|Info|AddMovieService|Adding Movie [Oppenheimer (2023)][tt15398776, 872585] Path: [/data/filmes/Oppenheimer (2023)]
+2026-09-24 22:48:36.0|Info|RefreshMovieService|Updating info for Oppenheimer
+2026-09-24 22:48:36.1|Info|MediaCoverService|Downloading Poster for [Oppenheimer (2023)][tt15398776, 872585] https://image.tmdb.org/t/p/original/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg
+2026-09-24 22:48:36.1|Info|DiskScanService|Scanning disk for Oppenheimer
+2026-09-24 22:48:36.1|Info|DiskScanService|Completed scanning disk for Oppenheimer
+2026-09-24 22:48:36.1|Info|MovieScannedHandler|[Oppenheimer] was recently added, performing post-add actions
+2026-09-24 22:48:36.1|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-24 22:48:36.1|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-24 22:48:36.1|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-24 22:48:36.1|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-24 22:48:36.1|Info|MetadataService|Movie folder does not exist, skipping metadata creation
+2026-09-24 22:48:37.4|Info|MediaCoverService|Downloading Fanart for [Oppenheimer (2023)][tt15398776, 872585] https://image.tmdb.org/t/p/original/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg
+2026-09-24 22:48:39.3|Info|MetadataService|Movie folder does not exist, skipping metadata image creation
+2026-09-24 22:48:45.5|Info|ReleaseSearchService|Searching indexers for [Oppenheimer]. 0 active indexers
+2026-09-24 22:48:45.5|Info|DownloadDecisionMaker|No results found
+2026-09-24 22:49:17.8|Info|ReleaseSearchService|Searching indexers for [Oppenheimer]. 0 active indexers
+2026-09-24 22:49:17.8|Info|DownloadDecisionMaker|No results found
+2026-09-24 22:50:42.8|Warn|DownloadMonitoringService|Unable to retrieve queue and history items from qBittorrent
+
+[v6.4.4.10685] NzbDrone.Core.Download.Clients.DownloadClientException: Failed to connect to qBittorrent, check your settings.
+ ---> System.Net.WebException: Http request timed out
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 113
+   --- End of inner exception stack trace ---
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 141
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./NzbDrone.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 35
+   --- End of inner exception stack trace ---
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 67
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.FetchProxy(QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 81
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.<>c__DisplayClass7_0.<GetProxyCache>b__0() in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 76
+   at NzbDrone.Common.Cache.Cached`1.Get(String key, Func`1 function, Nullable`1 lifeTime)
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxyCache(QBittorrentSettings settings, Boolean force) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 76
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxy(QBittorrentSettings settings, Boolean force) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 59
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.get_Proxy() in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 49
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.GetItems() in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 220
+   at NzbDrone.Core.Download.TrackedDownloads.DownloadMonitoringService.ProcessClientDownloads(IDownloadClient downloadClient) in ./NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:line 94
+
+
+2026-09-24 22:51:46.9|Info|ReleaseSearchService|Searching indexers for [Oppenheimer]. 0 active indexers
+2026-09-24 22:51:46.9|Info|DownloadDecisionMaker|No results found
+2026-09-24 22:53:42.8|Warn|DownloadMonitoringService|Unable to retrieve queue and history items from qBittorrent
+
+[v6.4.4.10685] NzbDrone.Core.Download.Clients.DownloadClientException: Failed to connect to qBittorrent, check your settings.
+ ---> System.Net.WebException: Http request timed out
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 113
+   --- End of inner exception stack trace ---
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 141
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./NzbDrone.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 35
+   --- End of inner exception stack trace ---
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 67
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.FetchProxy(QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 81
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.<>c__DisplayClass7_0.<GetProxyCache>b__0() in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 76
+   at NzbDrone.Common.Cache.Cached`1.Get(String key, Func`1 function, Nullable`1 lifeTime)
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxyCache(QBittorrentSettings settings, Boolean force) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 76
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxy(QBittorrentSettings settings, Boolean force) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 59
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.get_Proxy() in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 49
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.GetItems() in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 220
+   at NzbDrone.Core.Download.TrackedDownloads.DownloadMonitoringService.ProcessClientDownloads(IDownloadClient downloadClient) in ./NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:line 94
+
+
+2026-09-24 22:56:42.8|Warn|DownloadMonitoringService|Unable to retrieve queue and history items from qBittorrent
+
+[v6.4.4.10685] NzbDrone.Core.Download.Clients.DownloadClientException: Failed to connect to qBittorrent, check your settings.
+ ---> System.Net.WebException: Http request timed out
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 113
+   --- End of inner exception stack trace ---
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 141
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./NzbDrone.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 35
+   --- End of inner exception stack trace ---
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 67
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.FetchProxy(QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 81
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.<>c__DisplayClass7_0.<GetProxyCache>b__0() in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 76
+   at NzbDrone.Common.Cache.Cached`1.Get(String key, Func`1 function, Nullable`1 lifeTime)
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxyCache(QBittorrentSettings settings, Boolean force) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 76
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxy(QBittorrentSettings settings, Boolean force) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 59
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.get_Proxy() in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 49
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.GetItems() in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 220
+   at NzbDrone.Core.Download.TrackedDownloads.DownloadMonitoringService.ProcessClientDownloads(IDownloadClient downloadClient) in ./NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:line 94
+
+
+2026-09-24 22:59:42.9|Warn|DownloadMonitoringService|Unable to retrieve queue and history items from qBittorrent
+
+[v6.4.4.10685] NzbDrone.Core.Download.Clients.DownloadClientException: Failed to connect to qBittorrent, check your settings.
+ ---> System.Net.WebException: Http request timed out
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 113
+   --- End of inner exception stack trace ---
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 141
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./NzbDrone.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 35
+   --- End of inner exception stack trace ---
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 67
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.FetchProxy(QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 81
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.<>c__DisplayClass7_0.<GetProxyCache>b__0() in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 76
+   at NzbDrone.Common.Cache.Cached`1.Get(String key, Func`1 function, Nullable`1 lifeTime)
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxyCache(QBittorrentSettings settings, Boolean force) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 76
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxy(QBittorrentSettings settings, Boolean force) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 59
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.get_Proxy() in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 49
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.GetItems() in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 220
+   at NzbDrone.Core.Download.TrackedDownloads.DownloadMonitoringService.ProcessClientDownloads(IDownloadClient downloadClient) in ./NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:line 94
+
+
+2026-09-24 23:01:39.0|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-24 23:03:35.9|Warn|RadarrErrorPipeline|Invalid request Validation failed: 
+ -- : Query successful, but no results in the configured categories were returned from your indexer. This may be an issue with the indexer or your indexer category settings.
+2026-09-24 23:03:39.9|Warn|RadarrErrorPipeline|Invalid request Validation failed: 
+ -- : Query successful, but no results in the configured categories were returned from your indexer. This may be an issue with the indexer or your indexer category settings.
+2026-09-24 23:03:48.0|Info|ReleaseSearchService|Searching indexers for [Oppenheimer]. 0 active indexers
+2026-09-24 23:03:48.0|Info|DownloadDecisionMaker|No results found
+2026-09-24 23:04:42.9|Warn|DownloadMonitoringService|Unable to retrieve queue and history items from qBittorrent
+
+[v6.4.4.10685] NzbDrone.Core.Download.Clients.DownloadClientException: Failed to connect to qBittorrent, please check your settings.
+ ---> System.Net.WebException: Http request timed out
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 113
+   --- End of inner exception stack trace ---
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 141
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./NzbDrone.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./NzbDrone.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.ProcessRequest(HttpRequestBuilder requestBuilder, QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 404
+   --- End of inner exception stack trace ---
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.ProcessRequest(HttpRequestBuilder requestBuilder, QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 425
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.GetApiVersion(QBittorrentSettings settings) in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 74
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.GetItems() in ./NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 220
+   at NzbDrone.Core.Download.TrackedDownloads.DownloadMonitoringService.ProcessClientDownloads(IDownloadClient downloadClient) in ./NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:line 94
+
+
+2026-09-24 23:04:56.6|Info|Microsoft.Hosting.Lifetime|Application is shutting down...
+2026-09-24 23:04:56.6|Info|AppLifetime|Application stopped without restart pending
+2026-09-24 23:04:56.7|Info|Bootstrap|Radarr has shut down completely
+2026-09-24 23:04:56.7|Info|ConsoleApp|Exiting main.
+2026-09-24 23:05:12.6|Info|Bootstrap|Starting Radarr - /app/radarr/bin/Radarr - Version 6.4.4.10685
+2026-09-24 23:05:12.7|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 23:05:12.7|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 23:05:12.9|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 23:05:13.0|Info|MigrationController|*** Migrating data source=/config/radarr.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-24 23:05:13.1|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-24 23:05:13.1|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-24 23:05:13.1|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-24 23:05:13.2|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-24 23:05:13.2|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0337883s
+2026-09-24 23:05:13.2|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-24 23:05:13.2|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0365381s
+2026-09-24 23:05:13.2|Info|MigrationController|*** Migrating data source=/config/logs.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-24 23:05:13.2|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-24 23:05:13.2|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-24 23:05:13.2|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-24 23:05:13.2|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-24 23:05:13.2|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0105347s
+2026-09-24 23:05:13.2|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-24 23:05:13.2|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0108061s
+2026-09-24 23:05:13.6|Info|ConfigureHostFilteringOptions|Allowed Hosts is not configured, accepting requests for any host
+2026-09-24 23:05:13.6|Info|Microsoft.Hosting.Lifetime|Now listening on: http://[::]:7878
+2026-09-24 23:05:13.7|Info|CommandExecutor|Starting 2 threads for tasks.
+2026-09-24 23:05:13.8|Info|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+2026-09-24 23:05:13.8|Info|Microsoft.Hosting.Lifetime|Hosting environment: Production
+2026-09-24 23:05:13.8|Info|Microsoft.Hosting.Lifetime|Content root path: /app/radarr/bin
+2026-09-24 23:05:13.9|Info|ManagedHttpDispatcher|IPv4 is available: True, IPv6 will be disabled
+2026-09-24 23:05:14.1|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-24 23:07:01.8|Info|ReleaseSearchService|Searching indexers for [Oppenheimer]. 0 active indexers
+2026-09-24 23:07:01.8|Info|DownloadDecisionMaker|No results found
+2026-09-24 23:07:05.2|Info|MovieSearchService|Performing search for 1 movies
+2026-09-24 23:07:05.2|Info|ReleaseSearchService|Searching indexers for [Oppenheimer]. 0 active indexers
+2026-09-24 23:07:05.2|Info|DownloadDecisionMaker|No results found
+2026-09-24 23:07:05.2|Info|MovieSearchService|Completed search for 1 movies. 0 reports downloaded.
+2026-09-24 23:07:12.2|Info|RefreshMovieService|Updating info for Oppenheimer
+2026-09-24 23:07:12.3|Info|DiskScanService|Scanning disk for Oppenheimer
+2026-09-24 23:07:12.3|Info|DiskScanService|Completed scanning disk for Oppenheimer
+2026-09-24 23:07:12.3|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-24 23:07:12.3|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-24 23:07:12.4|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-24 23:07:12.4|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-24 23:07:12.4|Info|MetadataService|Movie folder does not exist, skipping metadata creation
+2026-09-24 23:08:21.7|Info|MovieService|Deleted movie [Oppenheimer (2023)][tt15398776, 872585]
+2026-09-24 23:08:53.8|Info|AddMovieService|Adding Movie [Oppenheimer (2023)][tt15398776, 872585] Path: [/data/filmes/Oppenheimer (2023)]
+2026-09-24 23:08:53.8|Info|RefreshMovieService|Updating info for Oppenheimer
+2026-09-24 23:08:53.9|Info|DiskScanService|Scanning disk for Oppenheimer
+2026-09-24 23:08:53.9|Info|MediaCoverService|Downloading Poster for [Oppenheimer (2023)][tt15398776, 872585] https://image.tmdb.org/t/p/original/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg
+2026-09-24 23:08:53.9|Info|DiskScanService|Completed scanning disk for Oppenheimer
+2026-09-24 23:08:53.9|Info|MovieScannedHandler|[Oppenheimer] was recently added, performing post-add actions
+2026-09-24 23:08:53.9|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-24 23:08:53.9|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-24 23:08:53.9|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-24 23:08:53.9|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-24 23:08:53.9|Info|MetadataService|Movie folder does not exist, skipping metadata creation
+2026-09-24 23:08:54.9|Info|MediaCoverService|Downloading Fanart for [Oppenheimer (2023)][tt15398776, 872585] https://image.tmdb.org/t/p/original/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg
+2026-09-24 23:08:56.7|Info|MetadataService|Movie folder does not exist, skipping metadata image creation
+2026-09-24 23:08:57.7|Info|ReleaseSearchService|Searching indexers for [Oppenheimer]. 0 active indexers
+2026-09-24 23:08:57.7|Info|DownloadDecisionMaker|No results found
+2026-09-24 23:09:13.5|Info|AddMovieService|Adding Movie [Joker (2019)][tt7286456, 475557] Path: [/data/filmes/Joker (2019)]
+2026-09-24 23:09:13.5|Info|RefreshMovieService|Updating info for Joker
+2026-09-24 23:09:13.7|Info|AddMovieCollectionService|Adding Collection Joker Collection[987044]
+2026-09-24 23:09:13.7|Info|RefreshCollectionService|Updating info for Joker Collection
+2026-09-24 23:09:13.8|Info|MediaCoverService|Downloading Poster for [Joker (2019)][tt7286456, 475557] https://image.tmdb.org/t/p/original/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg
+2026-09-24 23:09:13.8|Info|DiskScanService|Scanning disk for Joker
+2026-09-24 23:09:13.8|Info|DiskScanService|Completed scanning disk for Joker
+2026-09-24 23:09:13.8|Info|MovieScannedHandler|[Joker] was recently added, performing post-add actions
+2026-09-24 23:09:13.8|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-24 23:09:13.8|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-24 23:09:13.8|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-24 23:09:13.8|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-24 23:09:13.8|Info|MetadataService|Movie folder does not exist, skipping metadata creation
+2026-09-24 23:09:14.2|Info|MediaCoverService|Downloading Fanart for [Joker (2019)][tt7286456, 475557] https://image.tmdb.org/t/p/original/rlay2M5QYvi6igbGcFjq8jxeusY.jpg
+2026-09-24 23:09:15.2|Info|MetadataService|Movie folder does not exist, skipping metadata image creation
+2026-09-24 23:09:16.4|Info|ReleaseSearchService|Searching indexers for [Joker]. 0 active indexers
+2026-09-24 23:09:16.4|Info|DownloadDecisionMaker|No results found
+2026-09-24 23:09:23.6|Info|ReleaseSearchService|Searching indexers for [Oppenheimer]. 0 active indexers
+2026-09-24 23:09:23.6|Info|DownloadDecisionMaker|No results found
+2026-09-24 23:10:57.9|Warn|RadarrErrorPipeline|Invalid request Validation failed: 
+ -- : Query successful, but no results in the configured categories were returned from your indexer. This may be an issue with the indexer or your indexer category settings.
+2026-09-24 23:10:59.7|Warn|RadarrErrorPipeline|Invalid request Validation failed: 
+ -- : Query successful, but no results in the configured categories were returned from your indexer. This may be an issue with the indexer or your indexer category settings.
+2026-09-24 23:12:29.2|Warn|RadarrErrorPipeline|Invalid request Validation failed: 
+ -- : Query successful, but no results in the configured categories were returned from your indexer. This may be an issue with the indexer or your indexer category settings.
+2026-09-24 23:12:31.1|Warn|RadarrErrorPipeline|Invalid request Validation failed: 
+ -- : Query successful, but no results in the configured categories were returned from your indexer. This may be an issue with the indexer or your indexer category settings.
+2026-09-24 23:16:14.0|Info|RssSyncService|Starting RSS Sync
+2026-09-24 23:16:14.0|Warn|FetchAndParseRssService|No available indexers. check your configuration.
+2026-09-24 23:16:14.0|Info|DownloadDecisionMaker|No results found
+2026-09-24 23:16:14.0|Info|RssSyncService|RSS Sync Completed. Reports found: 0, Reports grabbed: 0
+2026-09-24 23:20:44.0|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-24 23:37:33.3|Info|ReleaseSearchService|Searching indexers for [Oppenheimer]. 1 active indexers
+2026-09-24 23:37:34.2|Info|DownloadDecisionMaker|Processing 40 releases
+2026-09-24 23:38:18.5|Info|DownloadService|Report for Oppenheimer (2023) sent to qBittorrent from indexer LimeTorrents (Prowlarr). Oppenheimer 2023 1080p IMAX BluRay x265 AAC5 1 GYPSY
+2026-09-24 23:46:14.2|Info|RssSyncService|Starting RSS Sync
+2026-09-24 23:46:14.4|Info|DownloadDecisionMaker|Processing 82 releases
+2026-09-24 23:46:14.4|Info|RssSyncService|RSS Sync Completed. Reports found: 82, Reports grabbed: 0
+2026-09-24 23:58:28.4|Info|Microsoft.Hosting.Lifetime|Application is shutting down...
+2026-09-24 23:58:28.4|Info|AppLifetime|Application stopped without restart pending
+2026-09-24 23:58:28.5|Info|Bootstrap|Radarr has shut down completely
+2026-09-24 23:58:28.6|Info|ConsoleApp|Exiting main.
+2026-09-24 23:59:15.0|Info|Bootstrap|Starting Radarr - /app/radarr/bin/Radarr - Version 6.4.4.10685
+2026-09-24 23:59:15.1|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 23:59:15.1|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 23:59:15.5|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 23:59:15.7|Info|MigrationController|*** Migrating data source=/config/radarr.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-24 23:59:15.8|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-24 23:59:15.8|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-24 23:59:15.8|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-24 23:59:15.9|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-24 23:59:15.9|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0529187s
+2026-09-24 23:59:15.9|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-24 23:59:15.9|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0566146s
+2026-09-24 23:59:15.9|Info|MigrationController|*** Migrating data source=/config/logs.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-24 23:59:16.0|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-24 23:59:16.0|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-24 23:59:16.0|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-24 23:59:16.0|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-24 23:59:16.0|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0134711s
+2026-09-24 23:59:16.0|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-24 23:59:16.0|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0138081s
+2026-09-24 23:59:16.4|Info|ConfigureHostFilteringOptions|Allowed Hosts is not configured, accepting requests for any host
+2026-09-24 23:59:16.4|Info|Microsoft.Hosting.Lifetime|Now listening on: http://[::]:7878
+2026-09-24 23:59:16.7|Info|CommandExecutor|Starting 2 threads for tasks.
+2026-09-24 23:59:16.8|Info|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+2026-09-24 23:59:16.8|Info|Microsoft.Hosting.Lifetime|Hosting environment: Production
+2026-09-24 23:59:16.8|Info|Microsoft.Hosting.Lifetime|Content root path: /app/radarr/bin
+2026-09-24 23:59:16.9|Info|ManagedHttpDispatcher|IPv4 is available: True, IPv6 will be disabled
+2026-09-24 23:59:17.2|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-24 23:59:47.3|Info|MovieService|Assigning file [Oppenheimer 2023 1080p IMAX BluRay x265 AAC5 1-GYPSY.mkv] to movie [[Oppenheimer (2023)][tt15398776, 872585]]
+2026-09-25 00:14:46.9|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-25 00:16:17.0|Info|RssSyncService|Starting RSS Sync
+2026-09-25 00:16:17.3|Info|DownloadDecisionMaker|Processing 85 releases
+2026-09-25 00:16:17.3|Info|RssSyncService|RSS Sync Completed. Reports found: 85, Reports grabbed: 0
+2026-09-25 00:46:47.4|Info|RssSyncService|Starting RSS Sync
+2026-09-25 00:46:47.5|Info|DownloadDecisionMaker|Processing 99 releases
+2026-09-25 00:46:47.6|Info|RssSyncService|RSS Sync Completed. Reports found: 99, Reports grabbed: 0
+2026-09-25 01:16:47.6|Info|RssSyncService|Starting RSS Sync
+2026-09-25 01:16:47.8|Info|DownloadDecisionMaker|Processing 115 releases
+2026-09-25 01:16:47.8|Info|RssSyncService|RSS Sync Completed. Reports found: 115, Reports grabbed: 0
+2026-09-25 01:46:48.0|Info|RssSyncService|Starting RSS Sync
+2026-09-25 01:46:48.2|Info|DownloadDecisionMaker|Processing 101 releases
+2026-09-25 01:46:48.2|Info|RssSyncService|RSS Sync Completed. Reports found: 101, Reports grabbed: 0
+2026-09-25 02:12:04.3|Info|Microsoft.Hosting.Lifetime|Application is shutting down...
+2026-09-25 02:12:04.3|Info|AppLifetime|Application stopped without restart pending
+2026-09-25 02:12:04.4|Info|Bootstrap|Radarr has shut down completely
+2026-09-25 02:12:04.4|Info|ConsoleApp|Exiting main.
+2026-09-25 20:20:25.3|Info|Bootstrap|Starting Radarr - /app/radarr/bin/Radarr - Version 6.4.4.10685
+2026-09-25 20:20:25.3|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-25 20:20:25.4|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-25 20:20:25.6|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-25 20:20:25.8|Info|MigrationController|*** Migrating data source=/config/radarr.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-25 20:20:25.9|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-25 20:20:25.9|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-25 20:20:25.9|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-25 20:20:25.9|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-25 20:20:25.9|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0439194s
+2026-09-25 20:20:25.9|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-25 20:20:25.9|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0474551s
+2026-09-25 20:20:26.0|Info|MigrationController|*** Migrating data source=/config/logs.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-25 20:20:26.0|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-25 20:20:26.0|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-25 20:20:26.0|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-25 20:20:26.0|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-25 20:20:26.0|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0056199s
+2026-09-25 20:20:26.0|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-25 20:20:26.0|Info|FluentMigrator.Runner.MigrationRunner|=> 0.00587s
+2026-09-25 20:20:26.3|Info|ConfigureHostFilteringOptions|Allowed Hosts is not configured, accepting requests for any host
+2026-09-25 20:20:26.3|Info|Microsoft.Hosting.Lifetime|Now listening on: http://[::]:7878
+2026-09-25 20:20:26.5|Info|CommandExecutor|Starting 2 threads for tasks.
+2026-09-25 20:20:26.6|Info|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+2026-09-25 20:20:26.6|Info|Microsoft.Hosting.Lifetime|Hosting environment: Production
+2026-09-25 20:20:26.6|Info|Microsoft.Hosting.Lifetime|Content root path: /app/radarr/bin
+2026-09-25 20:20:31.6|Info|ManagedHttpDispatcher|IPv4 is available: True, IPv6 will be disabled
+2026-09-25 20:20:34.7|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-25 20:20:58.6|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-25 20:20:58.6|Info|BackupService|Starting Backup
+2026-09-25 20:20:58.9|Info|RssSyncService|Starting RSS Sync
+2026-09-25 20:21:01.0|Warn|Torznab|Indexer LimeTorrents (Prowlarr) rss sync didn't cover the period between 09/25/2026 04:42:48 and 09/25/2026 21:21:00 UTC. Search may be required.
+2026-09-25 20:21:01.1|Info|DownloadDecisionMaker|Processing 124 releases
+2026-09-25 20:21:01.2|Info|RssSyncService|RSS Sync Completed. Reports found: 124, Reports grabbed: 0
+2026-09-25 20:35:58.7|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-25 20:51:28.9|Info|RssSyncService|Starting RSS Sync
+2026-09-25 20:51:29.0|Info|DownloadDecisionMaker|Processing 136 releases
+2026-09-25 20:51:29.1|Info|RssSyncService|RSS Sync Completed. Reports found: 136, Reports grabbed: 0
+2026-09-25 21:21:29.2|Info|RssSyncService|Starting RSS Sync
+2026-09-25 21:21:29.4|Info|DownloadDecisionMaker|Processing 130 releases
+2026-09-25 21:21:29.5|Info|RssSyncService|RSS Sync Completed. Reports found: 130, Reports grabbed: 0
+2026-09-25 21:51:59.6|Info|RssSyncService|Starting RSS Sync
+2026-09-25 21:51:59.8|Info|DownloadDecisionMaker|Processing 124 releases
+2026-09-25 21:51:59.9|Info|RssSyncService|RSS Sync Completed. Reports found: 124, Reports grabbed: 0
+2026-09-25 22:22:29.9|Info|RssSyncService|Starting RSS Sync
+2026-09-25 22:22:30.1|Info|DownloadDecisionMaker|Processing 112 releases
+2026-09-25 22:22:30.2|Info|RssSyncService|RSS Sync Completed. Reports found: 112, Reports grabbed: 0
+2026-09-25 22:46:30.2|Info|RecycleBinProvider|Recycle Bin has not been configured, cannot cleanup.
+2026-09-25 22:46:30.2|Info|HousekeepingService|Running housecleaning tasks
+2026-09-25 22:46:30.3|Info|Database|Vacuuming Log database
+2026-09-25 22:46:30.3|Info|Database|Log database compressed
+2026-09-25 22:46:30.3|Info|Database|Vacuuming Main database
+2026-09-25 22:46:30.3|Info|Database|Main database compressed
+2026-09-25 22:46:30.3|Info|RefreshMovieService|Updating info for Oppenheimer
+2026-09-25 22:46:30.5|Info|DiskScanService|Scanning disk for Oppenheimer
+2026-09-25 22:46:30.5|Info|DiskScanService|Completed scanning disk for Oppenheimer
+2026-09-25 22:46:30.5|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-25 22:46:30.5|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-25 22:46:30.5|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-25 22:46:30.5|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-25 22:46:30.5|Info|DiskScanService|Scanning disk for Joker
+2026-09-25 22:46:30.5|Info|DiskScanService|Completed scanning disk for Joker
+2026-09-25 22:46:30.5|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-25 22:46:30.5|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-25 22:46:30.5|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-25 22:46:30.5|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-25 22:46:30.5|Info|MetadataService|Movie folder does not exist, skipping metadata creation
+2026-09-25 22:52:30.3|Info|RssSyncService|Starting RSS Sync
+2026-09-25 22:52:30.5|Info|DownloadDecisionMaker|Processing 106 releases
+2026-09-25 22:52:30.6|Info|RssSyncService|RSS Sync Completed. Reports found: 106, Reports grabbed: 0
+2026-09-25 23:23:00.6|Info|RssSyncService|Starting RSS Sync
+2026-09-25 23:23:00.8|Info|DownloadDecisionMaker|Processing 101 releases
+2026-09-25 23:23:00.9|Info|RssSyncService|RSS Sync Completed. Reports found: 101, Reports grabbed: 0
+2026-09-25 23:53:30.9|Info|RssSyncService|Starting RSS Sync
+2026-09-25 23:53:31.1|Info|DownloadDecisionMaker|Processing 112 releases
+2026-09-25 23:53:31.2|Info|RssSyncService|RSS Sync Completed. Reports found: 112, Reports grabbed: 0
+2026-09-26 00:23:31.3|Info|RssSyncService|Starting RSS Sync
+2026-09-26 00:23:31.5|Info|DownloadDecisionMaker|Processing 135 releases
+2026-09-26 00:23:31.6|Info|RssSyncService|RSS Sync Completed. Reports found: 135, Reports grabbed: 0
+2026-09-26 00:41:19.8|Info|Microsoft.Hosting.Lifetime|Application is shutting down...
+2026-09-26 00:41:19.8|Info|AppLifetime|Application stopped without restart pending
+2026-09-26 00:41:19.9|Info|Bootstrap|Radarr has shut down completely
+2026-09-26 00:41:19.9|Info|ConsoleApp|Exiting main.
+2026-09-26 09:54:03.3|Info|Bootstrap|Starting Radarr - /app/radarr/bin/Radarr - Version 6.4.4.10685
+2026-09-26 09:54:03.4|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-26 09:54:03.5|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-26 09:54:03.7|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-26 09:54:03.8|Info|MigrationController|*** Migrating data source=/config/radarr.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-26 09:54:03.9|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-26 09:54:03.9|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-26 09:54:03.9|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-26 09:54:04.0|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-26 09:54:04.0|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0419431s
+2026-09-26 09:54:04.0|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-26 09:54:04.0|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0452774s
+2026-09-26 09:54:04.0|Info|MigrationController|*** Migrating data source=/config/logs.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-26 09:54:04.0|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-26 09:54:04.0|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-26 09:54:04.0|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-26 09:54:04.0|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-26 09:54:04.0|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0063011s
+2026-09-26 09:54:04.0|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-26 09:54:04.0|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0065506s
+2026-09-26 09:54:04.3|Info|ConfigureHostFilteringOptions|Allowed Hosts is not configured, accepting requests for any host
+2026-09-26 09:54:04.3|Info|Microsoft.Hosting.Lifetime|Now listening on: http://[::]:7878
+2026-09-26 09:54:04.5|Info|CommandExecutor|Starting 2 threads for tasks.
+2026-09-26 09:54:04.6|Info|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+2026-09-26 09:54:04.6|Info|Microsoft.Hosting.Lifetime|Hosting environment: Production
+2026-09-26 09:54:04.6|Info|Microsoft.Hosting.Lifetime|Content root path: /app/radarr/bin
+2026-09-26 09:54:09.7|Info|ManagedHttpDispatcher|IPv4 is available: True, IPv6 will be disabled
+2026-09-26 09:54:12.6|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-26 09:54:35.8|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-26 09:54:35.8|Info|RssSyncService|Starting RSS Sync
+2026-09-26 09:54:38.0|Warn|Torznab|Indexer LimeTorrents (Prowlarr) rss sync didn't cover the period between 09/26/2026 03:20:31 and 09/26/2026 11:54:36 UTC. Search may be required.
+2026-09-26 09:54:38.0|Info|DownloadDecisionMaker|Processing 127 releases
+2026-09-26 09:54:38.2|Info|RssSyncService|RSS Sync Completed. Reports found: 127, Reports grabbed: 0
+2026-09-26 10:09:36.0|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-26 10:19:41.0|Info|Microsoft.Hosting.Lifetime|Application is shutting down...
+2026-09-26 10:19:41.0|Info|AppLifetime|Application stopped without restart pending
+2026-09-26 10:19:41.0|Info|Bootstrap|Radarr has shut down completely
+2026-09-26 10:19:41.0|Info|ConsoleApp|Exiting main.
+2026-09-26 10:20:25.1|Info|Bootstrap|Starting Radarr - /app/radarr/bin/Radarr - Version 6.4.4.10685
+2026-09-26 10:20:25.2|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-26 10:20:25.2|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-26 10:20:25.4|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-26 10:20:25.5|Info|MigrationController|*** Migrating data source=/config/radarr.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-26 10:20:25.6|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-26 10:20:25.6|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-26 10:20:25.6|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-26 10:20:25.6|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-26 10:20:25.6|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0329555s
+2026-09-26 10:20:25.6|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-26 10:20:25.6|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0358696s
+2026-09-26 10:20:25.7|Info|MigrationController|*** Migrating data source=/config/logs.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-26 10:20:25.7|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-26 10:20:25.7|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-26 10:20:25.7|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-26 10:20:25.7|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-26 10:20:25.7|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0131515s
+2026-09-26 10:20:25.7|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-26 10:20:25.7|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0135031s
+2026-09-26 10:20:26.0|Info|ConfigureHostFilteringOptions|Allowed Hosts is not configured, accepting requests for any host
+2026-09-26 10:20:26.0|Info|Microsoft.Hosting.Lifetime|Now listening on: http://[::]:7878
+2026-09-26 10:20:26.2|Info|CommandExecutor|Starting 2 threads for tasks.
+2026-09-26 10:20:26.3|Info|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+2026-09-26 10:20:26.3|Info|Microsoft.Hosting.Lifetime|Hosting environment: Production
+2026-09-26 10:20:26.3|Info|Microsoft.Hosting.Lifetime|Content root path: /app/radarr/bin
+2026-09-26 10:20:26.3|Info|ManagedHttpDispatcher|IPv4 is available: True, IPv6 will be disabled
+2026-09-26 10:20:26.5|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-26 10:23:59.7|Error|RadarrErrorPipeline|[POST /api/v3/indexer]
+
+[v6.4.4.10685] code = Constraint (19), message = System.Data.SQLite.SQLiteException (0x87AF202F): constraint failed
+UNIQUE constraint failed: Indexers.Name
+   at System.Data.SQLite.SQLite3.Step(SQLiteStatement stmt)
+   at System.Data.SQLite.SQLiteDataReader.NextResult()
+   at System.Data.SQLite.SQLiteDataReader..ctor(SQLiteCommand cmd, CommandBehavior behave)
+   at System.Data.SQLite.SQLiteCommand.ExecuteReader(CommandBehavior behavior)
+   at System.Data.SQLite.SQLiteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Dapper.SqlMapper.ExecuteReaderWithFlagsFallback(IDbCommand cmd, Boolean wasClosed, CommandBehavior behavior) in /_/Dapper/SqlMapper.cs:line 1189
+   at Dapper.SqlMapper.QueryMultipleImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 1156
+   at Dapper.SqlMapper.QueryMultiple(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 1132
+   at NzbDrone.Core.Datastore.BasicRepository`1.<>c.<Insert>b__24_0(ValueTuple`4 state, CancellationToken _) in ./NzbDrone.Core/Datastore/BasicRepository.cs:line 214
+   at Polly.ResiliencePipeline.<>c__36`2.<Execute>b__36_0(ResilienceContext context, ValueTuple`2 state)
+   at Polly.Utils.Pipeline.PipelineComponent.<>c__8`2.<ExecuteCoreSync>b__8_0(ResilienceContext context, ValueTuple`2 state)
+--- End of stack trace from previous location ---
+   at Polly.Outcome`1.GetResultOrRethrow()
+   at Polly.Utils.Pipeline.PipelineComponent.ExecuteCoreSync[TResult,TState](Func`3 callback, ResilienceContext context, TState state)
+   at Polly.ResiliencePipeline.Execute[TResult,TState](Func`3 callback, TState state, CancellationToken cancellationToken)
+   at NzbDrone.Core.Datastore.BasicRepository`1.Insert(IDbConnection connection, IDbTransaction transaction, TModel model) in ./NzbDrone.Core/Datastore/BasicRepository.cs:line 212
+   at NzbDrone.Core.Datastore.BasicRepository`1.Insert(TModel model) in ./NzbDrone.Core/Datastore/BasicRepository.cs:line 170
+   at NzbDrone.Core.ThingiProvider.ProviderFactory`2.Create(TProviderDefinition definition) in ./NzbDrone.Core/ThingiProvider/ProviderFactory.cs:line 116
+   at Radarr.Api.V3.ProviderControllerBase`4.CreateProvider(TProviderResource providerResource, Boolean forceSave) in ./Radarr.Api.V3/ProviderControllerBase.cs:line 90
+   at lambda_method102(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Radarr.Http.Middleware.BufferingMiddleware.InvokeAsync(HttpContext context) in ./Radarr.Http/Middleware/BufferingMiddleware.cs:line 27
+   at Radarr.Http.Middleware.IfModifiedMiddleware.InvokeAsync(HttpContext context) in ./Radarr.Http/Middleware/IfModifiedMiddleware.cs:line 40
+   at Radarr.Http.Middleware.CacheHeaderMiddleware.InvokeAsync(HttpContext context) in ./Radarr.Http/Middleware/CacheHeaderMiddleware.cs:line 32
+   at Radarr.Http.Middleware.StartingUpMiddleware.InvokeAsync(HttpContext context) in ./Radarr.Http/Middleware/StartingUpMiddleware.cs:line 37
+   at Radarr.Http.Middleware.UrlBaseMiddleware.InvokeAsync(HttpContext context) in ./Radarr.Http/Middleware/UrlBaseMiddleware.cs:line 28
+   at Radarr.Http.Middleware.VersionMiddleware.InvokeAsync(HttpContext context) in ./Radarr.Http/Middleware/VersionMiddleware.cs:line 28
+   at Microsoft.AspNetCore.ResponseCompression.ResponseCompressionMiddleware.InvokeCore(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+
+
+2026-09-26 10:24:56.3|Info|RssSyncService|Starting RSS Sync
+2026-09-26 10:25:05.6|Info|DownloadDecisionMaker|Processing 148 releases
+2026-09-26 10:25:05.8|Info|RssSyncService|RSS Sync Completed. Reports found: 148, Reports grabbed: 0
+2026-09-26 10:35:56.4|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-26 10:55:26.6|Info|RssSyncService|Starting RSS Sync
+2026-09-26 10:55:36.0|Info|DownloadDecisionMaker|Processing 151 releases
+2026-09-26 10:55:36.1|Info|RssSyncService|RSS Sync Completed. Reports found: 151, Reports grabbed: 0
+2026-09-26 11:25:56.9|Info|RssSyncService|Starting RSS Sync
+2026-09-26 11:26:38.2|Info|DownloadDecisionMaker|Processing 149 releases
+2026-09-26 11:26:38.3|Info|RssSyncService|RSS Sync Completed. Reports found: 149, Reports grabbed: 0
+2026-09-26 11:56:57.2|Info|RssSyncService|Starting RSS Sync
+2026-09-26 11:57:38.5|Info|DownloadDecisionMaker|Processing 147 releases
+2026-09-26 11:57:38.6|Info|RssSyncService|RSS Sync Completed. Reports found: 147, Reports grabbed: 0
+2026-09-26 12:27:57.5|Info|RssSyncService|Starting RSS Sync
+2026-09-26 12:28:38.9|Info|DownloadDecisionMaker|Processing 152 releases
+2026-09-26 12:28:39.1|Info|RssSyncService|RSS Sync Completed. Reports found: 152, Reports grabbed: 0

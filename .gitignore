@@ -12,3 +12,13 @@ Thumbs.db
 # Jellyfin cache
 config/jellyfin/cache/
 config/jellyfin/.cache/
+
+# Ignore logs and temporary lock files inside config/
+config/**/logs/
+config/**/*.log
+config/**/*.txt
+config/**/*.pid
+config/**/*-wal
+config/**/*-shm
+config/**/cache/
+config/**/lockfile

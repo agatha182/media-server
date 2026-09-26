@@ -1583,3 +1583,1003 @@ database or disk is full
 
 2026-09-19 13:43:27.2|Info|Microsoft.Hosting.Lifetime|Application is shutting down...
 2026-09-19 13:43:27.6|Info|ConsoleApp|Exiting main.
+2026-09-24 22:45:29.5|Info|Bootstrap|Starting Sonarr - /app/sonarr/bin/Sonarr - Version 4.0.20.3014
+2026-09-24 22:45:29.5|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 22:45:29.6|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 22:45:30.0|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 22:45:30.2|Info|MigrationController|*** Migrating data source=/config/sonarr.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-24 22:45:30.3|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-24 22:45:30.3|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-24 22:45:30.3|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-24 22:45:30.3|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-24 22:45:30.3|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0537772s
+2026-09-24 22:45:30.3|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-24 22:45:30.3|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0566877s
+2026-09-24 22:45:30.4|Info|MigrationController|*** Migrating data source=/config/logs.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-24 22:45:30.4|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-24 22:45:30.4|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-24 22:45:30.4|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-24 22:45:30.4|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-24 22:45:30.4|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0014647s
+2026-09-24 22:45:30.4|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-24 22:45:30.4|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0016333s
+2026-09-24 22:45:30.8|Info|ConfigureHostFilteringOptions|Allowed Hosts is not configured, accepting requests for any host
+2026-09-24 22:45:30.8|Info|Microsoft.Hosting.Lifetime|Now listening on: http://[::]:8989
+2026-09-24 22:45:31.2|Info|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+2026-09-24 22:45:31.2|Info|Microsoft.Hosting.Lifetime|Hosting environment: Production
+2026-09-24 22:45:31.2|Info|Microsoft.Hosting.Lifetime|Content root path: /app/sonarr/bin
+2026-09-24 22:45:31.2|Info|ManagedHttpDispatcher|IPv4 is available: True, IPv6 will be disabled
+2026-09-24 22:45:31.7|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-24 22:46:01.2|Info|HousekeepingService|Running housecleaning tasks
+2026-09-24 22:46:01.3|Info|Database|Vacuuming Log database
+2026-09-24 22:46:01.3|Info|Database|Log database compressed
+2026-09-24 22:46:01.3|Info|Database|Vacuuming Main database
+2026-09-24 22:46:01.3|Info|Database|Main database compressed
+2026-09-24 22:46:01.4|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-24 22:46:01.5|Info|RssSyncService|Starting RSS Sync
+2026-09-24 22:47:41.4|Warn|DownloadMonitoringService|Unable to retrieve queue and history items from qBittorrent
+
+[v4.0.20.3014] NzbDrone.Core.Download.Clients.DownloadClientException: Failed to connect to qBittorrent, check your settings.
+ ---> System.Net.WebException: Http request timed out
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 144
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./Sonarr.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 36
+   --- End of inner exception stack trace ---
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 68
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.FetchProxy(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 82
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.<>c__DisplayClass7_0.<GetProxyCache>b__0() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Common.Cache.Cached`1.Get(String key, Func`1 function, Nullable`1 lifeTime) in ./Sonarr.Common/Cache/Cached.cs:line 98
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxyCache(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxy(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 60
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.GetItems() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 220
+   at NzbDrone.Core.Download.TrackedDownloads.DownloadMonitoringService.ProcessClientDownloads(IDownloadClient downloadClient) in ./Sonarr.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:line 90
+
+2026-09-24 22:47:41.5|Info|SceneMappingService|Updating Scene mappings
+2026-09-24 22:47:42.3|Info|RefreshSeriesService|Updating The Boys
+2026-09-24 22:47:42.9|Info|RefreshEpisodeService|Starting episode info refresh for: [355567][The Boys]
+2026-09-24 22:47:43.7|Info|RefreshEpisodeService|Finished episode refresh for series: [355567][The Boys].
+2026-09-24 22:47:43.7|Info|DiskScanService|Scanning The Boys
+2026-09-24 22:47:43.9|Info|DiskScanService|Completed scanning disk for The Boys
+2026-09-24 22:47:43.9|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-24 22:47:43.9|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-24 22:47:43.9|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-24 22:47:43.9|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-24 22:47:43.9|Info|MetadataService|Series folder does not exist, skipping metadata creation
+2026-09-24 22:47:43.9|Info|SceneMappingService|Updating Scene mappings
+2026-09-24 22:47:44.6|Info|RefreshSeriesService|Skipping refresh of series: The Boys
+2026-09-24 22:47:44.6|Info|DiskScanService|Scanning The Boys
+2026-09-24 22:47:44.6|Info|DiskScanService|Completed scanning disk for The Boys
+2026-09-24 22:47:44.6|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-24 22:47:44.6|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-24 22:47:44.6|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-24 22:47:44.6|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-24 22:47:44.6|Info|MetadataService|Series folder does not exist, skipping metadata creation
+2026-09-24 22:47:44.6|Info|RefreshSeriesService|Skipping refresh of series: Euphoria (US)
+2026-09-24 22:47:44.6|Info|DiskScanService|Scanning Euphoria (US)
+2026-09-24 22:47:44.6|Info|DiskScanService|Completed scanning disk for Euphoria (US)
+2026-09-24 22:47:44.6|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-24 22:47:44.6|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-24 22:47:44.6|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-24 22:47:44.6|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-24 22:47:44.6|Info|MetadataService|Series folder does not exist, skipping metadata creation
+2026-09-24 22:47:44.6|Info|RecycleBinProvider|Recycle Bin has not been configured, cannot cleanup.
+2026-09-24 22:47:47.4|Error|DownloadClientRemovesCompletedDownloadsCheck|Unknown error occurred in DownloadClientHistoryRetentionCheck HealthCheck
+
+[v4.0.20.3014] System.Net.Http.HttpRequestException: Operation timed out (192.168.31.178:8081)
+ ---> System.Net.Sockets.SocketException (110): Operation timed out
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|277_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.attemptConnection(AddressFamily addressFamily, SocketsHttpConnectionContext context, CancellationToken cancellationToken) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 327
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.onConnect(SocketsHttpConnectionContext context, CancellationToken cancellationToken) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 313
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.AddHttp11ConnectionAsync(HttpRequestMessage request)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.GetHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 115
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./Sonarr.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 36
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.FetchProxy(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 82
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.<>c__DisplayClass7_0.<GetProxyCache>b__0() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Common.Cache.Cached`1.Get(String key, Func`1 function, Nullable`1 lifeTime) in ./Sonarr.Common/Cache/Cached.cs:line 99
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxyCache(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxy(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 60
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.get_Proxy() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 49
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.GetStatus() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 374
+   at NzbDrone.Core.HealthCheck.Checks.DownloadClientRemovesCompletedDownloadsCheck.Check() in ./Sonarr.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:line 42
+
+2026-09-24 22:48:16.1|Error|DownloadClientRemovesCompletedDownloadsCheck|Unknown error occurred in DownloadClientHistoryRetentionCheck HealthCheck
+
+[v4.0.20.3014] System.Net.Http.HttpRequestException: Operation timed out (192.168.31.178:8081)
+ ---> System.Net.Sockets.SocketException (110): Operation timed out
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|277_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.attemptConnection(AddressFamily addressFamily, SocketsHttpConnectionContext context, CancellationToken cancellationToken) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 327
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.onConnect(SocketsHttpConnectionContext context, CancellationToken cancellationToken) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 313
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.AddHttp11ConnectionAsync(HttpRequestMessage request)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.GetHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 115
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./Sonarr.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 36
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.FetchProxy(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 82
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.<>c__DisplayClass7_0.<GetProxyCache>b__0() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Common.Cache.Cached`1.Get(String key, Func`1 function, Nullable`1 lifeTime) in ./Sonarr.Common/Cache/Cached.cs:line 99
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxyCache(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxy(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 60
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.get_Proxy() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 49
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.GetStatus() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 374
+   at NzbDrone.Core.HealthCheck.Checks.DownloadClientRemovesCompletedDownloadsCheck.Check() in ./Sonarr.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:line 42
+
+2026-09-24 22:48:16.1|Error|Torznab|An error occurred while processing feed. 
+
+[v4.0.20.3014] System.Net.Http.HttpRequestException: Operation timed out (192.168.31.178:9696)
+ ---> System.Net.Sockets.SocketException (110): Operation timed out
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|277_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.attemptConnection(AddressFamily addressFamily, SocketsHttpConnectionContext context, CancellationToken cancellationToken) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 327
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.onConnect(SocketsHttpConnectionContext context, CancellationToken cancellationToken) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 313
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.AddHttp11ConnectionAsync(HttpRequestMessage request)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.GetHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 115
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./Sonarr.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Get(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 327
+   at NzbDrone.Core.Indexers.Newznab.NewznabCapabilitiesProvider.FetchCapabilities(NewznabSettings indexerSettings) in ./Sonarr.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:line 58
+   at NzbDrone.Core.Indexers.Newznab.NewznabCapabilitiesProvider.<>c__DisplayClass4_0.<GetCapabilities>b__0() in ./Sonarr.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:line 35
+   at NzbDrone.Common.Cache.Cached`1.Get(String key, Func`1 function, Nullable`1 lifeTime) in ./Sonarr.Common/Cache/Cached.cs:line 99
+   at NzbDrone.Core.Indexers.Newznab.NewznabCapabilitiesProvider.GetCapabilities(NewznabSettings indexerSettings) in ./Sonarr.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:line 35
+   at NzbDrone.Core.Indexers.Newznab.NewznabRequestGenerator.GetRecentRequests() in ./Sonarr.Core/Indexers/Newznab/NewznabRequestGenerator.cs:line 199
+   at NzbDrone.Core.Indexers.HttpIndexerBase`1.<>c.<FetchRecent>b__15_0(IIndexerRequestGenerator g) in ./Sonarr.Core/Indexers/HttpIndexerBase.cs:line 51
+   at NzbDrone.Core.Indexers.HttpIndexerBase`1.FetchReleases(Func`2 pageableRequestChainSelector, Boolean isRecent) in ./Sonarr.Core/Indexers/HttpIndexerBase.cs:line 140
+
+2026-09-24 22:48:16.1|Info|DownloadDecisionMaker|No results found
+2026-09-24 22:48:16.1|Info|RssSyncService|RSS Sync Completed. Reports found: 0, Reports grabbed: 0
+2026-09-24 22:49:27.3|Info|ReleaseSearchService|Searching indexers for [The Boys : S05E07]. 1 active indexers
+2026-09-24 22:50:31.2|Error|DownloadClientSortingCheck|Unknown error occurred in DownloadClientSortingCheck HealthCheck
+
+[v4.0.20.3014] System.Net.Http.HttpRequestException: Operation timed out (192.168.31.178:8081)
+ ---> System.Net.Sockets.SocketException (110): Operation timed out
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|277_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.attemptConnection(AddressFamily addressFamily, SocketsHttpConnectionContext context, CancellationToken cancellationToken) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 327
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.onConnect(SocketsHttpConnectionContext context, CancellationToken cancellationToken) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 313
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.AddHttp11ConnectionAsync(HttpRequestMessage request)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.GetHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 115
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./Sonarr.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 36
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.FetchProxy(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 82
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.<>c__DisplayClass7_0.<GetProxyCache>b__0() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Common.Cache.Cached`1.Get(String key, Func`1 function, Nullable`1 lifeTime) in ./Sonarr.Common/Cache/Cached.cs:line 99
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxyCache(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxy(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 60
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.get_Proxy() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 49
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.GetStatus() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 374
+   at NzbDrone.Core.HealthCheck.Checks.DownloadClientSortingCheck.Check() in ./Sonarr.Core/HealthCheck/Checks/DownloadClientSortingCheck.cs:line 43
+
+2026-09-24 22:50:31.2|Warn|DownloadMonitoringService|Unable to retrieve queue and history items from qBittorrent
+
+[v4.0.20.3014] System.Net.Http.HttpRequestException: Operation timed out (192.168.31.178:8081)
+ ---> System.Net.Sockets.SocketException (110): Operation timed out
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|277_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.attemptConnection(AddressFamily addressFamily, SocketsHttpConnectionContext context, CancellationToken cancellationToken) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 327
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.onConnect(SocketsHttpConnectionContext context, CancellationToken cancellationToken) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 313
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.AddHttp11ConnectionAsync(HttpRequestMessage request)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.GetHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 115
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./Sonarr.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 36
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.FetchProxy(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 82
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.<>c__DisplayClass7_0.<GetProxyCache>b__0() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Common.Cache.Cached`1.Get(String key, Func`1 function, Nullable`1 lifeTime) in ./Sonarr.Common/Cache/Cached.cs:line 99
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxyCache(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxy(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 60
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.GetItems() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 220
+   at NzbDrone.Core.Download.TrackedDownloads.DownloadMonitoringService.ProcessClientDownloads(IDownloadClient downloadClient) in ./Sonarr.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:line 90
+
+2026-09-24 22:51:40.9|Error|Torznab|An error occurred while processing feed. 
+
+[v4.0.20.3014] System.Net.Http.HttpRequestException: Operation timed out (192.168.31.178:9696)
+ ---> System.Net.Sockets.SocketException (110): Operation timed out
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|277_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.attemptConnection(AddressFamily addressFamily, SocketsHttpConnectionContext context, CancellationToken cancellationToken) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 327
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.onConnect(SocketsHttpConnectionContext context, CancellationToken cancellationToken) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 313
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.AddHttp11ConnectionAsync(HttpRequestMessage request)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.GetHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 115
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./Sonarr.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Get(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 327
+   at NzbDrone.Core.Indexers.Newznab.NewznabCapabilitiesProvider.FetchCapabilities(NewznabSettings indexerSettings) in ./Sonarr.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:line 58
+   at NzbDrone.Core.Indexers.Newznab.NewznabCapabilitiesProvider.<>c__DisplayClass4_0.<GetCapabilities>b__0() in ./Sonarr.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:line 35
+   at NzbDrone.Common.Cache.Cached`1.Get(String key, Func`1 function, Nullable`1 lifeTime) in ./Sonarr.Common/Cache/Cached.cs:line 99
+   at NzbDrone.Core.Indexers.Newznab.NewznabCapabilitiesProvider.GetCapabilities(NewznabSettings indexerSettings) in ./Sonarr.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:line 35
+   at NzbDrone.Core.Indexers.Newznab.NewznabRequestGenerator.get_SupportsEpisodeSearch() in ./Sonarr.Core/Indexers/Newznab/NewznabRequestGenerator.cs:line 157
+   at NzbDrone.Core.Indexers.Newznab.NewznabRequestGenerator.GetSearchRequests(SingleEpisodeSearchCriteria searchCriteria) in ./Sonarr.Core/Indexers/Newznab/NewznabRequestGenerator.cs:line 217
+   at NzbDrone.Core.Indexers.HttpIndexerBase`1.<>c__DisplayClass16_0.<Fetch>b__0(IIndexerRequestGenerator g) in ./Sonarr.Core/Indexers/HttpIndexerBase.cs:line 61
+   at NzbDrone.Core.Indexers.HttpIndexerBase`1.FetchReleases(Func`2 pageableRequestChainSelector, Boolean isRecent) in ./Sonarr.Core/Indexers/HttpIndexerBase.cs:line 140
+
+2026-09-24 22:51:40.9|Info|DownloadDecisionMaker|No results found
+2026-09-24 22:53:31.5|Warn|DownloadMonitoringService|Unable to retrieve queue and history items from qBittorrent
+
+[v4.0.20.3014] System.Net.Http.HttpRequestException: Operation timed out (192.168.31.178:8081)
+ ---> System.Net.Sockets.SocketException (110): Operation timed out
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|277_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.attemptConnection(AddressFamily addressFamily, SocketsHttpConnectionContext context, CancellationToken cancellationToken) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 327
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.onConnect(SocketsHttpConnectionContext context, CancellationToken cancellationToken) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 313
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.AddHttp11ConnectionAsync(HttpRequestMessage request)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.GetHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 115
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./Sonarr.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 36
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.FetchProxy(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 82
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.<>c__DisplayClass7_0.<GetProxyCache>b__0() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Common.Cache.Cached`1.Get(String key, Func`1 function, Nullable`1 lifeTime) in ./Sonarr.Common/Cache/Cached.cs:line 99
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxyCache(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxy(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 60
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.GetItems() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 220
+   at NzbDrone.Core.Download.TrackedDownloads.DownloadMonitoringService.ProcessClientDownloads(IDownloadClient downloadClient) in ./Sonarr.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:line 90
+
+2026-09-24 22:56:41.3|Warn|DownloadMonitoringService|Unable to retrieve queue and history items from qBittorrent
+
+[v4.0.20.3014] NzbDrone.Core.Download.Clients.DownloadClientException: Failed to connect to qBittorrent, check your settings.
+ ---> System.Net.WebException: Http request timed out
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 144
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./Sonarr.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 36
+   --- End of inner exception stack trace ---
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 68
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.FetchProxy(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 82
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.<>c__DisplayClass7_0.<GetProxyCache>b__0() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Common.Cache.Cached`1.Get(String key, Func`1 function, Nullable`1 lifeTime) in ./Sonarr.Common/Cache/Cached.cs:line 99
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxyCache(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxy(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 60
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.GetItems() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 220
+   at NzbDrone.Core.Download.TrackedDownloads.DownloadMonitoringService.ProcessClientDownloads(IDownloadClient downloadClient) in ./Sonarr.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:line 90
+
+2026-09-24 22:59:41.3|Warn|DownloadMonitoringService|Unable to retrieve queue and history items from qBittorrent
+
+[v4.0.20.3014] NzbDrone.Core.Download.Clients.DownloadClientException: Failed to connect to qBittorrent, check your settings.
+ ---> System.Net.WebException: Http request timed out
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 144
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./Sonarr.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 36
+   --- End of inner exception stack trace ---
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 68
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.FetchProxy(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 82
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.<>c__DisplayClass7_0.<GetProxyCache>b__0() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Common.Cache.Cached`1.Get(String key, Func`1 function, Nullable`1 lifeTime) in ./Sonarr.Common/Cache/Cached.cs:line 99
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxyCache(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxy(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 60
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.GetItems() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 220
+   at NzbDrone.Core.Download.TrackedDownloads.DownloadMonitoringService.ProcessClientDownloads(IDownloadClient downloadClient) in ./Sonarr.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:line 90
+
+2026-09-24 23:02:41.3|Warn|DownloadMonitoringService|Unable to retrieve queue and history items from qBittorrent
+
+[v4.0.20.3014] NzbDrone.Core.Download.Clients.DownloadClientException: Failed to connect to qBittorrent, check your settings.
+ ---> System.Net.WebException: Http request timed out
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 144
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./Sonarr.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Execute(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 128
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 36
+   --- End of inner exception stack trace ---
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:line 68
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.FetchProxy(QBittorrentSettings settings) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 82
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.<>c__DisplayClass7_0.<GetProxyCache>b__0() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Common.Cache.Cached`1.Get(String key, Func`1 function, Nullable`1 lifeTime) in ./Sonarr.Common/Cache/Cached.cs:line 99
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxyCache(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 77
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxySelector.GetProxy(QBittorrentSettings settings, Boolean force) in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:line 60
+   at NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.GetItems() in ./Sonarr.Core/Download/Clients/QBittorrent/QBittorrent.cs:line 220
+   at NzbDrone.Core.Download.TrackedDownloads.DownloadMonitoringService.ProcessClientDownloads(IDownloadClient downloadClient) in ./Sonarr.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:line 90
+
+2026-09-24 23:02:41.7|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-24 23:03:31.4|Info|RssSyncService|Starting RSS Sync
+2026-09-24 23:03:31.5|Warn|Torznab|Indexer LimeTorrents (Prowlarr) rss sync didn't cover the period between 09/19/2026 16:09:40 and 09/25/2026 01:03:31 UTC. Search may be required.
+2026-09-24 23:03:31.5|Info|DownloadDecisionMaker|Processing 49 releases
+2026-09-24 23:03:32.4|Info|RssSyncService|RSS Sync Completed. Reports found: 49, Reports grabbed: 0
+2026-09-24 23:04:56.6|Info|Microsoft.Hosting.Lifetime|Application is shutting down...
+2026-09-24 23:04:56.7|Info|ConsoleApp|Exiting main.
+2026-09-24 23:05:11.4|Info|Bootstrap|Starting Sonarr - /app/sonarr/bin/Sonarr - Version 4.0.20.3014
+2026-09-24 23:05:11.5|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 23:05:11.5|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 23:05:11.8|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 23:05:11.9|Info|MigrationController|*** Migrating data source=/config/sonarr.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-24 23:05:12.0|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-24 23:05:12.0|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-24 23:05:12.0|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-24 23:05:12.1|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-24 23:05:12.1|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0390341s
+2026-09-24 23:05:12.1|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-24 23:05:12.1|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0407842s
+2026-09-24 23:05:12.1|Info|MigrationController|*** Migrating data source=/config/logs.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-24 23:05:12.1|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-24 23:05:12.1|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-24 23:05:12.1|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-24 23:05:12.1|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-24 23:05:12.1|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0009819s
+2026-09-24 23:05:12.1|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-24 23:05:12.1|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0011136s
+2026-09-24 23:05:12.5|Info|ConfigureHostFilteringOptions|Allowed Hosts is not configured, accepting requests for any host
+2026-09-24 23:05:12.5|Info|Microsoft.Hosting.Lifetime|Now listening on: http://[::]:8989
+2026-09-24 23:05:12.9|Info|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+2026-09-24 23:05:12.9|Info|Microsoft.Hosting.Lifetime|Hosting environment: Production
+2026-09-24 23:05:12.9|Info|Microsoft.Hosting.Lifetime|Content root path: /app/sonarr/bin
+2026-09-24 23:05:13.0|Info|ManagedHttpDispatcher|IPv4 is available: True, IPv6 will be disabled
+2026-09-24 23:05:13.5|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-24 23:08:01.2|Info|AddSeriesService|Adding Series [81189][Breaking Bad] Path: [/data/series/Breaking Bad]
+2026-09-24 23:08:01.2|Info|SceneMappingService|Updating Scene mappings
+2026-09-24 23:08:01.2|Info|RefreshSeriesService|Updating Breaking Bad
+2026-09-24 23:08:01.3|Info|RefreshEpisodeService|Starting episode info refresh for: [81189][Breaking Bad]
+2026-09-24 23:08:01.4|Info|RefreshEpisodeService|Finished episode refresh for series: [81189][Breaking Bad].
+2026-09-24 23:08:01.5|Info|MediaCoverService|Downloading Banner for [81189][Breaking Bad] https://artworks.thetvdb.com/banners/graphical/81189-g21.jpg
+2026-09-24 23:08:01.5|Info|DiskScanService|Scanning Breaking Bad
+2026-09-24 23:08:01.5|Info|DiskScanService|Completed scanning disk for Breaking Bad
+2026-09-24 23:08:01.5|Info|SeriesScannedHandler|[Breaking Bad] was recently added, performing post-add actions
+2026-09-24 23:08:01.5|Info|MediaCoverService|Downloading Poster for [81189][Breaking Bad] https://artworks.thetvdb.com/banners/posters/81189-10.jpg
+2026-09-24 23:08:01.6|Info|MediaCoverService|Downloading Fanart for [81189][Breaking Bad] https://artworks.thetvdb.com/banners/fanart/original/81189-21.jpg
+2026-09-24 23:08:01.7|Info|MediaCoverService|Downloading Clearlogo for [81189][Breaking Bad] https://artworks.thetvdb.com/banners/v4/series/81189/clearlogo/611b4df33bac5.png
+2026-09-24 23:08:01.9|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-24 23:08:01.9|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-24 23:08:01.9|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-24 23:08:01.9|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-24 23:08:01.9|Info|MetadataService|Series folder does not exist, skipping metadata creation
+2026-09-24 23:08:02.1|Info|MetadataService|Series folder does not exist, skipping metadata image creation
+2026-09-24 23:18:43.0|Info|RssSyncService|Starting RSS Sync
+2026-09-24 23:18:43.2|Info|DownloadDecisionMaker|Processing 49 releases
+2026-09-24 23:18:43.5|Info|RssSyncService|RSS Sync Completed. Reports found: 49, Reports grabbed: 0
+2026-09-24 23:20:43.3|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-24 23:34:13.2|Info|RssSyncService|Starting RSS Sync
+2026-09-24 23:34:13.3|Info|DownloadDecisionMaker|Processing 68 releases
+2026-09-24 23:34:13.4|Info|RssSyncService|RSS Sync Completed. Reports found: 68, Reports grabbed: 0
+2026-09-24 23:49:43.3|Info|RssSyncService|Starting RSS Sync
+2026-09-24 23:49:43.5|Info|DownloadDecisionMaker|Processing 68 releases
+2026-09-24 23:49:43.5|Info|RssSyncService|RSS Sync Completed. Reports found: 68, Reports grabbed: 0
+2026-09-24 23:50:00.8|Info|AddSeriesService|Adding Series [270633][True Detective] Path: [/data/series/True Detective]
+2026-09-24 23:50:00.9|Info|RefreshSeriesService|Updating True Detective
+2026-09-24 23:50:00.9|Info|RefreshEpisodeService|Starting episode info refresh for: [270633][True Detective]
+2026-09-24 23:50:00.9|Info|RefreshEpisodeService|Finished episode refresh for series: [270633][True Detective].
+2026-09-24 23:50:00.9|Info|MediaCoverService|Downloading Banner for [270633][True Detective] https://artworks.thetvdb.com/banners/graphical/270633-g4.jpg
+2026-09-24 23:50:00.9|Info|DiskScanService|Scanning True Detective
+2026-09-24 23:50:00.9|Info|DiskScanService|Completed scanning disk for True Detective
+2026-09-24 23:50:00.9|Info|SeriesScannedHandler|[True Detective] was recently added, performing post-add actions
+2026-09-24 23:50:00.9|Info|MediaCoverService|Downloading Poster for [270633][True Detective] https://artworks.thetvdb.com/banners/posters/270633-3.jpg
+2026-09-24 23:50:01.0|Info|MediaCoverService|Downloading Fanart for [270633][True Detective] https://artworks.thetvdb.com/banners/fanart/original/270633-2.jpg
+2026-09-24 23:50:01.1|Info|MediaCoverService|Downloading Clearlogo for [270633][True Detective] https://artworks.thetvdb.com/banners/v4/series/270633/clearlogo/611b68e4139b2.png
+2026-09-24 23:50:01.1|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-24 23:50:01.1|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-24 23:50:01.1|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-24 23:50:01.1|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-24 23:50:01.1|Info|MetadataService|Series folder does not exist, skipping metadata creation
+2026-09-24 23:50:01.4|Info|MetadataService|Series folder does not exist, skipping metadata image creation
+2026-09-24 23:50:09.4|Info|ReleaseSearchService|Searching indexers for [True Detective : S01E01]. 1 active indexers
+2026-09-24 23:50:09.8|Info|DownloadDecisionMaker|Processing 37 releases
+2026-09-24 23:50:15.2|Info|ReleaseSearchService|Searching indexers for [True Detective : S01]. 1 active indexers
+2026-09-24 23:50:16.1|Info|DownloadDecisionMaker|Processing 36 releases
+2026-09-24 23:50:25.9|Info|ReleaseSearchService|Searching indexers for [True Detective : S01E01]. 1 active indexers
+2026-09-24 23:50:26.4|Info|DownloadDecisionMaker|Processing 37 releases
+2026-09-24 23:50:56.7|Info|DownloadService|Report sent to qBittorrent. Indexer LimeTorrents (Prowlarr). True Detective S01E01 The Long Bright Dark 1080p AMZN WEB DL DDP5 1 H 264 playWEB
+2026-09-24 23:58:28.4|Info|Microsoft.Hosting.Lifetime|Application is shutting down...
+2026-09-24 23:58:28.5|Info|ConsoleApp|Exiting main.
+2026-09-24 23:59:14.2|Info|Bootstrap|Starting Sonarr - /app/sonarr/bin/Sonarr - Version 4.0.20.3014
+2026-09-24 23:59:14.3|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 23:59:14.3|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 23:59:14.8|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-24 23:59:15.0|Info|MigrationController|*** Migrating data source=/config/sonarr.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-24 23:59:15.1|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-24 23:59:15.1|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-24 23:59:15.1|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-24 23:59:15.2|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-24 23:59:15.2|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0684743s
+2026-09-24 23:59:15.2|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-24 23:59:15.2|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0715698s
+2026-09-24 23:59:15.3|Info|MigrationController|*** Migrating data source=/config/logs.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-24 23:59:15.3|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-24 23:59:15.3|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-24 23:59:15.3|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-24 23:59:15.3|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-24 23:59:15.3|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0022021s
+2026-09-24 23:59:15.3|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-24 23:59:15.3|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0023914s
+2026-09-24 23:59:15.9|Info|ConfigureHostFilteringOptions|Allowed Hosts is not configured, accepting requests for any host
+2026-09-24 23:59:15.9|Info|Microsoft.Hosting.Lifetime|Now listening on: http://[::]:8989
+2026-09-24 23:59:16.3|Info|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+2026-09-24 23:59:16.3|Info|Microsoft.Hosting.Lifetime|Hosting environment: Production
+2026-09-24 23:59:16.3|Info|Microsoft.Hosting.Lifetime|Content root path: /app/sonarr/bin
+2026-09-24 23:59:16.4|Info|ManagedHttpDispatcher|IPv4 is available: True, IPv6 will be disabled
+2026-09-24 23:59:17.1|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-25 00:04:46.4|Info|RssSyncService|Starting RSS Sync
+2026-09-25 00:04:47.9|Info|DownloadDecisionMaker|Processing 65 releases
+2026-09-25 00:04:48.1|Info|RssSyncService|RSS Sync Completed. Reports found: 65, Reports grabbed: 0
+2026-09-25 00:14:46.8|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-25 00:20:16.6|Info|RssSyncService|Starting RSS Sync
+2026-09-25 00:20:16.7|Info|DownloadDecisionMaker|Processing 65 releases
+2026-09-25 00:20:16.8|Info|RssSyncService|RSS Sync Completed. Reports found: 65, Reports grabbed: 0
+2026-09-25 00:35:46.7|Info|RssSyncService|Starting RSS Sync
+2026-09-25 00:35:46.9|Info|DownloadDecisionMaker|Processing 51 releases
+2026-09-25 00:35:47.0|Info|RssSyncService|RSS Sync Completed. Reports found: 51, Reports grabbed: 0
+2026-09-25 00:51:16.9|Info|RssSyncService|Starting RSS Sync
+2026-09-25 00:51:17.0|Info|DownloadDecisionMaker|Processing 51 releases
+2026-09-25 00:51:17.1|Info|RssSyncService|RSS Sync Completed. Reports found: 51, Reports grabbed: 0
+2026-09-25 01:03:35.1|Info|AddSeriesService|Adding Series [337907][9-1-1] Path: [/data/series/9-1-1]
+2026-09-25 01:03:35.2|Info|SceneMappingService|Updating Scene mappings
+2026-09-25 01:03:35.2|Info|RefreshSeriesService|Updating 9-1-1
+2026-09-25 01:03:35.2|Info|RefreshEpisodeService|Starting episode info refresh for: [337907][9-1-1]
+2026-09-25 01:03:35.3|Info|RefreshEpisodeService|Finished episode refresh for series: [337907][9-1-1].
+2026-09-25 01:03:35.3|Info|MediaCoverService|Downloading Banner for [337907][9-1-1] https://artworks.thetvdb.com/banners/graphical/5b8741bd31262.jpg
+2026-09-25 01:03:35.3|Info|DiskScanService|Scanning 9-1-1
+2026-09-25 01:03:35.3|Info|DiskScanService|Completed scanning disk for 9-1-1
+2026-09-25 01:03:35.3|Info|SeriesScannedHandler|[9-1-1] was recently added, performing post-add actions
+2026-09-25 01:03:35.3|Info|MediaCoverService|Downloading Poster for [337907][9-1-1] https://artworks.thetvdb.com/banners/series/337907/posters/62107763.jpg
+2026-09-25 01:03:35.4|Info|MediaCoverService|Downloading Fanart for [337907][9-1-1] https://artworks.thetvdb.com/banners/fanart/original/337907-4.jpg
+2026-09-25 01:03:35.5|Info|MediaCoverService|Downloading Clearlogo for [337907][9-1-1] https://artworks.thetvdb.com/banners/v4/series/337907/clearlogo/611bbfba9ac70.png
+2026-09-25 01:03:35.9|Info|MetadataService|Series folder does not exist, skipping metadata image creation
+2026-09-25 01:03:36.0|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-25 01:03:36.0|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-25 01:03:36.0|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-25 01:03:36.0|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-25 01:03:36.0|Info|MetadataService|Series folder does not exist, skipping metadata creation
+2026-09-25 01:04:32.3|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S09]. 1 active indexers
+2026-09-25 01:04:34.7|Info|DownloadDecisionMaker|Processing 29 releases
+2026-09-25 01:05:49.7|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S09E06]. 1 active indexers
+2026-09-25 01:05:52.0|Info|DownloadDecisionMaker|Processing 42 releases
+2026-09-25 01:06:27.9|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S09E06]. 1 active indexers
+2026-09-25 01:06:33.1|Info|DownloadDecisionMaker|Processing 42 releases
+2026-09-25 01:06:47.1|Info|RssSyncService|Starting RSS Sync
+2026-09-25 01:06:47.1|Info|DownloadDecisionMaker|Processing 35 releases
+2026-09-25 01:06:47.2|Info|RssSyncService|RSS Sync Completed. Reports found: 35, Reports grabbed: 0
+2026-09-25 01:07:40.3|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S09E07]. 1 active indexers
+2026-09-25 01:07:42.6|Info|DownloadDecisionMaker|Processing 39 releases
+2026-09-25 01:21:47.2|Info|RssSyncService|Starting RSS Sync
+2026-09-25 01:21:48.3|Info|DownloadDecisionMaker|Processing 35 releases
+2026-09-25 01:21:48.3|Info|RssSyncService|RSS Sync Completed. Reports found: 35, Reports grabbed: 0
+2026-09-25 01:37:17.4|Info|RssSyncService|Starting RSS Sync
+2026-09-25 01:37:18.5|Info|DownloadDecisionMaker|Processing 49 releases
+2026-09-25 01:37:18.5|Info|RssSyncService|RSS Sync Completed. Reports found: 49, Reports grabbed: 0
+2026-09-25 01:47:47.6|Info|SceneMappingService|Updating Scene mappings
+2026-09-25 01:52:47.6|Info|RssSyncService|Starting RSS Sync
+2026-09-25 01:52:47.8|Info|DownloadDecisionMaker|Processing 49 releases
+2026-09-25 01:52:47.8|Info|RssSyncService|RSS Sync Completed. Reports found: 49, Reports grabbed: 0
+2026-09-25 02:08:17.8|Info|RssSyncService|Starting RSS Sync
+2026-09-25 02:08:18.1|Info|DownloadDecisionMaker|Processing 46 releases
+2026-09-25 02:08:18.1|Info|RssSyncService|RSS Sync Completed. Reports found: 46, Reports grabbed: 0
+2026-09-25 02:12:04.3|Info|Microsoft.Hosting.Lifetime|Application is shutting down...
+2026-09-25 02:12:04.4|Info|ConsoleApp|Exiting main.
+2026-09-25 20:20:24.2|Info|Bootstrap|Starting Sonarr - /app/sonarr/bin/Sonarr - Version 4.0.20.3014
+2026-09-25 20:20:24.3|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-25 20:20:24.3|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-25 20:20:24.6|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-25 20:20:24.8|Info|MigrationController|*** Migrating data source=/config/sonarr.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-25 20:20:24.9|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-25 20:20:24.9|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-25 20:20:24.9|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-25 20:20:24.9|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-25 20:20:24.9|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0496226s
+2026-09-25 20:20:24.9|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-25 20:20:24.9|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0512599s
+2026-09-25 20:20:25.0|Info|MigrationController|*** Migrating data source=/config/logs.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-25 20:20:25.0|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-25 20:20:25.0|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-25 20:20:25.0|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-25 20:20:25.0|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-25 20:20:25.0|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0014916s
+2026-09-25 20:20:25.0|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-25 20:20:25.0|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0016093s
+2026-09-25 20:20:25.3|Info|ConfigureHostFilteringOptions|Allowed Hosts is not configured, accepting requests for any host
+2026-09-25 20:20:25.3|Info|Microsoft.Hosting.Lifetime|Now listening on: http://[::]:8989
+2026-09-25 20:20:25.7|Info|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+2026-09-25 20:20:25.7|Info|Microsoft.Hosting.Lifetime|Hosting environment: Production
+2026-09-25 20:20:25.7|Info|Microsoft.Hosting.Lifetime|Content root path: /app/sonarr/bin
+2026-09-25 20:20:30.8|Info|ManagedHttpDispatcher|IPv4 is available: True, IPv6 will be disabled
+2026-09-25 20:20:33.9|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-25 20:20:57.7|Info|RssSyncService|Starting RSS Sync
+2026-09-25 20:20:57.7|Info|RefreshSeriesService|Updating 9-1-1
+2026-09-25 20:20:57.9|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-25 20:20:58.3|Warn|Torznab|Indexer LimeTorrents (Prowlarr) rss sync didn't cover the period between 09/25/2026 04:55:18 and 09/25/2026 21:20:58 UTC. Search may be required.
+2026-09-25 20:20:58.4|Info|DownloadDecisionMaker|Processing 26 releases
+2026-09-25 20:20:58.5|Info|RefreshEpisodeService|Starting episode info refresh for: [337907][9-1-1]
+2026-09-25 20:20:59.3|Info|RefreshEpisodeService|Finished episode refresh for series: [337907][9-1-1].
+2026-09-25 20:20:59.4|Info|DiskScanService|Scanning 9-1-1
+2026-09-25 20:20:59.4|Info|DiskScanService|Completed scanning disk for 9-1-1
+2026-09-25 20:20:59.4|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-25 20:20:59.4|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-25 20:20:59.5|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-25 20:20:59.5|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-25 20:20:59.5|Info|MetadataService|Series folder does not exist, skipping metadata creation
+2026-09-25 20:20:59.5|Info|RefreshSeriesService|Skipping refresh of series: The Boys
+2026-09-25 20:20:59.5|Info|DiskScanService|Scanning The Boys
+2026-09-25 20:20:59.5|Info|DiskScanService|Completed scanning disk for The Boys
+2026-09-25 20:20:59.5|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-25 20:20:59.5|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-25 20:20:59.5|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-25 20:20:59.5|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-25 20:20:59.5|Info|MetadataService|Series folder does not exist, skipping metadata creation
+2026-09-25 20:20:59.5|Info|RefreshSeriesService|Skipping refresh of series: Euphoria (US)
+2026-09-25 20:20:59.5|Info|DiskScanService|Scanning Euphoria (US)
+2026-09-25 20:20:59.5|Info|DiskScanService|Completed scanning disk for Euphoria (US)
+2026-09-25 20:20:59.5|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-25 20:20:59.5|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-25 20:20:59.5|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-25 20:20:59.5|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-25 20:20:59.5|Info|MetadataService|Series folder does not exist, skipping metadata creation
+2026-09-25 20:20:59.5|Info|RefreshSeriesService|Updating True Detective
+2026-09-25 20:20:59.6|Info|RefreshEpisodeService|Starting episode info refresh for: [270633][True Detective]
+2026-09-25 20:20:59.6|Info|RssSyncService|RSS Sync Completed. Reports found: 26, Reports grabbed: 0
+2026-09-25 20:20:59.8|Info|SceneMappingService|Updating Scene mappings
+2026-09-25 20:20:59.8|Info|RefreshEpisodeService|Finished episode refresh for series: [270633][True Detective].
+2026-09-25 20:20:59.8|Info|DiskScanService|Scanning True Detective
+2026-09-25 20:20:59.9|Info|DiskScanService|Completed scanning disk for True Detective
+2026-09-25 20:20:59.9|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-25 20:20:59.9|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-25 20:20:59.9|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-25 20:20:59.9|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-25 20:21:00.1|Info|BackupService|Starting Backup
+2026-09-25 20:35:58.2|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-25 20:36:27.9|Info|RssSyncService|Starting RSS Sync
+2026-09-25 20:36:28.2|Info|DownloadDecisionMaker|Processing 26 releases
+2026-09-25 20:36:28.2|Info|RssSyncService|RSS Sync Completed. Reports found: 26, Reports grabbed: 0
+2026-09-25 20:50:36.5|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S09E07]. 1 active indexers
+2026-09-25 20:50:38.9|Info|DownloadDecisionMaker|Processing 39 releases
+2026-09-25 20:51:58.1|Info|RssSyncService|Starting RSS Sync
+2026-09-25 20:51:58.2|Info|DownloadDecisionMaker|Processing 14 releases
+2026-09-25 20:51:58.3|Info|RssSyncService|RSS Sync Completed. Reports found: 14, Reports grabbed: 0
+2026-09-25 21:02:19.7|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S08E17]. 1 active indexers
+2026-09-25 21:02:22.1|Info|DownloadDecisionMaker|Processing 40 releases
+2026-09-25 21:03:24.3|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S08E17]. 1 active indexers
+2026-09-25 21:03:26.6|Info|DownloadDecisionMaker|Processing 40 releases
+2026-09-25 21:07:28.3|Info|RssSyncService|Starting RSS Sync
+2026-09-25 21:07:28.5|Info|DownloadDecisionMaker|Processing 14 releases
+2026-09-25 21:07:28.5|Info|RssSyncService|RSS Sync Completed. Reports found: 14, Reports grabbed: 0
+2026-09-25 21:22:58.5|Info|RssSyncService|Starting RSS Sync
+2026-09-25 21:22:58.6|Info|DownloadDecisionMaker|Processing 20 releases
+2026-09-25 21:22:58.6|Info|RssSyncService|RSS Sync Completed. Reports found: 20, Reports grabbed: 0
+2026-09-25 21:37:58.7|Info|RssSyncService|Starting RSS Sync
+2026-09-25 21:37:59.8|Info|DownloadDecisionMaker|Processing 20 releases
+2026-09-25 21:37:59.8|Info|RssSyncService|RSS Sync Completed. Reports found: 20, Reports grabbed: 0
+2026-09-25 21:53:28.9|Info|RssSyncService|Starting RSS Sync
+2026-09-25 21:53:29.9|Info|DownloadDecisionMaker|Processing 26 releases
+2026-09-25 21:53:30.0|Info|RssSyncService|RSS Sync Completed. Reports found: 26, Reports grabbed: 0
+2026-09-25 22:08:59.0|Info|RssSyncService|Starting RSS Sync
+2026-09-25 22:09:00.2|Info|DownloadDecisionMaker|Processing 26 releases
+2026-09-25 22:09:00.2|Info|RssSyncService|RSS Sync Completed. Reports found: 26, Reports grabbed: 0
+2026-09-25 22:24:29.2|Info|RssSyncService|Starting RSS Sync
+2026-09-25 22:24:29.4|Info|DownloadDecisionMaker|Processing 38 releases
+2026-09-25 22:24:29.4|Info|RssSyncService|RSS Sync Completed. Reports found: 38, Reports grabbed: 0
+2026-09-25 22:39:59.4|Info|RssSyncService|Starting RSS Sync
+2026-09-25 22:39:59.9|Info|DownloadDecisionMaker|Processing 38 releases
+2026-09-25 22:39:59.9|Info|RssSyncService|RSS Sync Completed. Reports found: 38, Reports grabbed: 0
+2026-09-25 22:46:29.5|Info|HousekeepingService|Running housecleaning tasks
+2026-09-25 22:46:29.6|Info|Database|Vacuuming Log database
+2026-09-25 22:46:29.6|Info|Database|Log database compressed
+2026-09-25 22:46:29.6|Info|Database|Vacuuming Main database
+2026-09-25 22:46:29.6|Info|Database|Main database compressed
+2026-09-25 22:47:59.6|Info|RecycleBinProvider|Recycle Bin has not been configured, cannot cleanup.
+2026-09-25 22:55:29.6|Info|RssSyncService|Starting RSS Sync
+2026-09-25 22:55:30.7|Info|DownloadDecisionMaker|Processing 44 releases
+2026-09-25 22:55:30.7|Info|RssSyncService|RSS Sync Completed. Reports found: 44, Reports grabbed: 0
+2026-09-25 23:10:59.8|Info|RssSyncService|Starting RSS Sync
+2026-09-25 23:11:00.9|Info|DownloadDecisionMaker|Processing 44 releases
+2026-09-25 23:11:01.0|Info|RssSyncService|RSS Sync Completed. Reports found: 44, Reports grabbed: 0
+2026-09-25 23:21:30.0|Info|SceneMappingService|Updating Scene mappings
+2026-09-25 23:26:30.1|Info|RssSyncService|Starting RSS Sync
+2026-09-25 23:26:31.1|Info|DownloadDecisionMaker|Processing 49 releases
+2026-09-25 23:26:31.2|Info|RssSyncService|RSS Sync Completed. Reports found: 49, Reports grabbed: 0
+2026-09-25 23:42:00.2|Info|RssSyncService|Starting RSS Sync
+2026-09-25 23:42:01.4|Info|DownloadDecisionMaker|Processing 49 releases
+2026-09-25 23:42:01.4|Info|RssSyncService|RSS Sync Completed. Reports found: 49, Reports grabbed: 0
+2026-09-25 23:57:30.4|Info|RssSyncService|Starting RSS Sync
+2026-09-25 23:57:31.4|Info|DownloadDecisionMaker|Processing 38 releases
+2026-09-25 23:57:31.4|Info|RssSyncService|RSS Sync Completed. Reports found: 38, Reports grabbed: 0
+2026-09-26 00:13:00.6|Info|RssSyncService|Starting RSS Sync
+2026-09-26 00:13:01.7|Info|DownloadDecisionMaker|Processing 38 releases
+2026-09-26 00:13:01.8|Info|RssSyncService|RSS Sync Completed. Reports found: 38, Reports grabbed: 0
+2026-09-26 00:28:30.8|Info|RssSyncService|Starting RSS Sync
+2026-09-26 00:28:31.9|Info|DownloadDecisionMaker|Processing 15 releases
+2026-09-26 00:28:31.9|Info|RssSyncService|RSS Sync Completed. Reports found: 15, Reports grabbed: 0
+2026-09-26 00:41:19.8|Info|Microsoft.Hosting.Lifetime|Application is shutting down...
+2026-09-26 00:41:19.9|Info|ConsoleApp|Exiting main.
+2026-09-26 09:54:02.5|Info|Bootstrap|Starting Sonarr - /app/sonarr/bin/Sonarr - Version 4.0.20.3014
+2026-09-26 09:54:02.6|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-26 09:54:02.6|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-26 09:54:03.0|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-26 09:54:03.1|Info|MigrationController|*** Migrating data source=/config/sonarr.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-26 09:54:03.2|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-26 09:54:03.2|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-26 09:54:03.2|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-26 09:54:03.3|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-26 09:54:03.3|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0458892s
+2026-09-26 09:54:03.3|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-26 09:54:03.3|Info|FluentMigrator.Runner.MigrationRunner|=> 0.047617s
+2026-09-26 09:54:03.3|Info|MigrationController|*** Migrating data source=/config/logs.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-26 09:54:03.3|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-26 09:54:03.3|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-26 09:54:03.3|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-26 09:54:03.3|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-26 09:54:03.3|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0017154s
+2026-09-26 09:54:03.3|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-26 09:54:03.3|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0018408s
+2026-09-26 09:54:03.7|Info|ConfigureHostFilteringOptions|Allowed Hosts is not configured, accepting requests for any host
+2026-09-26 09:54:03.8|Info|Microsoft.Hosting.Lifetime|Now listening on: http://[::]:8989
+2026-09-26 09:54:04.1|Info|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+2026-09-26 09:54:04.1|Info|Microsoft.Hosting.Lifetime|Hosting environment: Production
+2026-09-26 09:54:04.1|Info|Microsoft.Hosting.Lifetime|Content root path: /app/sonarr/bin
+2026-09-26 09:54:09.2|Info|ManagedHttpDispatcher|IPv4 is available: True, IPv6 will be disabled
+2026-09-26 09:54:12.3|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-26 09:54:35.3|Info|SceneMappingService|Updating Scene mappings
+2026-09-26 09:54:35.5|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-26 09:54:35.8|Info|RssSyncService|Starting RSS Sync
+2026-09-26 09:54:36.5|Info|RefreshSeriesService|Updating 9-1-1
+2026-09-26 09:54:37.1|Info|RefreshEpisodeService|Starting episode info refresh for: [337907][9-1-1]
+2026-09-26 09:54:37.7|Info|RefreshEpisodeService|Finished episode refresh for series: [337907][9-1-1].
+2026-09-26 09:54:37.8|Info|DiskScanService|Scanning 9-1-1
+2026-09-26 09:54:37.9|Info|DiskScanService|Completed scanning disk for 9-1-1
+2026-09-26 09:54:37.9|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-26 09:54:37.9|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-26 09:54:37.9|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-26 09:54:37.9|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-26 09:54:37.9|Info|RefreshSeriesService|Skipping refresh of series: The Boys
+2026-09-26 09:54:37.9|Info|DiskScanService|Scanning The Boys
+2026-09-26 09:54:37.9|Info|DiskScanService|Completed scanning disk for The Boys
+2026-09-26 09:54:37.9|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-26 09:54:37.9|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-26 09:54:37.9|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-26 09:54:37.9|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-26 09:54:37.9|Info|MetadataService|Series folder does not exist, skipping metadata creation
+2026-09-26 09:54:37.9|Info|RefreshSeriesService|Skipping refresh of series: Euphoria (US)
+2026-09-26 09:54:37.9|Info|DiskScanService|Scanning Euphoria (US)
+2026-09-26 09:54:37.9|Info|DiskScanService|Completed scanning disk for Euphoria (US)
+2026-09-26 09:54:37.9|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-26 09:54:37.9|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-26 09:54:37.9|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-26 09:54:37.9|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-26 09:54:37.9|Info|MetadataService|Series folder does not exist, skipping metadata creation
+2026-09-26 09:54:37.9|Info|RefreshSeriesService|Updating True Detective
+2026-09-26 09:54:38.0|Info|RefreshEpisodeService|Starting episode info refresh for: [270633][True Detective]
+2026-09-26 09:54:38.2|Info|RefreshEpisodeService|Finished episode refresh for series: [270633][True Detective].
+2026-09-26 09:54:38.2|Info|DiskScanService|Scanning True Detective
+2026-09-26 09:54:38.2|Info|DiskScanService|Completed scanning disk for True Detective
+2026-09-26 09:54:38.2|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-09-26 09:54:38.2|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-09-26 09:54:38.2|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-09-26 09:54:38.2|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-09-26 09:54:38.3|Warn|Torznab|Indexer LimeTorrents (Prowlarr) rss sync didn't cover the period between 09/26/2026 03:25:31 and 09/26/2026 11:54:38 UTC. Search may be required.
+2026-09-26 09:54:38.3|Info|DownloadDecisionMaker|Processing 23 releases
+2026-09-26 09:54:38.7|Info|RssSyncService|RSS Sync Completed. Reports found: 23, Reports grabbed: 0
+2026-09-26 09:56:17.8|Warn|MediaCoverService|Couldn't download media cover for [337907][9-1-1]. Http request timed out
+2026-09-26 09:56:18.2|Warn|MediaCoverService|Couldn't download media cover for [270633][True Detective]. Http request timed out
+2026-09-26 09:56:51.4|Error|MediaCoverService|Couldn't download media cover for [337907][9-1-1]
+
+[v4.0.20.3014] System.Net.Http.HttpRequestException: Operation timed out (artworks.thetvdb.com:443)
+ ---> System.Net.Sockets.SocketException (110): Operation timed out
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|277_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.attemptConnection(AddressFamily addressFamily, SocketsHttpConnectionContext context, CancellationToken cancellationToken) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 327
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.onConnect(SocketsHttpConnectionContext context, CancellationToken cancellationToken) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 313
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.AddHttp2ConnectionAsync(HttpRequestMessage request)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.GetHttp2ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.DecompressionHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(HttpRequest request, CookieContainer cookies) in ./Sonarr.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:line 115
+   at NzbDrone.Common.Http.HttpClient.ExecuteRequestAsync(HttpRequest request, CookieContainer cookieContainer) in ./Sonarr.Common/Http/HttpClient.cs:line 157
+   at NzbDrone.Common.Http.HttpClient.ExecuteAsync(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 70
+   at NzbDrone.Common.Http.HttpClient.Head(HttpRequest request) in ./Sonarr.Common/Http/HttpClient.cs:line 352
+   at NzbDrone.Core.MediaCover.CoverAlreadyExistsSpecification.AlreadyExists(String url, String path) in ./Sonarr.Core/MediaCover/CoverAlreadyExistsSpecification.cs:line 29
+   at NzbDrone.Core.MediaCover.MediaCoverService.EnsureCovers(Series series) in ./Sonarr.Core/MediaCover/MediaCoverService.cs:line 127
+
+2026-09-26 10:09:35.8|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-26 10:10:05.5|Info|RssSyncService|Starting RSS Sync
+2026-09-26 10:10:05.7|Info|DownloadDecisionMaker|Processing 23 releases
+2026-09-26 10:10:05.7|Info|RssSyncService|RSS Sync Completed. Reports found: 23, Reports grabbed: 0
+2026-09-26 10:19:41.0|Info|Microsoft.Hosting.Lifetime|Application is shutting down...
+2026-09-26 10:19:41.0|Info|ConsoleApp|Exiting main.
+2026-09-26 10:20:24.0|Info|Bootstrap|Starting Sonarr - /app/sonarr/bin/Sonarr - Version 4.0.20.3014
+2026-09-26 10:20:24.0|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-26 10:20:24.1|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-26 10:20:24.4|Info|AppFolderInfo|Data directory is being overridden to [/config]
+2026-09-26 10:20:24.5|Info|MigrationController|*** Migrating data source=/config/sonarr.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-26 10:20:24.6|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-26 10:20:24.6|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-26 10:20:24.6|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-26 10:20:24.7|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-26 10:20:24.7|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0408198s
+2026-09-26 10:20:24.7|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-26 10:20:24.7|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0425492s
+2026-09-26 10:20:24.7|Info|MigrationController|*** Migrating data source=/config/logs.db;cache size=-20000;datetimekind=Utc;journal mode=Wal;pooling=True;version=3;busytimeout=1000 ***
+2026-09-26 10:20:24.7|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrating
+2026-09-26 10:20:24.7|Info|FluentMigrator.Runner.MigrationRunner|PerformDBOperation 
+2026-09-26 10:20:24.7|Info|NzbDrone.Core.Datastore.Migration.Framework.NzbDroneSQLiteProcessor|Performing DB Operation
+2026-09-26 10:20:24.7|Info|DatabaseEngineVersionCheck|SQLite 3.53.4
+2026-09-26 10:20:24.7|Info|FluentMigrator.Runner.MigrationRunner|=> 0.000989s
+2026-09-26 10:20:24.7|Info|FluentMigrator.Runner.MigrationRunner|DatabaseEngineVersionCheck migrated
+2026-09-26 10:20:24.7|Info|FluentMigrator.Runner.MigrationRunner|=> 0.0011092s
+2026-09-26 10:20:25.1|Info|ConfigureHostFilteringOptions|Allowed Hosts is not configured, accepting requests for any host
+2026-09-26 10:20:25.1|Info|Microsoft.Hosting.Lifetime|Now listening on: http://[::]:8989
+2026-09-26 10:20:25.4|Info|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+2026-09-26 10:20:25.4|Info|Microsoft.Hosting.Lifetime|Hosting environment: Production
+2026-09-26 10:20:25.4|Info|Microsoft.Hosting.Lifetime|Content root path: /app/sonarr/bin
+2026-09-26 10:20:25.5|Info|ManagedHttpDispatcher|IPv4 is available: True, IPv6 will be disabled
+2026-09-26 10:20:26.0|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-26 10:23:32.7|Error|SonarrErrorPipeline|[POST /api/v3/indexer]
+
+[v4.0.20.3014] code = Constraint (19), message = System.Data.SQLite.SQLiteException (0x800027AF): constraint failed
+UNIQUE constraint failed: Indexers.Name
+   at System.Data.SQLite.SQLite3.Reset(SQLiteStatement stmt)
+   at System.Data.SQLite.SQLite3.Step(SQLiteStatement stmt)
+   at System.Data.SQLite.SQLiteDataReader.NextResult()
+   at System.Data.SQLite.SQLiteDataReader..ctor(SQLiteCommand cmd, CommandBehavior behave)
+   at System.Data.SQLite.SQLiteCommand.ExecuteReader(CommandBehavior behavior)
+   at Dapper.SqlMapper.ExecuteReaderWithFlagsFallback(IDbCommand cmd, Boolean wasClosed, CommandBehavior behavior) in /_/Dapper/SqlMapper.cs:line 1075
+   at Dapper.SqlMapper.QueryMultipleImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 1033
+   at Dapper.SqlMapper.QueryMultiple(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 1009
+   at NzbDrone.Core.Datastore.BasicRepository`1.Insert(IDbConnection connection, IDbTransaction transaction, TModel model) in ./Sonarr.Core/Datastore/BasicRepository.cs:line 189
+   at NzbDrone.Core.Datastore.BasicRepository`1.Insert(TModel model) in ./Sonarr.Core/Datastore/BasicRepository.cs:line 146
+   at NzbDrone.Core.ThingiProvider.ProviderFactory`2.Create(TProviderDefinition definition) in ./Sonarr.Core/ThingiProvider/ProviderFactory.cs:line 116
+   at Sonarr.Api.V3.ProviderControllerBase`4.CreateProvider(TProviderResource providerResource, Boolean forceSave) in ./Sonarr.Api.V3/ProviderControllerBase.cs:line 83
+   at lambda_method148(Closure , Object , Object[] )
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncObjectResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|6_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Sonarr.Http.Middleware.BufferingMiddleware.InvokeAsync(HttpContext context) in ./Sonarr.Http/Middleware/BufferingMiddleware.cs:line 27
+   at Sonarr.Http.Middleware.IfModifiedMiddleware.InvokeAsync(HttpContext context) in ./Sonarr.Http/Middleware/IfModifiedMiddleware.cs:line 40
+   at Sonarr.Http.Middleware.CacheHeaderMiddleware.InvokeAsync(HttpContext context) in ./Sonarr.Http/Middleware/CacheHeaderMiddleware.cs:line 32
+   at Sonarr.Http.Middleware.StartingUpMiddleware.InvokeAsync(HttpContext context) in ./Sonarr.Http/Middleware/StartingUpMiddleware.cs:line 37
+   at Sonarr.Http.Middleware.UrlBaseMiddleware.InvokeAsync(HttpContext context) in ./Sonarr.Http/Middleware/UrlBaseMiddleware.cs:line 28
+   at Sonarr.Http.Middleware.VersionMiddleware.InvokeAsync(HttpContext context) in ./Sonarr.Http/Middleware/VersionMiddleware.cs:line 28
+   at Microsoft.AspNetCore.ResponseCompression.ResponseCompressionMiddleware.InvokeCore(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.Policy.AuthorizationMiddlewareResultHandler.HandleAsync(RequestDelegate next, HttpContext context, AuthorizationPolicy policy, PolicyAuthorizationResult authorizeResult)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)
+
+2026-09-26 10:25:25.4|Info|RssSyncService|Starting RSS Sync
+2026-09-26 10:25:34.8|Info|DownloadDecisionMaker|Processing 144 releases
+2026-09-26 10:25:35.5|Info|RssSyncService|RSS Sync Completed. Reports found: 144, Reports grabbed: 0
+2026-09-26 10:25:51.8|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S01]. 3 active indexers
+2026-09-26 10:26:25.1|Info|DownloadDecisionMaker|Processing 388 releases
+2026-09-26 10:26:25.5|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S02]. 3 active indexers
+2026-09-26 10:27:11.2|Info|DownloadDecisionMaker|Processing 348 releases
+2026-09-26 10:27:11.5|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S03]. 3 active indexers
+2026-09-26 10:27:34.2|Info|DownloadDecisionMaker|Processing 323 releases
+2026-09-26 10:27:34.5|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S04]. 3 active indexers
+2026-09-26 10:28:16.2|Info|DownloadDecisionMaker|Processing 318 releases
+2026-09-26 10:28:16.5|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S05]. 3 active indexers
+2026-09-26 10:28:59.2|Info|DownloadDecisionMaker|Processing 312 releases
+2026-09-26 10:28:59.6|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S06]. 3 active indexers
+2026-09-26 10:29:41.2|Info|DownloadDecisionMaker|Processing 314 releases
+2026-09-26 10:29:44.7|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S06.1080p.WEBRip.x265-KONTRAST
+2026-09-26 10:29:44.9|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S07]. 3 active indexers
+2026-09-26 10:30:25.2|Info|DownloadDecisionMaker|Processing 313 releases
+2026-09-26 10:30:30.2|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S07.1080p.WEBRip.x265-KONTRAST
+2026-09-26 10:30:30.3|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S08]. 3 active indexers
+2026-09-26 10:31:10.2|Info|DownloadDecisionMaker|Processing 312 releases
+2026-09-26 10:31:13.5|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S09E01]. 3 active indexers
+2026-09-26 10:31:16.2|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S08E09.1080p.WEB-DL [Feranki1980]
+2026-09-26 10:31:19.2|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S08E14-15.1080p.DSNP.WEB-DL.ITA ENG.DDP5.1.H265-G66
+2026-09-26 10:31:25.6|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S08E10.1080p.x265-ELiTE
+2026-09-26 10:31:33.1|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S08E11.1080p.x265-ELiTE
+2026-09-26 10:31:39.0|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S08E12.1080p.x265-ELiTE
+2026-09-26 10:31:45.5|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S08E13.1080p.x265-ELiTE
+2026-09-26 10:31:49.3|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S08E16.1080p.x265-ELiTE
+2026-09-26 10:31:49.3|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S09]. 3 active indexers
+2026-09-26 10:31:52.1|Info|DownloadDecisionMaker|Processing 77 releases
+2026-09-26 10:32:35.2|Info|DownloadDecisionMaker|Processing 312 releases
+2026-09-26 10:32:38.9|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E03.The.Sky.Is.Falling.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:32:43.1|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E04.Reentry.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:32:45.2|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E05.Día.de.los.Muertos.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:32:46.6|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E07.Secrets.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:32:51.9|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E08.War.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:32:55.2|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E09.Fighting.Back.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:32:57.7|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E10.Handle.with.Care.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:33:00.5|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E11.Going.Once.Going.Twice.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:33:03.6|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E12.Dads.and.Cads.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:33:06.8|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E13.Mothers.Boy.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:33:09.3|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E14.D.I.Y.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:33:13.1|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E15.Pick.Your.Poison.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:33:15.7|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E16.Where.Theres.Smoke.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:33:17.5|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E17.I.Got.You.Babe.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:33:22.5|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E18.Hearts.and.Flowers.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:33:22.5|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S10]. 3 active indexers
+2026-09-26 10:33:40.9|Info|DownloadDecisionMaker|Processing 256 releases
+2026-09-26 10:33:41.1|Info|SeriesSearchService|Series search completed. 24 reports downloaded.
+2026-09-26 10:35:55.9|Warn|AllowedHostsCheck|Allowed Hosts is not configured, requests for any hostname will be accepted. You can set this via settings or the config file
+2026-09-26 10:40:55.6|Info|RssSyncService|Starting RSS Sync
+2026-09-26 10:40:55.7|Warn|HttpClient|HTTP Error - Res: HTTP/1.1 [GET] http://prowlarr:9696/2/api?t=tvsearch&cat=5000,5040,5030,5070&extended=1&apikey=(removed)&offset=0&limit=100: 429.TooManyRequests (142 bytes)
+<?xml version="1.0" encoding="UTF-8"?>
+<error code="429" description="Indexer is disabled till 09/26/2026 10:41:55 due to recent failures." />
+2026-09-26 10:40:55.7|Warn|Torznab|API Request Limit reached for 1337x (Prowlarr). Disabled for 00:01:00
+2026-09-26 10:40:56.2|Info|DownloadDecisionMaker|Processing 124 releases
+2026-09-26 10:40:56.3|Info|RssSyncService|RSS Sync Completed. Reports found: 124, Reports grabbed: 0
+2026-09-26 10:47:28.9|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S09E01]. 3 active indexers
+2026-09-26 10:47:29.0|Warn|HttpClient|HTTP Error - Res: HTTP/1.1 [GET] http://prowlarr:9696/2/api?t=tvsearch&cat=5000,5040,5030&extended=1&apikey=(removed)&offset=0&limit=100&q=911&season=9&ep=1: 429.TooManyRequests (142 bytes)
+<?xml version="1.0" encoding="UTF-8"?>
+<error code="429" description="Indexer is disabled till 09/26/2026 10:52:29 due to recent failures." />
+2026-09-26 10:47:29.0|Warn|Torznab|API Request Limit reached for 1337x (Prowlarr). Disabled for 00:05:00
+2026-09-26 10:47:31.6|Info|DownloadDecisionMaker|Processing 40 releases
+2026-09-26 10:47:31.7|Info|EpisodeSearchService|Episode search completed. 0 reports downloaded.
+2026-09-26 10:47:58.9|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S09E01]. 2 active indexers
+2026-09-26 10:48:01.5|Info|DownloadDecisionMaker|Processing 40 releases
+2026-09-26 10:53:44.6|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S09E01]. 3 active indexers
+2026-09-26 10:54:02.9|Info|DownloadDecisionMaker|Processing 77 releases
+2026-09-26 10:54:08.2|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E01.Eat.the.Rich.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:54:08.2|Info|EpisodeSearchService|Episode search completed. 1 reports downloaded.
+2026-09-26 10:54:11.0|Fatal|SonarrErrorPipeline|Request Failed. POST /api/v3/command
+
+[v4.0.20.3014] System.InvalidOperationException: Sequence contains no matching element
+   at System.Linq.ThrowHelper.ThrowNoMatchException()
+   at System.Linq.Enumerable.Single[TSource](IEnumerable`1 source, Func`2 predicate)
+   at Sonarr.Api.V3.Commands.CommandController.StartCommand(CommandResource commandResource) in ./Sonarr.Api.V3/Commands/CommandController.cs:line 56
+   at lambda_method173(Closure , Object , Object[] )
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncObjectResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|6_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Sonarr.Http.Middleware.BufferingMiddleware.InvokeAsync(HttpContext context) in ./Sonarr.Http/Middleware/BufferingMiddleware.cs:line 28
+   at Sonarr.Http.Middleware.IfModifiedMiddleware.InvokeAsync(HttpContext context) in ./Sonarr.Http/Middleware/IfModifiedMiddleware.cs:line 41
+   at Sonarr.Http.Middleware.CacheHeaderMiddleware.InvokeAsync(HttpContext context) in ./Sonarr.Http/Middleware/CacheHeaderMiddleware.cs:line 33
+   at Sonarr.Http.Middleware.StartingUpMiddleware.InvokeAsync(HttpContext context) in ./Sonarr.Http/Middleware/StartingUpMiddleware.cs:line 38
+   at Sonarr.Http.Middleware.UrlBaseMiddleware.InvokeAsync(HttpContext context) in ./Sonarr.Http/Middleware/UrlBaseMiddleware.cs:line 29
+   at Sonarr.Http.Middleware.VersionMiddleware.InvokeAsync(HttpContext context) in ./Sonarr.Http/Middleware/VersionMiddleware.cs:line 29
+   at Microsoft.AspNetCore.ResponseCompression.ResponseCompressionMiddleware.InvokeCore(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.Policy.AuthorizationMiddlewareResultHandler.HandleAsync(RequestDelegate next, HttpContext context, AuthorizationPolicy policy, PolicyAuthorizationResult authorizeResult)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware.<Invoke>g__Awaited|6_0(ExceptionHandlerMiddleware middleware, HttpContext context, Task task)
+
+2026-09-26 10:54:56.2|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S09E01]. 3 active indexers
+2026-09-26 10:55:15.3|Info|DownloadDecisionMaker|Processing 77 releases
+2026-09-26 10:55:33.6|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S09E01]. 3 active indexers
+2026-09-26 10:55:59.9|Info|DownloadDecisionMaker|Processing 77 releases
+2026-09-26 10:56:25.8|Info|RssSyncService|Starting RSS Sync
+2026-09-26 10:56:35.1|Info|DownloadDecisionMaker|Processing 141 releases
+2026-09-26 10:56:35.3|Info|RssSyncService|RSS Sync Completed. Reports found: 141, Reports grabbed: 0
+2026-09-26 10:59:01.9|Info|ReleaseSearchService|Searching indexers for [9-1-1 : S09E01]. 3 active indexers
+2026-09-26 10:59:20.2|Info|DownloadDecisionMaker|Processing 77 releases
+2026-09-26 10:59:24.2|Info|DownloadService|Report sent to qBittorrent. Indexer 1337x (Prowlarr). 9 1 1.S09E01.Eat.the.Rich.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing
+2026-09-26 10:59:24.2|Info|EpisodeSearchService|Episode search completed. 1 reports downloaded.
+2026-09-26 11:11:55.9|Info|RssSyncService|Starting RSS Sync
+2026-09-26 11:12:05.3|Info|DownloadDecisionMaker|Processing 143 releases
+2026-09-26 11:12:05.5|Info|RssSyncService|RSS Sync Completed. Reports found: 143, Reports grabbed: 0
+2026-09-26 11:27:26.1|Info|RssSyncService|Starting RSS Sync
+2026-09-26 11:27:35.5|Info|DownloadDecisionMaker|Processing 143 releases
+2026-09-26 11:27:35.7|Info|RssSyncService|RSS Sync Completed. Reports found: 143, Reports grabbed: 0
+2026-09-26 11:42:56.2|Info|RssSyncService|Starting RSS Sync
+2026-09-26 11:43:05.6|Info|DownloadDecisionMaker|Processing 153 releases
+2026-09-26 11:43:05.8|Info|RssSyncService|RSS Sync Completed. Reports found: 153, Reports grabbed: 0
+2026-09-26 11:58:26.4|Info|RssSyncService|Starting RSS Sync
+2026-09-26 11:58:35.8|Info|DownloadDecisionMaker|Processing 145 releases
+2026-09-26 11:58:35.9|Info|RssSyncService|RSS Sync Completed. Reports found: 145, Reports grabbed: 0
+2026-09-26 12:13:56.5|Info|RssSyncService|Starting RSS Sync
+2026-09-26 12:14:05.9|Info|DownloadDecisionMaker|Processing 145 releases
+2026-09-26 12:14:06.1|Info|RssSyncService|RSS Sync Completed. Reports found: 145, Reports grabbed: 0
+2026-09-26 12:29:26.7|Info|RssSyncService|Starting RSS Sync
+2026-09-26 12:29:36.1|Info|DownloadDecisionMaker|Processing 140 releases
+2026-09-26 12:29:36.3|Info|RssSyncService|RSS Sync Completed. Reports found: 140, Reports grabbed: 0

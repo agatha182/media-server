@@ -1,3 +1,0 @@
-{"sdk":{"name":"sentry.dotnet","version":"4.0.2"}}
-{"type":"client_report","length":193}
-{"timestamp":"2026-09-19T05:40:19.3813724+00:00","discarded_events":[{"reason":"network_error","category":"default","quantity":109},{"reason":"network_error","category":"error","quantity":40}]}
