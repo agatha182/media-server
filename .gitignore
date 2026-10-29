@@ -9,9 +9,11 @@ media/**/*
 .DS_Store
 Thumbs.db
 
-# Jellyfin cache
+# Jellyfin cache and metadata
 config/jellyfin/cache/
 config/jellyfin/.cache/
+config/jellyfin/data/metadata/*
+!config/jellyfin/data/metadata/.gitkeep
 
 # Ignore logs and temporary lock files inside config/
 config/**/logs/
