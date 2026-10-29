@@ -81,8 +81,8 @@ services:
       - ./media:/data
     ports:
       - 8081:8081
-      - 6881:6881
-      - 6881:6881/udp
+      - 45598:45598
+      - 45598:45598/udp
     restart: unless-stopped
 
   flaresolverr:

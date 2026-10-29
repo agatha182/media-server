@@ -1,533 +1,347 @@
-(W) 2026-09-18T21:08:30 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E03 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E03.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E03.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
-(N) 2026-09-18T21:08:30 - Restored torrent. Torrent: "The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb"
-(N) 2026-09-18T21:08:30 - Restored torrent. Torrent: "The Boys S05E04 1080p WEB h264-ETHEL"
-(W) 2026-09-18T21:08:30 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E04 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E04.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E04.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
-(N) 2026-09-18T21:08:30 - Restored torrent. Torrent: "Euphoria US S03E07 1080p WEB h264-GRACE"
-(I) 2026-09-18T21:08:30 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Fri Jul 31 22:37:09 2026.
-(N) 2026-09-18T21:08:30 - Using built-in WebUI.
-(N) 2026-09-18T21:08:30 - WebUI translation for selected locale (en) has been successfully loaded.
-(N) 2026-09-18T21:08:30 - WebUI: Now listening on IP: *, port: 8081
-(N) 2026-09-18T21:08:33 - WebAPI login success. IP: ::ffff:172.18.0.1
-(I) 2026-09-18T21:08:34 - Detected external IP. IP: "138.97.21.218"
-(N) 2026-09-18T21:08:34 - WebAPI login success. IP: ::ffff:172.18.0.1
-(I) 2026-09-18T21:08:34 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Mon Aug 31 22:32:45 2026.
-(I) 2026-09-18T21:08:34 - Successfully updated IP geolocation database.
-(N) 2026-09-19T02:40:19 - qBittorrent termination initiated
-(N) 2026-09-19T02:40:19 - Saving resume data completed.
-(N) 2026-09-19T02:40:22 - BitTorrent session successfully finished.
-(N) 2026-09-19T02:40:22 - qBittorrent is now ready to exit
-(N) 2026-09-19T11:41:36 - qBittorrent v5.1.4 started. Process ID: 144
-(N) 2026-09-19T11:41:36 - Using config directory: /config/qBittorrent
-(N) 2026-09-19T11:41:36 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
-(I) 2026-09-19T11:41:36 - Peer ID: "-qB5140-"
-(I) 2026-09-19T11:41:36 - HTTP User-Agent: "qBittorrent/5.1.4"
-(I) 2026-09-19T11:41:36 - Distributed Hash Table (DHT) support: ON
-(I) 2026-09-19T11:41:36 - Local Peer Discovery support: ON
-(I) 2026-09-19T11:41:36 - Peer Exchange (PeX) support: ON
-(I) 2026-09-19T11:41:36 - Anonymous mode: OFF
-(I) 2026-09-19T11:41:36 - Encryption support: ON
-(I) 2026-09-19T11:41:36 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
-(I) 2026-09-19T11:41:36 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
-(I) 2026-09-19T11:41:36 - Successfully listening on IP. IP: "172.18.0.7". Port: "TCP/6881"
-(I) 2026-09-19T11:41:36 - Successfully listening on IP. IP: "172.18.0.7". Port: "UTP/6881"
-(I) 2026-09-19T11:41:36 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
-(I) 2026-09-19T11:41:36 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
-(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX"
-(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB"
-(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "The Boys S05E06 Though the Heavens Fall 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB"
-(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "The Boys S05E02 1080p WEB h264-ETHEL"
-(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "The Boys S05E01 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX"
-(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "The Boys S05E03 1080p WEB h264-ETHEL"
-(W) 2026-09-19T11:41:36 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E02 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E02.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E02.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
-(W) 2026-09-19T11:41:36 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E01 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX". Reason: "The.Boys.S05E01.Fifteen.Inches.of.Sheer.Dynamite.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv fast resume rejected. file_stat(/data/torrents/The.Boys.S05E01.Fifteen.Inches.of.Sheer.Dynamite.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv): mismatching file size"
-(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb"
-(W) 2026-09-19T11:41:36 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E03 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E03.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E03.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
-(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "The Boys S05E04 1080p WEB h264-ETHEL"
-(W) 2026-09-19T11:41:36 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E04 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E04.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E04.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
-(N) 2026-09-19T11:41:36 - Restored torrent. Torrent: "Euphoria US S03E07 1080p WEB h264-GRACE"
-(I) 2026-09-19T11:41:36 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Mon Aug 31 22:32:45 2026.
-(N) 2026-09-19T11:41:36 - Using built-in WebUI.
-(N) 2026-09-19T11:41:36 - WebUI translation for selected locale (en) has been successfully loaded.
-(N) 2026-09-19T11:41:36 - WebUI: Now listening on IP: *, port: 8081
-(W) 2026-09-19T11:41:41 - Couldn't download IP geolocation database file. Reason: The remote host name was not found (invalid hostname)
-(N) 2026-09-19T11:41:48 - WebAPI login success. IP: ::ffff:172.18.0.1
-(I) 2026-09-19T11:41:48 - Detected external IP. IP: "138.97.21.218"
-(N) 2026-09-19T11:41:48 - WebAPI login success. IP: ::ffff:172.18.0.1
-(N) 2026-09-19T13:43:27 - qBittorrent termination initiated
-(N) 2026-09-19T13:43:27 - Saving resume data completed.
-(N) 2026-09-19T13:43:29 - BitTorrent session successfully finished.
-(C) 2026-09-19T13:43:29 - An access error occurred while trying to write the configuration file.
-(N) 2026-09-19T13:43:29 - qBittorrent is now ready to exit
-(N) 2026-09-24T22:45:30 - qBittorrent v5.2.3 started. Process ID: 152
-(N) 2026-09-24T22:45:30 - Using config directory: /config/qBittorrent
-(N) 2026-09-24T22:45:30 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
-(I) 2026-09-24T22:45:30 - Peer ID: "-qB5230-"
-(I) 2026-09-24T22:45:30 - HTTP User-Agent: "qBittorrent/5.2.3"
-(I) 2026-09-24T22:45:30 - Distributed Hash Table (DHT) support: ON
-(I) 2026-09-24T22:45:30 - Local Peer Discovery support: ON
-(I) 2026-09-24T22:45:30 - Peer Exchange (PeX) support: ON
-(I) 2026-09-24T22:45:30 - Anonymous mode: OFF
-(I) 2026-09-24T22:45:30 - Encryption support: ON
-(I) 2026-09-24T22:45:30 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
-(I) 2026-09-24T22:45:30 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
-(I) 2026-09-24T22:45:30 - Successfully listening on IP. IP: "172.18.0.5". Port: "TCP/6881"
-(I) 2026-09-24T22:45:30 - Successfully listening on IP. IP: "172.18.0.5". Port: "UTP/6881"
-(I) 2026-09-24T22:45:30 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
-(I) 2026-09-24T22:45:30 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
-(N) 2026-09-24T22:45:30 - Restored torrent. Torrent: "The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX"
-(N) 2026-09-24T22:45:30 - Restored torrent. Torrent: "The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB"
-(N) 2026-09-24T22:45:30 - Restored torrent. Torrent: "The Boys S05E06 Though the Heavens Fall 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB"
-(W) 2026-09-24T22:45:30 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX". Reason: "www.UIndex.org    -    The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX/The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX.mkv): mismatching file size"
-(N) 2026-09-24T22:45:30 - Restored torrent. Torrent: "The Boys S05E02 1080p WEB h264-ETHEL"
-(N) 2026-09-24T22:45:30 - Restored torrent. Torrent: "The Boys S05E01 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX"
-(N) 2026-09-24T22:45:30 - Restored torrent. Torrent: "The Boys S05E03 1080p WEB h264-ETHEL"
-(N) 2026-09-24T22:45:30 - Restored torrent. Torrent: "The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb"
-(N) 2026-09-24T22:45:30 - Restored torrent. Torrent: "The Boys S05E04 1080p WEB h264-ETHEL"
-(W) 2026-09-24T22:45:30 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E06 Though the Heavens Fall 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB". Reason: "The Boys S05E06 Though the Heavens Fall 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB[EZTVx.to].mkv fast resume rejected. file_stat(/data/torrents/The Boys S05E06 Though the Heavens Fall 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB[EZTVx.to].mkv): mismatching file size"
-(W) 2026-09-24T22:45:30 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB". Reason: "www.UIndex.org    -    The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB/The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB.mkv): mismatching file size"
-(W) 2026-09-24T22:45:30 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E01 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX". Reason: "The.Boys.S05E01.Fifteen.Inches.of.Sheer.Dynamite.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv fast resume rejected. file_stat(/data/torrents/The.Boys.S05E01.Fifteen.Inches.of.Sheer.Dynamite.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv): mismatching file size"
-(W) 2026-09-24T22:45:30 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb". Reason: "www.UIndex.org    -    The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb/The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb.mkv): mismatching file size"
-(W) 2026-09-24T22:45:30 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E02 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E02.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E02.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
-(W) 2026-09-24T22:45:30 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E03 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E03.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E03.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
-(W) 2026-09-24T22:45:30 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E04 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E04.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E04.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
-(N) 2026-09-24T22:45:30 - Restored torrent. Torrent: "Euphoria US S03E07 1080p WEB h264-GRACE"
-(I) 2026-09-24T22:45:30 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Mon Aug 31 22:32:45 2026.
-(N) 2026-09-24T22:45:30 - Using built-in WebUI.
-(N) 2026-09-24T22:45:30 - WebUI translation for selected locale (en) has been successfully loaded.
-(N) 2026-09-24T22:45:30 - WebUI: Now listening on IP: *, port: 8081
-(W) 2026-09-24T22:45:30 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "Euphoria US S03E07 1080p WEB h264-GRACE". Reason: "www.UIndex.org    -    Euphoria.US.S03E07.1080p.WEB.h264-GRACE fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    Euphoria.US.S03E07.1080p.WEB.h264-GRACE/Euphoria.US.S03E07.1080p.WEB.h264-GRACE.mkv): mismatching file size"
-(I) 2026-09-24T22:45:30 - Detected external IP. IP: "138.97.21.218"
-(N) 2026-09-24T23:01:38 - WebAPI login success. IP: ::ffff:172.18.0.1
-(N) 2026-09-24T23:01:38 - WebAPI login success. IP: ::ffff:172.18.0.1
-(N) 2026-09-24T23:01:39 - WebAPI login success. IP: ::ffff:172.18.0.1
-(N) 2026-09-24T23:01:39 - WebAPI login success. IP: ::ffff:172.18.0.1
-(N) 2026-09-24T23:04:09 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-24T23:04:09 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-24T23:04:09 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-24T23:04:24 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-24T23:04:24 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-24T23:04:36 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-24T23:04:36 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-24T23:04:36 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-24T23:04:36 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-24T23:04:37 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-24T23:04:56 - qBittorrent termination initiated
-(N) 2026-09-24T23:04:56 - Saving resume data completed.
-(N) 2026-09-24T23:04:56 - BitTorrent session successfully finished.
-(N) 2026-09-24T23:04:56 - qBittorrent is now ready to exit
-(N) 2026-09-24T23:05:10 - qBittorrent v5.2.3 started. Process ID: 152
-(N) 2026-09-24T23:05:10 - Using config directory: /config/qBittorrent
-(N) 2026-09-24T23:05:10 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
-(I) 2026-09-24T23:05:10 - Peer ID: "-qB5230-"
-(I) 2026-09-24T23:05:10 - HTTP User-Agent: "qBittorrent/5.2.3"
-(I) 2026-09-24T23:05:10 - Distributed Hash Table (DHT) support: ON
-(I) 2026-09-24T23:05:10 - Local Peer Discovery support: ON
-(I) 2026-09-24T23:05:10 - Peer Exchange (PeX) support: ON
-(I) 2026-09-24T23:05:10 - Anonymous mode: OFF
-(I) 2026-09-24T23:05:10 - Encryption support: ON
-(I) 2026-09-24T23:05:10 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
-(I) 2026-09-24T23:05:10 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
-(I) 2026-09-24T23:05:10 - Successfully listening on IP. IP: "172.18.0.3". Port: "TCP/6881"
-(I) 2026-09-24T23:05:10 - Successfully listening on IP. IP: "172.18.0.3". Port: "UTP/6881"
-(I) 2026-09-24T23:05:10 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
-(I) 2026-09-24T23:05:10 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
-(N) 2026-09-24T23:05:10 - Restored torrent. Torrent: "The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX"
-(N) 2026-09-24T23:05:10 - Restored torrent. Torrent: "The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB"
-(W) 2026-09-24T23:05:10 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX". Reason: "www.UIndex.org    -    The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX/The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX.mkv): mismatching file size"
-(N) 2026-09-24T23:05:10 - Restored torrent. Torrent: "The Boys S05E06 Though the Heavens Fall 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB"
-(N) 2026-09-24T23:05:10 - Restored torrent. Torrent: "The Boys S05E02 1080p WEB h264-ETHEL"
-(N) 2026-09-24T23:05:10 - Restored torrent. Torrent: "The Boys S05E01 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX"
-(N) 2026-09-24T23:05:10 - Restored torrent. Torrent: "The Boys S05E03 1080p WEB h264-ETHEL"
-(W) 2026-09-24T23:05:10 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB". Reason: "www.UIndex.org    -    The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB/The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB.mkv): mismatching file size"
-(W) 2026-09-24T23:05:10 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E06 Though the Heavens Fall 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB". Reason: "The Boys S05E06 Though the Heavens Fall 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB[EZTVx.to].mkv fast resume rejected. file_stat(/data/torrents/The Boys S05E06 Though the Heavens Fall 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB[EZTVx.to].mkv): mismatching file size"
-(N) 2026-09-24T23:05:10 - Restored torrent. Torrent: "The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb"
-(N) 2026-09-24T23:05:10 - Restored torrent. Torrent: "The Boys S05E04 1080p WEB h264-ETHEL"
-(N) 2026-09-24T23:05:10 - Restored torrent. Torrent: "Euphoria US S03E07 1080p WEB h264-GRACE"
-(W) 2026-09-24T23:05:10 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E01 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX". Reason: "The.Boys.S05E01.Fifteen.Inches.of.Sheer.Dynamite.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv fast resume rejected. file_stat(/data/torrents/The.Boys.S05E01.Fifteen.Inches.of.Sheer.Dynamite.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv): mismatching file size"
-(I) 2026-09-24T23:05:10 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Mon Aug 31 22:32:45 2026.
-(N) 2026-09-24T23:05:10 - Using built-in WebUI.
-(N) 2026-09-24T23:05:10 - WebUI translation for selected locale (en) has been successfully loaded.
-(N) 2026-09-24T23:05:10 - WebUI: Now listening on IP: *, port: 8081
-(W) 2026-09-24T23:05:10 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E03 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E03.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E03.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
-(W) 2026-09-24T23:05:10 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E02 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E02.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E02.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
-(W) 2026-09-24T23:05:10 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "Euphoria US S03E07 1080p WEB h264-GRACE". Reason: "www.UIndex.org    -    Euphoria.US.S03E07.1080p.WEB.h264-GRACE fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    Euphoria.US.S03E07.1080p.WEB.h264-GRACE/Euphoria.US.S03E07.1080p.WEB.h264-GRACE.mkv): mismatching file size"
-(W) 2026-09-24T23:05:10 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E04 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E04.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E04.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
-(W) 2026-09-24T23:05:10 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb". Reason: "www.UIndex.org    -    The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb/The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb.mkv): mismatching file size"
-(I) 2026-09-24T23:05:11 - Detected external IP. IP: "138.97.21.218"
-(N) 2026-09-24T23:05:13 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-24T23:05:13 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-24T23:05:14 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-24T23:05:14 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-24T23:16:13 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-24T23:16:14 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-24T23:26:43 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-24T23:26:44 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-24T23:37:13 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-24T23:37:14 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-24T23:38:18 - Added new torrent. Torrent: "Oppenheimer 2023 1080p IMAX BluRay x265 AAC5 1-GYPSY"
-(N) 2026-09-24T23:42:00 - WebAPI login success. IP: ::ffff:172.18.0.1
-(N) 2026-09-24T23:47:43 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-24T23:48:14 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-24T23:50:56 - Added new torrent. Torrent: "True Detective S01E01 The Long Bright Dark 1080p AMZN WEB-DL DDP5 1 H 264-playWEB"
-(N) 2026-09-24T23:51:09 - Torrent stopped. Torrent: "True Detective S01E01 The Long Bright Dark 1080p AMZN WEB-DL DDP5 1 H 264-playWEB"
-(N) 2026-09-24T23:53:47 - Torrent stopped. Torrent: "Oppenheimer 2023 1080p IMAX BluRay x265 AAC5 1-GYPSY"
-(N) 2026-09-24T23:55:07 - Torrent resumed. Torrent: "Oppenheimer 2023 1080p IMAX BluRay x265 AAC5 1-GYPSY"
-(N) 2026-09-24T23:57:27 - Torrent download finished. Torrent: "Oppenheimer 2023 1080p IMAX BluRay x265 AAC5 1-GYPSY"
-(N) 2026-09-24T23:57:29 - Torrent resumed. Torrent: "True Detective S01E01 The Long Bright Dark 1080p AMZN WEB-DL DDP5 1 H 264-playWEB"
-(N) 2026-09-24T23:58:13 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-24T23:58:28 - qBittorrent termination initiated
-(N) 2026-09-24T23:58:28 - Saving resume data completed.
-(N) 2026-09-24T23:58:30 - BitTorrent session successfully finished.
-(N) 2026-09-24T23:58:30 - qBittorrent is now ready to exit
-(N) 2026-09-24T23:59:13 - qBittorrent v5.2.3 started. Process ID: 149
-(N) 2026-09-24T23:59:13 - Using config directory: /config/qBittorrent
-(N) 2026-09-24T23:59:13 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
-(I) 2026-09-24T23:59:13 - Peer ID: "-qB5230-"
-(I) 2026-09-24T23:59:13 - HTTP User-Agent: "qBittorrent/5.2.3"
-(I) 2026-09-24T23:59:13 - Distributed Hash Table (DHT) support: ON
-(I) 2026-09-24T23:59:13 - Local Peer Discovery support: ON
-(I) 2026-09-24T23:59:13 - Peer Exchange (PeX) support: ON
-(I) 2026-09-24T23:59:13 - Anonymous mode: OFF
-(I) 2026-09-24T23:59:13 - Encryption support: ON
-(I) 2026-09-24T23:59:13 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
-(I) 2026-09-24T23:59:13 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
-(I) 2026-09-24T23:59:13 - Successfully listening on IP. IP: "172.18.0.3". Port: "TCP/6881"
-(I) 2026-09-24T23:59:13 - Successfully listening on IP. IP: "172.18.0.3". Port: "UTP/6881"
-(I) 2026-09-24T23:59:13 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
-(I) 2026-09-24T23:59:13 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
-(N) 2026-09-24T23:59:13 - Restored torrent. Torrent: "The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX"
-(N) 2026-09-24T23:59:13 - Restored torrent. Torrent: "The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB"
-(N) 2026-09-24T23:59:13 - Restored torrent. Torrent: "The Boys S05E06 Though the Heavens Fall 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB"
-(N) 2026-09-24T23:59:13 - Restored torrent. Torrent: "The Boys S05E02 1080p WEB h264-ETHEL"
-(N) 2026-09-24T23:59:13 - Restored torrent. Torrent: "The Boys S05E01 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX"
-(N) 2026-09-24T23:59:13 - Restored torrent. Torrent: "The Boys S05E03 1080p WEB h264-ETHEL"
-(N) 2026-09-24T23:59:13 - Restored torrent. Torrent: "The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb"
-(W) 2026-09-24T23:59:13 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX". Reason: "www.UIndex.org    -    The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX/The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX.mkv): mismatching file size"
-(N) 2026-09-24T23:59:13 - Restored torrent. Torrent: "The Boys S05E04 1080p WEB h264-ETHEL"
-(N) 2026-09-24T23:59:13 - Restored torrent. Torrent: "Euphoria US S03E07 1080p WEB h264-GRACE"
-(W) 2026-09-24T23:59:13 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB". Reason: "www.UIndex.org    -    The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB/The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB.mkv): mismatching file size"
-(W) 2026-09-24T23:59:13 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb". Reason: "www.UIndex.org    -    The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb/The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb.mkv): mismatching file size"
-(W) 2026-09-24T23:59:13 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E03 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E03.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E03.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
-(W) 2026-09-24T23:59:13 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E01 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX". Reason: "The.Boys.S05E01.Fifteen.Inches.of.Sheer.Dynamite.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv fast resume rejected. file_stat(/data/torrents/The.Boys.S05E01.Fifteen.Inches.of.Sheer.Dynamite.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv): mismatching file size"
-(W) 2026-09-24T23:59:13 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E06 Though the Heavens Fall 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB". Reason: "The Boys S05E06 Though the Heavens Fall 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB[EZTVx.to].mkv fast resume rejected. file_stat(/data/torrents/The Boys S05E06 Though the Heavens Fall 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB[EZTVx.to].mkv): mismatching file size"
-(W) 2026-09-24T23:59:13 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E02 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E02.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E02.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
-(N) 2026-09-24T23:59:13 - Restored torrent. Torrent: "Oppenheimer 2023 1080p IMAX BluRay x265 AAC5 1-GYPSY"
-(W) 2026-09-24T23:59:13 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "Euphoria US S03E07 1080p WEB h264-GRACE". Reason: "www.UIndex.org    -    Euphoria.US.S03E07.1080p.WEB.h264-GRACE fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    Euphoria.US.S03E07.1080p.WEB.h264-GRACE/Euphoria.US.S03E07.1080p.WEB.h264-GRACE.mkv): mismatching file size"
-(W) 2026-09-24T23:59:13 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Boys S05E04 1080p WEB h264-ETHEL". Reason: "www.UIndex.org    -    The.Boys.S05E04.1080p.WEB.h264-ETHEL fast resume rejected. file_stat(/data/torrents/www.UIndex.org    -    The.Boys.S05E04.1080p.WEB.h264-ETHEL/Screens/screen0001.jpg): mismatching file size"
-(N) 2026-09-24T23:59:13 - Restored torrent. Torrent: "True Detective S01E01 The Long Bright Dark 1080p AMZN WEB-DL DDP5 1 H 264-playWEB"
-(I) 2026-09-24T23:59:13 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Mon Aug 31 22:32:45 2026.
-(N) 2026-09-24T23:59:13 - Using built-in WebUI.
-(N) 2026-09-24T23:59:13 - WebUI translation for selected locale (en) has been successfully loaded.
-(N) 2026-09-24T23:59:13 - WebUI: Now listening on IP: *, port: 8081
-(I) 2026-09-24T23:59:13 - Detected external IP. IP: "138.97.21.218"
-(N) 2026-09-24T23:59:17 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-24T23:59:17 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-24T23:59:17 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-24T23:59:17 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T00:05:25 - Torrent download finished. Torrent: "True Detective S01E01 The Long Bright Dark 1080p AMZN WEB-DL DDP5 1 H 264-playWEB"
-(N) 2026-09-25T00:10:16 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-25T00:10:17 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T00:20:17 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T00:20:46 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-25T00:30:17 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T00:31:16 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-25T00:40:17 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T00:41:46 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-25T00:50:47 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T00:52:17 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-25T01:01:17 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T01:02:47 - WebAPI login success. IP: ::ffff:172.18.0.6
-(W) 2026-09-25T01:07:18 - WebAPI login failure. Reason: invalid credentials, attempt count: 1, IP: ::ffff:172.18.0.1, username: agatha
-(N) 2026-09-25T01:07:21 - WebAPI login success. IP: ::ffff:172.18.0.1
-(N) 2026-09-25T01:07:29 - Added new torrent. Torrent: "9-1-1 S09E06 1080p x265-ELiTE"
-(N) 2026-09-25T01:10:17 - Torrent removed. Torrent: "9-1-1 S09E06 1080p x265-ELiTE"
-(N) 2026-09-25T01:10:23 - Added new torrent. Torrent: "www.UIndex.org    -    9-1-1 S09E06 Family History 1080p DSNP WEB-DL DDP5 1 H 264-STC"
-(N) 2026-09-25T01:10:59 - Torrent removed. Torrent: "The Boys S05E07 The Frenchman the Female and the Man Called Mothers Milk 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX"
-(N) 2026-09-25T01:10:59 - Torrent removed. Torrent: "The Boys S05E08 Blood and Bone 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB"
-(N) 2026-09-25T01:10:59 - Torrent removed. Torrent: "The Boys S05E06 Though the Heavens Fall 1080p AMZN WEB-DL DDP5 1 Atmos H 264-playWEB"
-(N) 2026-09-25T01:10:59 - Torrent removed. Torrent: "The Boys S05E02 1080p WEB h264-ETHEL"
-(N) 2026-09-25T01:10:59 - Torrent removed. Torrent: "The Boys S05E01 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX"
-(N) 2026-09-25T01:10:59 - Torrent removed. Torrent: "The Boys S05E03 1080p WEB h264-ETHEL"
-(N) 2026-09-25T01:10:59 - Torrent removed. Torrent: "The Boys S05E05 One-Shots 1080p AMZN WEB-DL DDP5 1 H 264-NTb"
-(N) 2026-09-25T01:10:59 - Torrent removed. Torrent: "The Boys S05E04 1080p WEB h264-ETHEL"
-(N) 2026-09-25T01:10:59 - Torrent removed. Torrent: "Euphoria US S03E07 1080p WEB h264-GRACE"
-(N) 2026-09-25T01:11:24 - Added new torrent. Torrent: "www.UIndex.org    -    9-1-1 S09E07 Secrets REPACK 1080p DSNP WEB-DL DD 5 1 H 264-playWEB"
-(N) 2026-09-25T01:11:47 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T01:13:17 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-25T01:22:17 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T01:23:47 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-25T01:32:47 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T01:34:17 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-25T01:43:18 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T01:44:47 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-25T01:53:18 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T01:55:17 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-25T02:03:08 - Torrent download finished. Torrent: "www.UIndex.org    -    9-1-1 S09E06 Family History 1080p DSNP WEB-DL DDP5 1 H 264-STC"
-(N) 2026-09-25T02:03:48 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T02:05:47 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-25T02:12:04 - qBittorrent termination initiated
-(N) 2026-09-25T02:12:04 - Saving resume data completed.
-(N) 2026-09-25T02:12:06 - BitTorrent session successfully finished.
-(N) 2026-09-25T02:12:06 - qBittorrent is now ready to exit
-(N) 2026-09-25T20:20:24 - qBittorrent v5.2.3 started. Process ID: 150
-(N) 2026-09-25T20:20:24 - Using config directory: /config/qBittorrent
-(N) 2026-09-25T20:20:24 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
-(I) 2026-09-25T20:20:24 - Peer ID: "-qB5230-"
-(I) 2026-09-25T20:20:24 - HTTP User-Agent: "qBittorrent/5.2.3"
-(I) 2026-09-25T20:20:24 - Distributed Hash Table (DHT) support: ON
-(I) 2026-09-25T20:20:24 - Local Peer Discovery support: ON
-(I) 2026-09-25T20:20:24 - Peer Exchange (PeX) support: ON
-(I) 2026-09-25T20:20:24 - Anonymous mode: OFF
-(I) 2026-09-25T20:20:24 - Encryption support: ON
-(I) 2026-09-25T20:20:24 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
-(I) 2026-09-25T20:20:24 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
-(I) 2026-09-25T20:20:24 - Successfully listening on IP. IP: "172.18.0.6". Port: "TCP/6881"
-(I) 2026-09-25T20:20:24 - Successfully listening on IP. IP: "172.18.0.6". Port: "UTP/6881"
-(I) 2026-09-25T20:20:24 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
-(I) 2026-09-25T20:20:24 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
-(N) 2026-09-25T20:20:24 - Restored torrent. Torrent: "www.UIndex.org    -    9-1-1 S09E06 Family History 1080p DSNP WEB-DL DDP5 1 H 264-STC"
-(N) 2026-09-25T20:20:24 - Restored torrent. Torrent: "www.UIndex.org    -    9-1-1 S09E07 Secrets REPACK 1080p DSNP WEB-DL DD 5 1 H 264-playWEB"
-(N) 2026-09-25T20:20:24 - Restored torrent. Torrent: "True Detective S01E01 The Long Bright Dark 1080p AMZN WEB-DL DDP5 1 H 264-playWEB"
-(N) 2026-09-25T20:20:24 - Restored torrent. Torrent: "Oppenheimer 2023 1080p IMAX BluRay x265 AAC5 1-GYPSY"
-(I) 2026-09-25T20:20:24 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Mon Aug 31 22:32:45 2026.
-(N) 2026-09-25T20:20:24 - Using built-in WebUI.
-(N) 2026-09-25T20:20:24 - WebUI translation for selected locale (en) has been successfully loaded.
-(N) 2026-09-25T20:20:24 - WebUI: Now listening on IP: *, port: 8081
-(W) 2026-09-25T20:20:29 - Couldn't download IP geolocation database file. Reason: The remote host name was not found (invalid hostname)
-(I) 2026-09-25T20:20:33 - Detected external IP. IP: "138.97.21.218"
-(N) 2026-09-25T20:20:34 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T20:20:34 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T20:20:34 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T20:20:34 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T20:23:33 - WebAPI login success. IP: ::ffff:172.18.0.1
-(N) 2026-09-25T20:31:27 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T20:31:28 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T20:41:28 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T20:41:58 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T20:51:28 - WebAPI login success. IP: ::ffff:192.168.31.254
-(N) 2026-09-25T20:51:37 - Torrent removed. Torrent: "www.UIndex.org    -    9-1-1 S09E07 Secrets REPACK 1080p DSNP WEB-DL DD 5 1 H 264-playWEB"
-(N) 2026-09-25T20:51:58 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T20:51:58 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T20:52:54 - Added new torrent. Torrent: "9-1-1 S09E07 MULTI 1080p WEB H264-HiggsBoson"
-(N) 2026-09-25T20:53:41 - Added new torrent. Torrent: "9-1-1 S09E07 Secrets 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-25T20:54:06 - Torrent stopped. Torrent: "9-1-1 S09E07 MULTI 1080p WEB H264-HiggsBoson"
-(N) 2026-09-25T21:01:57 - Added new torrent. Torrent: "9-1-1 S08E17 Dont Drink the Water 1080p REPACK DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-25T21:02:01 - Torrent stopped. Torrent: "9-1-1 S09E07 Secrets 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-25T21:02:28 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T21:02:29 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T21:04:39 - Added new torrent. Torrent: "9-1-1 S08E18 Seismic Shifts 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-25T21:05:01 - Torrent stopped. Torrent: "9-1-1 S08E18 Seismic Shifts 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-25T21:12:58 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T21:12:59 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T21:14:33 - Torrent download finished. Torrent: "9-1-1 S08E17 Dont Drink the Water 1080p REPACK DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-25T21:17:39 - Torrent resumed. Torrent: "9-1-1 S08E18 Seismic Shifts 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-25T21:22:58 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T21:23:29 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T21:27:15 - Torrent download finished. Torrent: "9-1-1 S08E18 Seismic Shifts 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-25T21:33:28 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T21:33:59 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T21:43:58 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T21:44:29 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T21:54:28 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T21:54:59 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T22:03:07 - WebAPI login success. IP: ::ffff:192.168.31.254
-(N) 2026-09-25T22:03:07 - WebAPI login success. IP: ::ffff:192.168.31.254
-(N) 2026-09-25T22:03:07 - WebAPI login success. IP: ::ffff:192.168.31.254
-(N) 2026-09-25T22:03:23 - Torrent removed. Torrent: "9-1-1 S09E07 MULTI 1080p WEB H264-HiggsBoson"
-(N) 2026-09-25T22:04:59 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T22:05:29 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T22:05:34 - Added new torrent. Torrent: "9-1-1 S09E01 Eat the Rich 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-25T22:05:55 - Added new torrent. Torrent: "9-1-1 S09E02 Spiraling 1080p DSNP WEB-DL DDP5 1 H264-STC"
-(N) 2026-09-25T22:15:29 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T22:15:59 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T22:26:00 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T22:26:29 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T22:36:30 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T22:36:59 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T22:47:00 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T22:47:29 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T22:57:00 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T22:57:59 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T23:01:26 - Added new torrent. Torrent: "9-1-1 S09E01 MULTI 1080p WEB H264-HiggsBoson"
-(N) 2026-09-25T23:07:30 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T23:08:29 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T23:18:00 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T23:19:00 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T23:28:30 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T23:29:30 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T23:39:00 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T23:40:00 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-25T23:49:30 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-25T23:50:30 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-26T00:00:01 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-26T00:01:00 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-26T00:10:31 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-26T00:11:30 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-26T00:20:31 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-26T00:22:00 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-26T00:31:01 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-09-26T00:32:30 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-09-26T00:41:19 - qBittorrent termination initiated
-(N) 2026-09-26T00:41:19 - Saving resume data completed.
-(N) 2026-09-26T00:41:21 - BitTorrent session successfully finished.
-(N) 2026-09-26T00:41:21 - qBittorrent is now ready to exit
-(N) 2026-09-26T09:54:02 - qBittorrent v5.2.3 started. Process ID: 149
-(N) 2026-09-26T09:54:02 - Using config directory: /config/qBittorrent
-(N) 2026-09-26T09:54:02 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
-(I) 2026-09-26T09:54:02 - Peer ID: "-qB5230-"
-(I) 2026-09-26T09:54:02 - HTTP User-Agent: "qBittorrent/5.2.3"
-(I) 2026-09-26T09:54:02 - Distributed Hash Table (DHT) support: ON
-(I) 2026-09-26T09:54:02 - Local Peer Discovery support: ON
-(I) 2026-09-26T09:54:02 - Peer Exchange (PeX) support: ON
-(I) 2026-09-26T09:54:02 - Anonymous mode: OFF
-(I) 2026-09-26T09:54:02 - Encryption support: ON
-(I) 2026-09-26T09:54:02 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
-(I) 2026-09-26T09:54:02 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
-(I) 2026-09-26T09:54:02 - Successfully listening on IP. IP: "172.18.0.4". Port: "TCP/6881"
-(I) 2026-09-26T09:54:02 - Successfully listening on IP. IP: "172.18.0.4". Port: "UTP/6881"
-(I) 2026-09-26T09:54:02 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
-(I) 2026-09-26T09:54:02 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
-(N) 2026-09-26T09:54:02 - Restored torrent. Torrent: "9-1-1 S09E07 Secrets 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-26T09:54:02 - Restored torrent. Torrent: "9-1-1 S09E01 Eat the Rich 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-26T09:54:02 - Restored torrent. Torrent: "9-1-1 S09E02 Spiraling 1080p DSNP WEB-DL DDP5 1 H264-STC"
-(N) 2026-09-26T09:54:02 - Restored torrent. Torrent: "9-1-1 S09E01 MULTI 1080p WEB H264-HiggsBoson"
-(N) 2026-09-26T09:54:02 - Restored torrent. Torrent: "9-1-1 S08E17 Dont Drink the Water 1080p REPACK DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-26T09:54:02 - Restored torrent. Torrent: "Oppenheimer 2023 1080p IMAX BluRay x265 AAC5 1-GYPSY"
-(N) 2026-09-26T09:54:02 - Restored torrent. Torrent: "True Detective S01E01 The Long Bright Dark 1080p AMZN WEB-DL DDP5 1 H 264-playWEB"
-(N) 2026-09-26T09:54:02 - Restored torrent. Torrent: "www.UIndex.org    -    9-1-1 S09E06 Family History 1080p DSNP WEB-DL DDP5 1 H 264-STC"
-(N) 2026-09-26T09:54:02 - Restored torrent. Torrent: "9-1-1 S08E18 Seismic Shifts 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(I) 2026-09-26T09:54:02 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Mon Aug 31 22:32:45 2026.
-(N) 2026-09-26T09:54:02 - Using built-in WebUI.
-(N) 2026-09-26T09:54:02 - WebUI translation for selected locale (en) has been successfully loaded.
-(N) 2026-09-26T09:54:02 - WebUI: Now listening on IP: *, port: 8081
-(W) 2026-09-26T09:54:07 - Couldn't download IP geolocation database file. Reason: The remote host name was not found (invalid hostname)
-(I) 2026-09-26T09:54:11 - Detected external IP. IP: "138.97.21.218"
-(N) 2026-09-26T09:54:12 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-26T09:54:12 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-26T09:54:12 - WebAPI login success. IP: ::ffff:172.18.0.3
-(N) 2026-09-26T09:54:12 - WebAPI login success. IP: ::ffff:172.18.0.3
-(N) 2026-09-26T10:05:05 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-26T10:05:06 - WebAPI login success. IP: ::ffff:172.18.0.3
-(N) 2026-09-26T10:15:35 - WebAPI login success. IP: ::ffff:172.18.0.6
-(N) 2026-09-26T10:15:36 - WebAPI login success. IP: ::ffff:172.18.0.3
-(N) 2026-09-26T10:19:41 - qBittorrent termination initiated
-(N) 2026-09-26T10:19:41 - Saving resume data completed.
-(N) 2026-09-26T10:19:43 - BitTorrent session successfully finished.
-(N) 2026-09-26T10:19:43 - qBittorrent is now ready to exit
-(N) 2026-09-26T10:20:23 - qBittorrent v5.2.3 started. Process ID: 151
-(N) 2026-09-26T10:20:23 - Using config directory: /config/qBittorrent
-(N) 2026-09-26T10:20:23 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
-(I) 2026-09-26T10:20:23 - Peer ID: "-qB5230-"
-(I) 2026-09-26T10:20:23 - HTTP User-Agent: "qBittorrent/5.2.3"
-(I) 2026-09-26T10:20:23 - Distributed Hash Table (DHT) support: ON
-(I) 2026-09-26T10:20:23 - Local Peer Discovery support: ON
-(I) 2026-09-26T10:20:23 - Peer Exchange (PeX) support: ON
-(I) 2026-09-26T10:20:23 - Anonymous mode: OFF
-(I) 2026-09-26T10:20:23 - Encryption support: ON
-(I) 2026-09-26T10:20:23 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
-(I) 2026-09-26T10:20:23 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
-(I) 2026-09-26T10:20:23 - Successfully listening on IP. IP: "172.18.0.5". Port: "TCP/6881"
-(I) 2026-09-26T10:20:23 - Successfully listening on IP. IP: "172.18.0.5". Port: "UTP/6881"
-(I) 2026-09-26T10:20:23 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
-(I) 2026-09-26T10:20:23 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
-(N) 2026-09-26T10:20:23 - Restored torrent. Torrent: "9-1-1 S09E07 Secrets 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-26T10:20:23 - Restored torrent. Torrent: "9-1-1 S09E01 Eat the Rich 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-26T10:20:23 - Restored torrent. Torrent: "9-1-1 S09E02 Spiraling 1080p DSNP WEB-DL DDP5 1 H264-STC"
-(N) 2026-09-26T10:20:23 - Restored torrent. Torrent: "9-1-1 S09E01 MULTI 1080p WEB H264-HiggsBoson"
-(N) 2026-09-26T10:20:23 - Restored torrent. Torrent: "9-1-1 S08E17 Dont Drink the Water 1080p REPACK DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-26T10:20:23 - Restored torrent. Torrent: "Oppenheimer 2023 1080p IMAX BluRay x265 AAC5 1-GYPSY"
-(N) 2026-09-26T10:20:23 - Restored torrent. Torrent: "True Detective S01E01 The Long Bright Dark 1080p AMZN WEB-DL DDP5 1 H 264-playWEB"
-(N) 2026-09-26T10:20:23 - Restored torrent. Torrent: "www.UIndex.org    -    9-1-1 S09E06 Family History 1080p DSNP WEB-DL DDP5 1 H 264-STC"
-(N) 2026-09-26T10:20:23 - Restored torrent. Torrent: "9-1-1 S08E18 Seismic Shifts 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(I) 2026-09-26T10:20:23 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Mon Aug 31 22:32:45 2026.
-(N) 2026-09-26T10:20:23 - Using built-in WebUI.
-(N) 2026-09-26T10:20:23 - WebUI translation for selected locale (en) has been successfully loaded.
-(N) 2026-09-26T10:20:23 - WebUI: Now listening on IP: *, port: 8081
-(I) 2026-09-26T10:20:23 - Detected external IP. IP: "138.97.21.218"
-(N) 2026-09-26T10:20:26 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-09-26T10:20:26 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-09-26T10:20:26 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-09-26T10:20:26 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-09-26T10:29:44 - Added new torrent. Torrent: "9-1-1.S06.1080p.WEBRip.x265-KONTRAST"
-(N) 2026-09-26T10:30:30 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-09-26T10:30:30 - Added new torrent. Torrent: "9-1-1.S07.1080p.WEBRip.x265-KONTRAST"
-(N) 2026-09-26T10:31:16 - Added new torrent. Torrent: "9-1-1.S08E09.1080p.WEB-DL-[Feranki1980]"
-(N) 2026-09-26T10:31:19 - Added new torrent. Torrent: "9-1-1.S08E14-15.1080p.DSNP.WEB-DL.ITA-ENG.DDP5.1.H265-G66"
-(N) 2026-09-26T10:31:25 - Added new torrent. Torrent: "9-1-1.S08E10.1080p.x265-ELiTE"
-(N) 2026-09-26T10:31:26 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-09-26T10:31:33 - Added new torrent. Torrent: "9-1-1.S08E11.1080p.x265-ELiTE"
-(N) 2026-09-26T10:31:39 - Added new torrent. Torrent: "9-1-1.S08E12.1080p.x265-ELiTE"
-(N) 2026-09-26T10:31:45 - Added new torrent. Torrent: "9-1-1.S08E13.1080p.x265-ELiTE"
-(N) 2026-09-26T10:31:49 - Added new torrent. Torrent: "9-1-1.S08E16.1080p.x265-ELiTE"
-(N) 2026-09-26T10:32:38 - Added new torrent. Torrent: "9-1-1.S09E03.The.Sky.Is.Falling.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:32:43 - Added new torrent. Torrent: "9-1-1.S09E04.Reentry.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:32:45 - Added new torrent. Torrent: "9-1-1.S09E05.D&iacute;a.de.los.Muertos.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:32:46 - Added new torrent. Torrent: "9-1-1.S09E07.Secrets.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:32:51 - Added new torrent. Torrent: "9-1-1.S09E08.War.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:32:55 - Added new torrent. Torrent: "9-1-1.S09E09.Fighting.Back.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:32:57 - Added new torrent. Torrent: "9-1-1.S09E10.Handle.with.Care.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:33:00 - Added new torrent. Torrent: "9-1-1.S09E11.Going.Once.Going.Twice.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:33:03 - Added new torrent. Torrent: "9-1-1.S09E12.Dads.and.Cads.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:33:06 - Added new torrent. Torrent: "9-1-1.S09E13.Mothers.Boy.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:33:09 - Added new torrent. Torrent: "9-1-1.S09E14.D.I.Y.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:33:13 - Added new torrent. Torrent: "9-1-1.S09E15.Pick.Your.Poison.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:33:15 - Added new torrent. Torrent: "9-1-1.S09E16.Where.Theres.Smoke.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:33:17 - Added new torrent. Torrent: "9-1-1.S09E17.I.Got.You.Babe.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:33:22 - Added new torrent. Torrent: "9-1-1.S09E18.Hearts.and.Flowers.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:40:55 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-09-26T10:41:56 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-09-26T10:51:25 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-09-26T10:52:26 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-09-26T10:54:08 - Added new torrent. Torrent: "9-1-1.S09E01.Eat.the.Rich.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:56:51 - WebAPI login success. IP: ::ffff:172.18.0.1
-(N) 2026-09-26T10:58:35 - Torrent removed. Torrent: "9-1-1.S08E13.1080p.x265-ELiTE"
-(N) 2026-09-26T10:58:35 - Torrent removed. Torrent: "9-1-1.S07.1080p.WEBRip.x265-KONTRAST"
-(N) 2026-09-26T10:58:35 - Torrent removed. Torrent: "9-1-1.S09E15.Pick.Your.Poison.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:58:35 - Torrent removed. Torrent: "9-1-1.S09E11.Going.Once.Going.Twice.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:58:35 - Torrent removed. Torrent: "9-1-1.S09E08.War.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:58:35 - Torrent removed. Torrent: "9-1-1.S09E17.I.Got.You.Babe.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:58:35 - Torrent removed. Torrent: "9-1-1.S09E09.Fighting.Back.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:58:35 - Torrent removed. Torrent: "9-1-1.S09E01.Eat.the.Rich.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:58:35 - Torrent removed. Torrent: "9-1-1.S09E12.Dads.and.Cads.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:58:35 - Torrent removed. Torrent: "9-1-1.S09E05.D&iacute;a.de.los.Muertos.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:58:35 - Torrent removed. Torrent: "9-1-1.S09E14.D.I.Y.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:58:35 - Torrent removed. Torrent: "9-1-1.S09E07.Secrets.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:58:35 - Torrent removed. Torrent: "9-1-1.S08E10.1080p.x265-ELiTE"
-(N) 2026-09-26T10:58:35 - Torrent removed. Torrent: "9-1-1.S08E12.1080p.x265-ELiTE"
-(N) 2026-09-26T10:58:38 - Torrent removed. Torrent: "9-1-1.S06.1080p.WEBRip.x265-KONTRAST"
-(N) 2026-09-26T10:58:38 - Torrent removed. Torrent: "9-1-1.S08E09.1080p.WEB-DL-[Feranki1980]"
-(N) 2026-09-26T10:58:38 - Torrent removed. Torrent: "9-1-1.S09E13.Mothers.Boy.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:58:38 - Torrent removed. Torrent: "9-1-1.S08E16.1080p.x265-ELiTE"
-(N) 2026-09-26T10:58:38 - Torrent removed. Torrent: "9-1-1.S09E18.Hearts.and.Flowers.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:58:38 - Torrent removed. Torrent: "9-1-1.S09E16.Where.Theres.Smoke.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:58:42 - Torrent removed. Torrent: "9-1-1.S09E04.Reentry.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:58:42 - Torrent removed. Torrent: "9-1-1.S08E14-15.1080p.DSNP.WEB-DL.ITA-ENG.DDP5.1.H265-G66"
-(N) 2026-09-26T10:58:42 - Torrent removed. Torrent: "9-1-1.S08E11.1080p.x265-ELiTE"
-(N) 2026-09-26T10:58:42 - Torrent removed. Torrent: "9-1-1.S09E03.The.Sky.Is.Falling.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:58:42 - Torrent removed. Torrent: "9-1-1.S09E10.Handle.with.Care.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:59:24 - Added new torrent. Torrent: "9-1-1.S09E01.Eat.the.Rich.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T10:59:58 - Torrent removed. Torrent: "9-1-1 S09E01 MULTI 1080p WEB H264-HiggsBoson"
-(N) 2026-09-26T10:59:58 - Torrent removed. Torrent: "9-1-1 S09E02 Spiraling 1080p DSNP WEB-DL DDP5 1 H264-STC"
-(N) 2026-09-26T11:00:10 - Torrent removed. Torrent: "9-1-1 S09E01 Eat the Rich 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-26T11:00:10 - Torrent content removed. Torrent: "9-1-1 S09E01 Eat the Rich 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-26T11:00:22 - Torrent removed. Torrent: "9-1-1 S09E07 Secrets 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-26T11:00:22 - Torrent content removed. Torrent: "9-1-1 S09E07 Secrets 1080p DSNP WEB-DL DDP5 1 H264-NTb"
-(N) 2026-09-26T11:02:25 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-09-26T11:02:56 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-09-26T11:07:47 - Torrent download finished. Torrent: "9-1-1.S09E01.Eat.the.Rich.1080p.DSNP.WEB-DL.ENG.ITA.H264-TheBlackKing"
-(N) 2026-09-26T11:12:56 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-09-26T11:13:26 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-09-26T11:23:26 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-09-26T11:23:56 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-09-26T11:33:56 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-09-26T11:33:57 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-09-26T11:44:26 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-09-26T11:44:27 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-09-26T11:54:56 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-09-26T11:54:57 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-09-26T12:04:57 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-09-26T12:05:26 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-09-26T12:15:27 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-09-26T12:15:56 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-09-26T12:25:57 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-09-26T12:26:26 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T00:58:41 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-10-28T00:59:17 - qBittorrent termination initiated
+(N) 2026-10-28T00:59:17 - Saving resume data completed.
+(N) 2026-10-28T00:59:21 - BitTorrent session successfully finished.
+(N) 2026-10-28T00:59:21 - qBittorrent is now ready to exit
+(N) 2026-10-28T12:16:34 - qBittorrent v5.2.3 started. Process ID: 150
+(N) 2026-10-28T12:16:34 - Using config directory: /config/qBittorrent
+(N) 2026-10-28T12:16:34 - Trying to listen on the following list of IP addresses: "0.0.0.0:45598,[::]:45598"
+(I) 2026-10-28T12:16:34 - Peer ID: "-qB5230-"
+(I) 2026-10-28T12:16:34 - HTTP User-Agent: "qBittorrent/5.2.3"
+(I) 2026-10-28T12:16:34 - Distributed Hash Table (DHT) support: ON
+(I) 2026-10-28T12:16:34 - Local Peer Discovery support: ON
+(I) 2026-10-28T12:16:34 - Peer Exchange (PeX) support: ON
+(I) 2026-10-28T12:16:34 - Anonymous mode: OFF
+(I) 2026-10-28T12:16:34 - Encryption support: ON
+(I) 2026-10-28T12:16:34 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/45598"
+(I) 2026-10-28T12:16:34 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/45598"
+(I) 2026-10-28T12:16:34 - Successfully listening on IP. IP: "172.18.0.6". Port: "TCP/45598"
+(I) 2026-10-28T12:16:34 - Successfully listening on IP. IP: "172.18.0.6". Port: "UTP/45598"
+(I) 2026-10-28T12:16:34 - Successfully listening on IP. IP: "::1". Port: "TCP/45598"
+(I) 2026-10-28T12:16:34 - Successfully listening on IP. IP: "::1". Port: "UTP/45598"
+(I) 2026-10-28T12:16:34 - UPnP/NAT-PMP support: ON
+(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "Oppenheimer 2023 720p MA WEB-DL DUAL DD+5 1 H 265-TheBiscuitMan"
+(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1 S09E15 1080p HEVC x265-MeGusta"
+(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E14.1080p.x265-ELiTE"
+(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E09.1080p.x265-ELiTE"
+(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E11.1080p.x265-ELiTE"
+(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E17.1080p.x265-ELiTE"
+(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E05.1080p.x265-ELiTE"
+(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E07.1080p.x265-ELiTE"
+(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E12.1080p.x265-ELiTE"
+(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E16.1080p.x265-ELiTE"
+(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E13.1080p.x265-ELiTE"
+(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E10.1080p.x265-ELiTE"
+(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E08.1080p.x265-ELiTE"
+(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S10E02.1080p.HEVC.x265-MeGusta"
+(I) 2026-10-28T12:16:34 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Wed Sep 30 22:36:12 2026.
+(N) 2026-10-28T12:16:34 - Using built-in WebUI.
+(N) 2026-10-28T12:16:34 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2026-10-28T12:16:34 - WebUI: Now listening on IP: *, port: 8081
+(W) 2026-10-28T12:16:39 - Failed to update tracker list. Reason: "The remote host name was not found (invalid hostname)"
+(W) 2026-10-28T12:16:39 - Couldn't download IP geolocation database file. Reason: The remote host name was not found (invalid hostname)
+(N) 2026-10-28T12:16:46 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T12:16:46 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T12:16:47 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-10-28T12:16:47 - WebAPI login success. IP: ::ffff:172.18.0.8
+(W) 2026-10-28T12:19:10 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.6]: no router found"
+(W) 2026-10-28T12:19:10 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.6]: no router found"
+(N) 2026-10-28T12:27:36 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T12:27:37 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-10-28T12:37:36 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T12:38:07 - WebAPI login success. IP: ::ffff:172.18.0.8
+(I) 2026-10-28T12:47:04 - Detected external IP. IP: "170.83.163.4"
+(N) 2026-10-28T12:48:07 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T12:48:08 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-10-28T12:51:23 - WebAPI login success. IP: ::ffff:192.168.31.254
+(N) 2026-10-28T12:58:37 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T12:58:38 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-10-28T13:09:07 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T13:09:08 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-10-28T13:19:38 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T13:19:39 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-10-28T13:30:08 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T13:30:09 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-10-28T13:40:38 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T13:40:39 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-10-28T13:51:08 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T13:51:09 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-10-28T14:01:38 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T14:01:39 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-10-28T14:11:08 - qBittorrent termination initiated
+(N) 2026-10-28T14:11:08 - Saving resume data completed.
+(N) 2026-10-28T14:11:10 - BitTorrent session successfully finished.
+(N) 2026-10-28T14:11:10 - qBittorrent is now ready to exit
+(N) 2026-10-28T14:11:42 - qBittorrent v5.2.3 started. Process ID: 149
+(N) 2026-10-28T14:11:42 - Using config directory: /config/qBittorrent
+(N) 2026-10-28T14:11:42 - Trying to listen on the following list of IP addresses: "0.0.0.0:45598,[::]:45598"
+(I) 2026-10-28T14:11:42 - Peer ID: "-qB5230-"
+(I) 2026-10-28T14:11:42 - HTTP User-Agent: "qBittorrent/5.2.3"
+(I) 2026-10-28T14:11:42 - Distributed Hash Table (DHT) support: ON
+(I) 2026-10-28T14:11:42 - Local Peer Discovery support: ON
+(I) 2026-10-28T14:11:42 - Peer Exchange (PeX) support: ON
+(I) 2026-10-28T14:11:42 - Anonymous mode: OFF
+(I) 2026-10-28T14:11:42 - Encryption support: ON
+(I) 2026-10-28T14:11:42 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/45598"
+(I) 2026-10-28T14:11:42 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/45598"
+(I) 2026-10-28T14:11:42 - Successfully listening on IP. IP: "172.18.0.5". Port: "TCP/45598"
+(I) 2026-10-28T14:11:42 - Successfully listening on IP. IP: "172.18.0.5". Port: "UTP/45598"
+(I) 2026-10-28T14:11:42 - Successfully listening on IP. IP: "::1". Port: "TCP/45598"
+(I) 2026-10-28T14:11:42 - Successfully listening on IP. IP: "::1". Port: "UTP/45598"
+(I) 2026-10-28T14:11:42 - UPnP/NAT-PMP support: ON
+(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "Oppenheimer 2023 720p MA WEB-DL DUAL DD+5 1 H 265-TheBiscuitMan"
+(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1 S09E15 1080p HEVC x265-MeGusta"
+(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E14.1080p.x265-ELiTE"
+(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E09.1080p.x265-ELiTE"
+(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E11.1080p.x265-ELiTE"
+(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E17.1080p.x265-ELiTE"
+(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E05.1080p.x265-ELiTE"
+(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E07.1080p.x265-ELiTE"
+(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E12.1080p.x265-ELiTE"
+(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E16.1080p.x265-ELiTE"
+(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E13.1080p.x265-ELiTE"
+(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E10.1080p.x265-ELiTE"
+(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E08.1080p.x265-ELiTE"
+(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S10E02.1080p.HEVC.x265-MeGusta"
+(I) 2026-10-28T14:11:42 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Wed Sep 30 22:36:12 2026.
+(N) 2026-10-28T14:11:42 - Using built-in WebUI.
+(N) 2026-10-28T14:11:42 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2026-10-28T14:11:42 - WebUI: Now listening on IP: *, port: 8081
+(W) 2026-10-28T14:11:47 - Failed to update tracker list. Reason: "The remote host name was not found (invalid hostname)"
+(W) 2026-10-28T14:11:47 - Couldn't download IP geolocation database file. Reason: The remote host name was not found (invalid hostname)
+(N) 2026-10-28T14:11:55 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T14:11:55 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T14:11:56 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T14:11:56 - WebAPI login success. IP: ::ffff:172.18.0.4
+(I) 2026-10-28T14:11:57 - Detected external IP. IP: "170.83.163.4"
+(W) 2026-10-28T14:14:18 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.5]: no router found"
+(W) 2026-10-28T14:14:18 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.5]: no router found"
+(N) 2026-10-28T14:22:45 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T14:22:45 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T14:33:15 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T14:33:15 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T14:43:45 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T14:43:45 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T14:54:16 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T14:54:16 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T15:04:46 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T15:04:46 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T15:15:16 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T15:15:16 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T15:25:46 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T15:25:46 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T15:36:16 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T15:36:16 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T15:46:46 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T15:46:46 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T15:57:16 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T15:57:16 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T16:07:46 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T16:07:46 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T16:18:16 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T16:18:16 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T16:28:47 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T16:28:47 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T16:39:17 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T16:39:17 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T16:49:47 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T16:49:47 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T17:00:17 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T17:00:17 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T17:10:47 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T17:10:47 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T17:21:17 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-28T17:21:17 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T17:26:29 - qBittorrent termination initiated
+(N) 2026-10-28T17:26:29 - Saving resume data completed.
+(N) 2026-10-28T17:26:31 - BitTorrent session successfully finished.
+(N) 2026-10-28T17:26:31 - qBittorrent is now ready to exit
+(N) 2026-10-28T19:16:15 - qBittorrent v5.2.3 started. Process ID: 149
+(N) 2026-10-28T19:16:15 - Using config directory: /config/qBittorrent
+(N) 2026-10-28T19:16:15 - Trying to listen on the following list of IP addresses: "0.0.0.0:45598,[::]:45598"
+(I) 2026-10-28T19:16:15 - Peer ID: "-qB5230-"
+(I) 2026-10-28T19:16:15 - HTTP User-Agent: "qBittorrent/5.2.3"
+(I) 2026-10-28T19:16:15 - Distributed Hash Table (DHT) support: ON
+(I) 2026-10-28T19:16:15 - Local Peer Discovery support: ON
+(I) 2026-10-28T19:16:15 - Peer Exchange (PeX) support: ON
+(I) 2026-10-28T19:16:15 - Anonymous mode: OFF
+(I) 2026-10-28T19:16:15 - Encryption support: ON
+(I) 2026-10-28T19:16:15 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/45598"
+(I) 2026-10-28T19:16:15 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/45598"
+(I) 2026-10-28T19:16:15 - Successfully listening on IP. IP: "172.18.0.4". Port: "TCP/45598"
+(I) 2026-10-28T19:16:15 - Successfully listening on IP. IP: "172.18.0.4". Port: "UTP/45598"
+(I) 2026-10-28T19:16:15 - Successfully listening on IP. IP: "::1". Port: "TCP/45598"
+(I) 2026-10-28T19:16:15 - Successfully listening on IP. IP: "::1". Port: "UTP/45598"
+(I) 2026-10-28T19:16:15 - UPnP/NAT-PMP support: ON
+(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "Oppenheimer 2023 720p MA WEB-DL DUAL DD+5 1 H 265-TheBiscuitMan"
+(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1 S09E15 1080p HEVC x265-MeGusta"
+(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E14.1080p.x265-ELiTE"
+(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E09.1080p.x265-ELiTE"
+(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E11.1080p.x265-ELiTE"
+(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E17.1080p.x265-ELiTE"
+(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E05.1080p.x265-ELiTE"
+(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E07.1080p.x265-ELiTE"
+(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E12.1080p.x265-ELiTE"
+(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E16.1080p.x265-ELiTE"
+(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E13.1080p.x265-ELiTE"
+(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E10.1080p.x265-ELiTE"
+(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E08.1080p.x265-ELiTE"
+(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S10E02.1080p.HEVC.x265-MeGusta"
+(I) 2026-10-28T19:16:16 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Wed Sep 30 22:36:12 2026.
+(N) 2026-10-28T19:16:16 - Using built-in WebUI.
+(N) 2026-10-28T19:16:16 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2026-10-28T19:16:16 - WebUI: Now listening on IP: *, port: 8081
+(I) 2026-10-28T19:16:20 - Detected external IP. IP: "170.83.163.4"
+(I) 2026-10-28T19:16:20 - Tracker list updated
+(N) 2026-10-28T19:16:22 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T19:16:22 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T19:16:22 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T19:16:22 - WebAPI login success. IP: ::ffff:172.18.0.2
+(W) 2026-10-28T19:18:51 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.4]: no router found"
+(W) 2026-10-28T19:18:51 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.4]: no router found"
+(N) 2026-10-28T19:27:19 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T19:27:19 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T19:37:49 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T19:37:49 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T19:48:19 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T19:48:19 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T19:58:49 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T19:58:49 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T20:09:19 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T20:09:19 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T20:19:49 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T20:19:49 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T20:30:20 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T20:30:20 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T20:40:50 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T20:40:50 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T20:51:20 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T20:51:20 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T21:01:50 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T21:01:50 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T21:12:20 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T21:12:20 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T21:22:50 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T21:22:50 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T21:33:20 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T21:33:20 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T21:43:50 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T21:43:51 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T21:54:21 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T21:54:21 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T22:04:51 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T22:04:51 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T22:15:21 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T22:15:21 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T22:25:21 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T22:25:51 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T22:28:46 - Added new torrent. Torrent: "9-1-1.S09E18.1080p.x265-ELiTE"
+(N) 2026-10-28T22:32:11 - Torrent download finished. Torrent: "9-1-1.S09E18.1080p.x265-ELiTE"
+(N) 2026-10-28T22:35:51 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T22:36:21 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T22:40:27 - WebAPI login success. IP: ::ffff:172.18.0.1
+(N) 2026-10-28T22:40:35 - Torrent removed. Torrent: "Oppenheimer 2023 720p MA WEB-DL DUAL DD+5 1 H 265-TheBiscuitMan"
+(N) 2026-10-28T22:40:35 - Torrent content removed. Torrent: "Oppenheimer 2023 720p MA WEB-DL DUAL DD+5 1 H 265-TheBiscuitMan"
+(N) 2026-10-28T22:46:21 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T22:46:51 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T22:56:51 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T22:57:21 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T23:07:21 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T23:07:51 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T23:17:52 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T23:18:22 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T23:28:22 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T23:28:52 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T23:38:52 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T23:39:22 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T23:49:22 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-28T23:49:52 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-28T23:59:52 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-29T00:00:22 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-29T00:10:22 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-29T00:10:52 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-29T00:20:52 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-29T00:21:22 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-29T00:31:22 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-29T00:31:52 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-29T00:41:52 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-29T00:42:22 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-29T00:52:23 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-10-29T00:52:53 - WebAPI login success. IP: ::ffff:172.18.0.7
+(N) 2026-10-29T00:59:33 - qBittorrent termination initiated
+(N) 2026-10-29T00:59:33 - Saving resume data completed.
+(N) 2026-10-29T00:59:35 - BitTorrent session successfully finished.
+(N) 2026-10-29T00:59:35 - qBittorrent is now ready to exit
+(N) 2026-10-29T14:39:16 - qBittorrent v5.2.3 started. Process ID: 149
+(N) 2026-10-29T14:39:16 - Using config directory: /config/qBittorrent
+(N) 2026-10-29T14:39:16 - Trying to listen on the following list of IP addresses: "0.0.0.0:45598,[::]:45598"
+(I) 2026-10-29T14:39:16 - Peer ID: "-qB5230-"
+(I) 2026-10-29T14:39:16 - HTTP User-Agent: "qBittorrent/5.2.3"
+(I) 2026-10-29T14:39:16 - Distributed Hash Table (DHT) support: ON
+(I) 2026-10-29T14:39:16 - Local Peer Discovery support: ON
+(I) 2026-10-29T14:39:16 - Peer Exchange (PeX) support: ON
+(I) 2026-10-29T14:39:16 - Anonymous mode: OFF
+(I) 2026-10-29T14:39:16 - Encryption support: ON
+(I) 2026-10-29T14:39:16 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/45598"
+(I) 2026-10-29T14:39:16 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/45598"
+(I) 2026-10-29T14:39:16 - Successfully listening on IP. IP: "172.18.0.7". Port: "TCP/45598"
+(I) 2026-10-29T14:39:16 - Successfully listening on IP. IP: "172.18.0.7". Port: "UTP/45598"
+(I) 2026-10-29T14:39:16 - Successfully listening on IP. IP: "::1". Port: "TCP/45598"
+(I) 2026-10-29T14:39:16 - Successfully listening on IP. IP: "::1". Port: "UTP/45598"
+(I) 2026-10-29T14:39:16 - UPnP/NAT-PMP support: ON
+(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E18.1080p.x265-ELiTE"
+(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1 S09E15 1080p HEVC x265-MeGusta"
+(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E14.1080p.x265-ELiTE"
+(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E09.1080p.x265-ELiTE"
+(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E11.1080p.x265-ELiTE"
+(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E17.1080p.x265-ELiTE"
+(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E05.1080p.x265-ELiTE"
+(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E07.1080p.x265-ELiTE"
+(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E12.1080p.x265-ELiTE"
+(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E16.1080p.x265-ELiTE"
+(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E13.1080p.x265-ELiTE"
+(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E10.1080p.x265-ELiTE"
+(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E08.1080p.x265-ELiTE"
+(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S10E02.1080p.HEVC.x265-MeGusta"
+(I) 2026-10-29T14:39:16 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Wed Sep 30 22:36:12 2026.
+(N) 2026-10-29T14:39:16 - Using built-in WebUI.
+(N) 2026-10-29T14:39:16 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2026-10-29T14:39:16 - WebUI: Now listening on IP: *, port: 8081
+(W) 2026-10-29T14:39:21 - Failed to update tracker list. Reason: "The remote host name was not found (invalid hostname)"
+(W) 2026-10-29T14:39:21 - Couldn't download IP geolocation database file. Reason: The remote host name was not found (invalid hostname)
+(I) 2026-10-29T14:39:25 - Detected external IP. IP: "170.83.163.4"
+(N) 2026-10-29T14:39:26 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-29T14:39:26 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-29T14:39:27 - WebAPI login success. IP: ::ffff:172.18.0.5
+(N) 2026-10-29T14:39:27 - WebAPI login success. IP: ::ffff:172.18.0.5
+(W) 2026-10-29T14:41:52 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.7]: no router found"
+(W) 2026-10-29T14:41:52 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.7]: no router found"
+(N) 2026-10-29T14:49:50 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-29T14:49:51 - WebAPI login success. IP: ::ffff:172.18.0.5
+(N) 2026-10-29T14:59:50 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-29T14:59:51 - WebAPI login success. IP: ::ffff:172.18.0.5
+(N) 2026-10-29T15:09:50 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-29T15:09:51 - WebAPI login success. IP: ::ffff:172.18.0.5
+(N) 2026-10-29T15:19:50 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-29T15:19:51 - WebAPI login success. IP: ::ffff:172.18.0.5
+(N) 2026-10-29T15:29:50 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-29T15:29:51 - WebAPI login success. IP: ::ffff:172.18.0.5
+(N) 2026-10-29T15:39:51 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-29T15:39:52 - WebAPI login success. IP: ::ffff:172.18.0.5
+(N) 2026-10-29T15:49:51 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-29T15:49:52 - WebAPI login success. IP: ::ffff:172.18.0.5
+(N) 2026-10-29T15:59:51 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-29T16:00:22 - WebAPI login success. IP: ::ffff:172.18.0.5
+(N) 2026-10-29T16:09:51 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-29T16:10:52 - WebAPI login success. IP: ::ffff:172.18.0.5
+(N) 2026-10-29T16:19:51 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-29T16:20:52 - WebAPI login success. IP: ::ffff:172.18.0.5
+(N) 2026-10-29T16:28:35 - WebAPI login success. IP: ::ffff:172.18.0.1
+(N) 2026-10-29T16:29:51 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-29T16:31:22 - WebAPI login success. IP: ::ffff:172.18.0.5
+(N) 2026-10-29T16:39:51 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-29T16:41:52 - WebAPI login success. IP: ::ffff:172.18.0.5
+(N) 2026-10-29T16:50:22 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-29T16:52:22 - WebAPI login success. IP: ::ffff:172.18.0.5
+(N) 2026-10-29T17:00:52 - WebAPI login success. IP: ::ffff:172.18.0.4
+(N) 2026-10-29T17:02:52 - WebAPI login success. IP: ::ffff:172.18.0.5

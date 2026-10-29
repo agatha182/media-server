@@ -1,0 +1,15 @@
+2026-10-26 10:35:12|INFO    |root                            |Scheduler will use this timezone: America/Sao_Paulo|
+2026-10-26 10:35:14|INFO    |root                            |Interactive jobs queue started and waiting for tasks|
+2026-10-26 10:35:14|INFO    |root                            |BAZARR trying to connect to Sonarr SignalR feed...|
+2026-10-26 10:35:14|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://***.***.***.***:6767|
+2026-10-26 10:35:14|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://[::]:6767|
+2026-10-26 10:35:14|INFO    |root                            |BAZARR SignalR client for Sonarr is connected and waiting for events.|
+2026-10-26 16:14:55|INFO    |root                            |Scheduler will use this timezone: America/Sao_Paulo|
+2026-10-26 16:14:57|INFO    |root                            |Interactive jobs queue started and waiting for tasks|
+2026-10-26 16:14:57|INFO    |root                            |BAZARR trying to connect to Sonarr SignalR feed...|
+2026-10-26 16:14:57|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://***.***.***.***:6767|
+2026-10-26 16:14:57|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://[::]:6767|
+2026-10-26 16:14:57|INFO    |root                            |BAZARR SignalR client for Sonarr is connected and waiting for events.|
+2026-10-26 20:49:23|INFO    |root                            |Using legendasnet again after 10 minutes, (disabled because: HTTPError)|
+2026-10-26 20:49:35|INFO    |root                            |Throttling legendasnet for 10 minutes, until 26/10/26 20:59, because of: HTTPError. Exception info: "'400 Client Error: Bad Request for url: https://legendas.net/api/v1/search/tv' ~ legendasnet.py@331"|
+2026-10-26 20:49:37|INFO    |root                            |BAZARR Finished searching for missing Series Subtitles. Check History for more information.|

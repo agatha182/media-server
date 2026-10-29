@@ -117,7 +117,7 @@ general:
   upgrade_subs: true
   use_embedded_subs: true
   use_external_webhook: false
-  use_jellyfin: false
+  use_jellyfin: true
   use_plex: false
   use_postprocessing: false
   use_postprocessing_threshold: false
@@ -134,15 +134,19 @@ hdbits:
   passkey: ''
   username: ''
 jellyfin:
-  apikey: ''
-  movie_library: []
-  movie_library_ids: []
+  apikey: dfc21de49f004277ad0e7f653a624cc6
+  movie_library:
+  - Filmes
+  movie_library_ids:
+  - af92f2d68eea947c7f9df41836afb987
   refresh_method: immediate
-  series_library: []
-  series_library_ids: []
-  update_movie_library: false
-  update_series_library: false
-  url: ''
+  series_library:
+  - "S\xE9ries"
+  series_library_ids:
+  - d565273fd114d77bdf349a2896867069
+  update_movie_library: true
+  update_series_library: true
+  url: http://jellyfin:8096
 jimaku:
   api_key: ''
   enable_ai_subs: false
@@ -256,7 +260,7 @@ sonarr:
   full_update_day: 6
   full_update_hour: 4
   http_timeout: 60
-  ip: 192.168.31.178
+  ip: sonarr
   only_monitored: false
   port: 8989
   series_sync: 60

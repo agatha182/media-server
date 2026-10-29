@@ -1,1 +1,1 @@
-{"StartTimeUtc":"2026-09-13T05:59:59.4401549Z","EndTimeUtc":"2026-09-13T05:59:59.5362333Z","Status":"Completed","Name":"Gerar imagens Trickplay","Key":"RefreshTrickplayImages","Id":"64f5f44cd30dc273cb9890205473bbcc"}
+{"StartTimeUtc":"2026-10-22T06:00:01.7012094Z","EndTimeUtc":"2026-10-22T06:00:01.7652902Z","Status":"Completed","Name":"Gerar imagens Trickplay","Key":"RefreshTrickplayImages","Id":"64f5f44cd30dc273cb9890205473bbcc"}

@@ -1,7 +1,0 @@
-2026-09-14 14:57:51|INFO    |root                            |Scheduler will use this timezone: America/Sao_Paulo|
-2026-09-14 14:57:53|INFO    |root                            |Interactive jobs queue started and waiting for tasks|
-2026-09-14 14:57:53|INFO    |root                            |BAZARR trying to connect to Sonarr SignalR feed...|
-2026-09-14 14:57:53|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://***.***.***.***:6767|
-2026-09-14 14:57:53|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://[::]:6767|
-2026-09-14 14:57:53|INFO    |root                            |BAZARR SignalR client for Sonarr is connected and waiting for events.|
-2026-09-14 20:34:36|INFO    |root                            |BAZARR Finished searching for missing Series Subtitles. Check History for more information.|

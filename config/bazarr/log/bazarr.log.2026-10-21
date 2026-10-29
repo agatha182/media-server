@@ -1,0 +1,12 @@
+2026-10-21 00:11:51|INFO    |root                            |Using legendasnet again after 10 minutes, (disabled because: HTTPError)|
+2026-10-21 00:12:21|WARNING |retry.api                       |HTTPSConnectionPool(host='api.opensubtitles.com', port=443): Read timed out. (read timeout=30), retrying in 5 seconds...|
+2026-10-21 00:12:21|WARNING |retry.api                       |HTTPSConnectionPool(host='legendas.net', port=443): Read timed out. (read timeout=30), retrying in 5 seconds...|
+2026-10-21 00:12:39|INFO    |root                            |Throttling legendasnet for 10 minutes, until 26/10/21 00:22, because of: HTTPError. Exception info: "'400 Client Error: Bad Request for url: https://legendas.net/api/v1/search/tv' ~ legendasnet.py@331"|
+2026-10-21 00:12:41|INFO    |root                            |BAZARR Finished searching for Subtitles to upgrade. Check History for more information.|
+2026-10-21 01:09:27|ERROR   |root                            |BAZARR SignalR client for Sonarr connection as been lost. Trying to reconnect...|
+2026-10-21 20:53:33|INFO    |root                            |Scheduler will use this timezone: America/Sao_Paulo|
+2026-10-21 20:53:37|INFO    |root                            |Interactive jobs queue started and waiting for tasks|
+2026-10-21 20:53:37|INFO    |root                            |BAZARR trying to connect to Sonarr SignalR feed...|
+2026-10-21 20:53:37|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://***.***.***.***:6767|
+2026-10-21 20:53:37|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://[::]:6767|
+2026-10-21 20:53:37|INFO    |root                            |BAZARR SignalR client for Sonarr is connected and waiting for events.|
