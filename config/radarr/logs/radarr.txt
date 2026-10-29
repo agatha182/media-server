@@ -9108,3 +9108,42 @@ UNIQUE constraint failed: Indexers.Name
 2026-10-29 16:44:22.7|Info|RssSyncService|Starting RSS Sync
 2026-10-29 16:44:46.8|Info|DownloadDecisionMaker|Processing 150 releases
 2026-10-29 16:44:46.9|Info|RssSyncService|RSS Sync Completed. Reports found: 150, Reports grabbed: 0
+2026-10-29 17:14:53.0|Info|RssSyncService|Starting RSS Sync
+2026-10-29 17:15:16.5|Info|DownloadDecisionMaker|Processing 148 releases
+2026-10-29 17:15:16.6|Info|RssSyncService|RSS Sync Completed. Reports found: 148, Reports grabbed: 0
+2026-10-29 17:45:23.3|Info|RssSyncService|Starting RSS Sync
+2026-10-29 17:46:04.3|Info|DownloadDecisionMaker|Processing 151 releases
+2026-10-29 17:46:04.4|Info|RssSyncService|RSS Sync Completed. Reports found: 151, Reports grabbed: 0
+2026-10-29 18:16:23.7|Info|RssSyncService|Starting RSS Sync
+2026-10-29 18:17:04.8|Info|DownloadDecisionMaker|Processing 154 releases
+2026-10-29 18:17:04.9|Info|RssSyncService|RSS Sync Completed. Reports found: 154, Reports grabbed: 0
+2026-10-29 18:47:24.0|Info|RssSyncService|Starting RSS Sync
+2026-10-29 18:47:47.9|Info|DownloadDecisionMaker|Processing 155 releases
+2026-10-29 18:47:48.0|Info|RssSyncService|RSS Sync Completed. Reports found: 155, Reports grabbed: 0
+2026-10-29 19:17:54.3|Info|RssSyncService|Starting RSS Sync
+2026-10-29 19:18:19.7|Info|DownloadDecisionMaker|Processing 154 releases
+2026-10-29 19:18:19.8|Info|RssSyncService|RSS Sync Completed. Reports found: 154, Reports grabbed: 0
+2026-10-29 19:48:24.7|Info|RssSyncService|Starting RSS Sync
+2026-10-29 19:49:07.3|Info|DownloadDecisionMaker|Processing 139 releases
+2026-10-29 19:49:07.4|Info|RssSyncService|RSS Sync Completed. Reports found: 139, Reports grabbed: 0
+2026-10-29 19:59:28.2|Info|AddMovieService|Adding Movie [The Hunger Games (2012)][tt1392170, 70160] Path: [/data/filmes/The Hunger Games (2012)]
+2026-10-29 19:59:28.3|Info|RefreshMovieService|Updating info for The Hunger Games
+2026-10-29 19:59:28.5|Info|AddMovieCollectionService|Adding Collection The Hunger Games Collection[131635]
+2026-10-29 19:59:28.5|Info|RefreshCollectionService|Updating info for The Hunger Games Collection
+2026-10-29 19:59:28.6|Info|DiskScanService|Scanning disk for The Hunger Games
+2026-10-29 19:59:28.6|Info|DiskScanService|Completed scanning disk for The Hunger Games
+2026-10-29 19:59:28.6|Info|MovieScannedHandler|[The Hunger Games] was recently added, performing post-add actions
+2026-10-29 19:59:28.6|Info|MediaCoverService|Downloading Poster for [The Hunger Games (2012)][tt1392170, 70160] https://image.tmdb.org/t/p/original/apa5G43Hha7kH7wJG0gkkHT7FA9.jpg
+2026-10-29 19:59:28.6|Info|ExistingMetadataImporter|Found 0 existing metadata files
+2026-10-29 19:59:28.6|Info|ExistingSubtitleImporter|Found 0 existing subtitle files
+2026-10-29 19:59:28.6|Info|ExistingOtherExtraImporter|Found 0 existing other extra files
+2026-10-29 19:59:28.6|Info|ExistingExtraFileService|Found 0 possible extra files, imported 0 files.
+2026-10-29 19:59:28.6|Info|MetadataService|Movie folder does not exist, skipping metadata creation
+2026-10-29 19:59:29.0|Info|MediaCoverService|Downloading Fanart for [The Hunger Games (2012)][tt1392170, 70160] https://image.tmdb.org/t/p/original/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg
+2026-10-29 19:59:30.7|Info|MetadataService|Movie folder does not exist, skipping metadata image creation
+2026-10-29 19:59:34.3|Info|ReleaseSearchService|Searching indexers for [The Hunger Games]. 2 active indexers
+2026-10-29 19:59:45.1|Info|DownloadDecisionMaker|Processing 100 releases
+2026-10-29 20:03:27.9|Info|DownloadService|Report for The Hunger Games (2012) sent to qBittorrent from indexer 1337x (Prowlarr). The Hunger Games (2012) (1080p BluRay x265 HEVC 10bit AAC 7.1 Tigole) [QxR]
+2026-10-29 20:19:25.1|Info|RssSyncService|Starting RSS Sync
+2026-10-29 20:19:56.2|Info|DownloadDecisionMaker|Processing 132 releases
+2026-10-29 20:19:56.3|Info|RssSyncService|RSS Sync Completed. Reports found: 132, Reports grabbed: 0

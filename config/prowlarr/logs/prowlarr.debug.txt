@@ -7360,3 +7360,544 @@
 2026-10-29 17:00:58.4|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
 2026-10-29 17:01:01.3|Debug|FlareSolverr|CF Protection not detected, returning original response
 2026-10-29 17:01:01.6|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070] from 1 indexer(s)
+2026-10-29 17:14:53.0|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000]
+2026-10-29 17:14:53.0|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000, 2070, 2030, 2010, 2040, 2060, 2045]
+2026-10-29 17:14:53.0|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 17:14:53.0|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 17:14:53.0|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 17:14:53.0|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 17:14:53.1|Debug|FlareSolverr|Cloudflare Detected, Applying FlareSolverr Proxy FlareSolverr to request https://1337x.st/cat/Movies/1/
+2026-10-29 17:14:53.2|Debug|ReleaseSearchService|Total of 128 reports were found for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000] from 1 indexer(s)
+2026-10-29 17:15:07.8|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 17:15:07.8|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 17:15:10.2|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:15:10.8|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 17:15:10.8|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 17:15:13.2|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:15:13.2|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 17:15:13.2|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 17:15:16.2|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:15:16.5|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000, 2070, 2030, 2010, 2040, 2060, 2045] from 1 indexer(s)
+2026-10-29 17:16:22.2|Info|ReleaseSearchService|Searching indexer(s): [EZTV] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 17:16:22.2|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070]
+2026-10-29 17:16:22.2|Debug|Cardigann|Adding request for EZTV: https://eztvx.to/home
+2026-10-29 17:16:22.2|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-10-29 17:16:22.2|Debug|Cardigann|Downloading Feed https://eztvx.to/home
+2026-10-29 17:16:22.2|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 17:16:22.2|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 17:16:22.2|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 17:16:22.2|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 17:16:22.3|Debug|ReleaseSearchService|Total of 22 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-10-29 17:16:23.2|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:16:23.8|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 17:16:23.8|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 17:16:24.1|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:16:24.2|Debug|ReleaseSearchService|Total of 100 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 17:16:25.5|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:16:26.1|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 17:16:26.1|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 17:16:28.5|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:16:28.5|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 17:16:28.5|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 17:16:31.5|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:16:31.8|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070] from 1 indexer(s)
+2026-10-29 17:31:52.4|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-10-29 17:31:52.4|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070]
+2026-10-29 17:31:52.4|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 17:31:52.4|Info|ReleaseSearchService|Searching indexer(s): [EZTV] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 17:31:52.4|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 17:31:52.4|Debug|Cardigann|Adding request for EZTV: https://eztvx.to/home
+2026-10-29 17:31:52.4|Debug|Cardigann|Downloading Feed https://eztvx.to/home
+2026-10-29 17:31:52.4|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 17:31:52.4|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 17:31:52.5|Debug|ReleaseSearchService|Total of 19 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-10-29 17:31:53.4|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:31:54.0|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 17:31:54.0|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 17:31:54.6|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:31:54.6|Debug|ReleaseSearchService|Total of 100 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 17:31:55.7|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:31:56.3|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 17:31:56.3|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 17:31:58.7|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:31:58.7|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 17:31:58.7|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 17:32:01.6|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:32:02.0|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070] from 1 indexer(s)
+2026-10-29 17:45:23.3|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000]
+2026-10-29 17:45:23.3|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000, 2070, 2030, 2010, 2040, 2060, 2045]
+2026-10-29 17:45:23.3|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 17:45:23.3|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 17:45:23.3|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 17:45:23.3|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 17:45:23.5|Debug|FlareSolverr|Cloudflare Detected, Applying FlareSolverr Proxy FlareSolverr to request https://1337x.st/cat/Movies/1/
+2026-10-29 17:45:23.5|Debug|ReleaseSearchService|Total of 131 reports were found for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000] from 1 indexer(s)
+2026-10-29 17:45:55.0|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 17:45:55.0|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 17:45:57.4|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:45:58.0|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 17:45:58.0|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 17:46:00.4|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:46:00.5|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 17:46:00.5|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 17:46:03.9|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:46:04.3|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000, 2070, 2030, 2010, 2040, 2060, 2045] from 1 indexer(s)
+2026-10-29 17:47:22.6|Info|ReleaseSearchService|Searching indexer(s): [EZTV] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 17:47:22.6|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-10-29 17:47:22.6|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070]
+2026-10-29 17:47:22.6|Debug|Cardigann|Adding request for EZTV: https://eztvx.to/home
+2026-10-29 17:47:22.6|Debug|Cardigann|Downloading Feed https://eztvx.to/home
+2026-10-29 17:47:22.6|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 17:47:22.6|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 17:47:22.6|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 17:47:22.6|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 17:47:22.7|Debug|ReleaseSearchService|Total of 19 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-10-29 17:47:23.6|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:47:24.2|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 17:47:24.2|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 17:47:24.5|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:47:24.6|Debug|ReleaseSearchService|Total of 100 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 17:47:25.8|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:47:26.5|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 17:47:26.5|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 17:47:28.8|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:47:28.9|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 17:47:28.9|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 17:47:31.9|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 17:47:32.2|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070] from 1 indexer(s)
+2026-10-29 18:02:52.7|Info|ReleaseSearchService|Searching indexer(s): [EZTV] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 18:02:52.7|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070]
+2026-10-29 18:02:52.7|Debug|Cardigann|Adding request for EZTV: https://eztvx.to/home
+2026-10-29 18:02:52.7|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-10-29 18:02:52.7|Debug|Cardigann|Downloading Feed https://eztvx.to/home
+2026-10-29 18:02:52.7|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 18:02:52.7|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 18:02:52.7|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 18:02:52.7|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 18:02:52.9|Debug|ReleaseSearchService|Total of 16 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-10-29 18:02:53.8|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:02:54.4|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 18:02:54.4|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 18:02:54.7|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:02:54.8|Debug|ReleaseSearchService|Total of 100 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 18:02:56.0|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:02:56.6|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 18:02:56.6|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 18:02:59.0|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:02:59.1|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 18:02:59.1|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 18:03:02.0|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:03:02.3|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070] from 1 indexer(s)
+2026-10-29 18:16:23.7|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000]
+2026-10-29 18:16:23.7|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000, 2070, 2030, 2010, 2040, 2060, 2045]
+2026-10-29 18:16:23.7|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 18:16:23.7|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 18:16:23.7|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 18:16:23.7|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 18:16:23.8|Debug|FlareSolverr|Cloudflare Detected, Applying FlareSolverr Proxy FlareSolverr to request https://1337x.st/cat/Movies/1/
+2026-10-29 18:16:23.9|Debug|ReleaseSearchService|Total of 134 reports were found for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000] from 1 indexer(s)
+2026-10-29 18:16:56.8|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 18:16:56.8|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 18:16:58.4|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:16:59.1|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 18:16:59.1|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 18:17:01.4|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:17:01.5|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 18:17:01.5|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 18:17:04.5|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:17:04.8|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000, 2070, 2030, 2010, 2040, 2060, 2045] from 1 indexer(s)
+2026-10-29 18:18:22.9|Info|ReleaseSearchService|Searching indexer(s): [EZTV] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 18:18:22.9|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070]
+2026-10-29 18:18:22.9|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-10-29 18:18:22.9|Debug|Cardigann|Adding request for EZTV: https://eztvx.to/home
+2026-10-29 18:18:22.9|Debug|Cardigann|Downloading Feed https://eztvx.to/home
+2026-10-29 18:18:22.9|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 18:18:22.9|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 18:18:22.9|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 18:18:22.9|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 18:18:23.0|Debug|ReleaseSearchService|Total of 15 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-10-29 18:18:24.0|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:18:24.6|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 18:18:24.6|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 18:18:24.8|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:18:24.8|Debug|ReleaseSearchService|Total of 100 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 18:18:26.2|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:18:26.8|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 18:18:26.8|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 18:18:29.2|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:18:29.2|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 18:18:29.2|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 18:18:32.2|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:18:32.6|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070] from 1 indexer(s)
+2026-10-29 18:33:53.1|Info|ReleaseSearchService|Searching indexer(s): [EZTV] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 18:33:53.1|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-10-29 18:33:53.1|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070]
+2026-10-29 18:33:53.1|Debug|Cardigann|Adding request for EZTV: https://eztvx.to/home
+2026-10-29 18:33:53.1|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 18:33:53.1|Debug|Cardigann|Downloading Feed https://eztvx.to/home
+2026-10-29 18:33:53.1|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 18:33:53.1|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 18:33:53.1|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 18:33:53.3|Debug|ReleaseSearchService|Total of 15 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-10-29 18:33:54.2|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:33:54.3|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:33:54.4|Debug|ReleaseSearchService|Total of 100 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 18:33:54.8|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 18:33:54.8|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 18:33:56.4|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:33:57.0|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 18:33:57.0|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 18:33:59.4|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:33:59.5|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 18:33:59.5|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 18:34:02.4|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:34:02.8|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070] from 1 indexer(s)
+2026-10-29 18:47:24.0|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000]
+2026-10-29 18:47:24.0|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000, 2070, 2030, 2010, 2040, 2060, 2045]
+2026-10-29 18:47:24.0|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 18:47:24.0|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 18:47:24.0|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 18:47:24.0|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 18:47:24.2|Debug|ReleaseSearchService|Total of 135 reports were found for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000] from 1 indexer(s)
+2026-10-29 18:47:24.3|Debug|FlareSolverr|Cloudflare Detected, Applying FlareSolverr Proxy FlareSolverr to request https://1337x.st/cat/Movies/1/
+2026-10-29 18:47:39.1|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 18:47:39.1|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 18:47:41.5|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:47:42.1|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 18:47:42.1|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 18:47:44.5|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:47:44.6|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 18:47:44.6|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 18:47:47.5|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:47:47.9|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000, 2070, 2030, 2010, 2040, 2060, 2045] from 1 indexer(s)
+2026-10-29 18:49:23.3|Info|ReleaseSearchService|Searching indexer(s): [EZTV] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 18:49:23.3|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070]
+2026-10-29 18:49:23.3|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-10-29 18:49:23.3|Debug|Cardigann|Adding request for EZTV: https://eztvx.to/home
+2026-10-29 18:49:23.3|Debug|Cardigann|Downloading Feed https://eztvx.to/home
+2026-10-29 18:49:23.3|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 18:49:23.3|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 18:49:23.3|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 18:49:23.3|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 18:49:23.4|Debug|ReleaseSearchService|Total of 15 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-10-29 18:49:23.8|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:49:24.4|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 18:49:24.4|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 18:49:25.1|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:49:25.2|Debug|ReleaseSearchService|Total of 100 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 18:49:26.5|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:49:27.1|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 18:49:27.1|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 18:49:29.5|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:49:29.6|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 18:49:29.6|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 18:49:32.5|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 18:49:32.9|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070] from 1 indexer(s)
+2026-10-29 19:04:53.4|Info|ReleaseSearchService|Searching indexer(s): [EZTV] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 19:04:53.4|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-10-29 19:04:53.4|Debug|Cardigann|Adding request for EZTV: https://eztvx.to/home
+2026-10-29 19:04:53.4|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070]
+2026-10-29 19:04:53.4|Debug|Cardigann|Downloading Feed https://eztvx.to/home
+2026-10-29 19:04:53.4|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 19:04:53.4|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 19:04:53.4|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 19:04:53.4|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 19:04:53.6|Debug|ReleaseSearchService|Total of 16 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-10-29 19:04:53.8|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:04:54.4|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 19:04:54.4|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 19:04:55.3|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:04:55.4|Debug|ReleaseSearchService|Total of 100 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 19:04:56.7|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:04:57.3|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 19:04:57.3|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 19:04:59.7|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:04:59.7|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 19:04:59.7|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 19:05:02.7|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:05:03.1|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070] from 1 indexer(s)
+2026-10-29 19:17:54.3|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000]
+2026-10-29 19:17:54.3|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000, 2070, 2030, 2010, 2040, 2060, 2045]
+2026-10-29 19:17:54.3|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 19:17:54.3|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 19:17:54.3|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 19:17:54.3|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 19:17:54.4|Debug|FlareSolverr|Cloudflare Detected, Applying FlareSolverr Proxy FlareSolverr to request https://1337x.st/cat/Movies/1/
+2026-10-29 19:17:54.5|Debug|ReleaseSearchService|Total of 134 reports were found for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000] from 1 indexer(s)
+2026-10-29 19:18:10.9|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 19:18:10.9|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 19:18:13.3|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:18:13.9|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 19:18:13.9|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 19:18:17.0|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:18:17.1|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 19:18:17.1|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 19:18:19.3|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:18:19.7|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000, 2070, 2030, 2010, 2040, 2060, 2045] from 1 indexer(s)
+2026-10-29 19:20:23.6|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-10-29 19:20:23.6|Info|ReleaseSearchService|Searching indexer(s): [EZTV] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 19:20:23.6|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070]
+2026-10-29 19:20:23.6|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 19:20:23.6|Debug|Cardigann|Adding request for EZTV: https://eztvx.to/home
+2026-10-29 19:20:23.6|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 19:20:23.6|Debug|Cardigann|Downloading Feed https://eztvx.to/home
+2026-10-29 19:20:23.6|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 19:20:23.6|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 19:20:23.8|Debug|ReleaseSearchService|Total of 16 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-10-29 19:20:24.0|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:20:24.6|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 19:20:24.6|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 19:20:25.6|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:20:25.6|Debug|ReleaseSearchService|Total of 100 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 19:20:26.9|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:20:27.5|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 19:20:27.5|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 19:20:29.9|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:20:30.0|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 19:20:30.0|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 19:20:33.0|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:20:33.3|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070] from 1 indexer(s)
+2026-10-29 19:35:53.8|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-10-29 19:35:53.8|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 19:35:53.8|Info|ReleaseSearchService|Searching indexer(s): [EZTV] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 19:35:53.8|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 19:35:53.8|Debug|Cardigann|Adding request for EZTV: https://eztvx.to/home
+2026-10-29 19:35:53.8|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070]
+2026-10-29 19:35:53.8|Debug|Cardigann|Downloading Feed https://eztvx.to/home
+2026-10-29 19:35:53.8|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 19:35:53.8|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 19:35:54.0|Debug|ReleaseSearchService|Total of 31 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-10-29 19:35:54.9|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:35:55.5|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 19:35:55.5|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 19:35:55.8|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:35:55.9|Debug|ReleaseSearchService|Total of 100 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 19:35:57.1|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:35:57.7|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 19:35:57.7|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 19:36:00.1|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:36:00.1|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 19:36:00.1|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 19:36:03.1|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:36:03.5|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070] from 1 indexer(s)
+2026-10-29 19:48:24.7|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000, 2070, 2030, 2010, 2040, 2060, 2045]
+2026-10-29 19:48:24.7|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000]
+2026-10-29 19:48:24.7|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 19:48:24.7|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 19:48:24.7|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 19:48:24.7|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 19:48:24.8|Debug|FlareSolverr|Cloudflare Detected, Applying FlareSolverr Proxy FlareSolverr to request https://1337x.st/cat/Movies/1/
+2026-10-29 19:48:24.9|Debug|ReleaseSearchService|Total of 119 reports were found for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000] from 1 indexer(s)
+2026-10-29 19:48:58.5|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 19:48:58.5|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 19:49:00.9|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:49:01.5|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 19:49:01.5|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 19:49:03.9|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:49:04.0|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 19:49:04.0|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 19:49:06.9|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:49:07.2|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000, 2070, 2030, 2010, 2040, 2060, 2045] from 1 indexer(s)
+2026-10-29 19:51:24.0|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070]
+2026-10-29 19:51:24.0|Info|ReleaseSearchService|Searching indexer(s): [EZTV] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 19:51:24.0|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-10-29 19:51:24.0|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 19:51:24.0|Debug|Cardigann|Adding request for EZTV: https://eztvx.to/home
+2026-10-29 19:51:24.0|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 19:51:24.0|Debug|Cardigann|Downloading Feed https://eztvx.to/home
+2026-10-29 19:51:24.0|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 19:51:24.0|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 19:51:24.1|Debug|ReleaseSearchService|Total of 31 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-10-29 19:51:24.8|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:51:24.9|Debug|ReleaseSearchService|Total of 100 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 19:51:25.1|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:51:25.7|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 19:51:25.7|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 19:51:27.3|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:51:27.9|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 19:51:27.9|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 19:51:30.3|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:51:30.3|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 19:51:30.3|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 19:51:33.3|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:51:33.7|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070] from 1 indexer(s)
+2026-10-29 19:59:34.3|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [Hunger Games 2012], Offset: 0, Limit: 100, Categories: [2000, 8000]
+2026-10-29 19:59:34.3|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [The Hunger Games 2012], Offset: 0, Limit: 100, Categories: [2000, 8000, 2070, 2030, 2010, 2040, 2060, 2045]
+2026-10-29 19:59:34.3|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/search/all/Hunger%20Games%202012/date/1/
+2026-10-29 19:59:34.3|Debug|Cardigann|Adding request for 1337x: https://1337x.st/sort-search/The%20Hunger%20Games%202012/time/desc/1/
+2026-10-29 19:59:34.3|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/search/all/Hunger%20Games%202012/date/1/
+2026-10-29 19:59:34.3|Debug|Cardigann|Downloading Feed https://1337x.st/sort-search/The%20Hunger%20Games%202012/time/desc/1/
+2026-10-29 19:59:35.1|Debug|IndexerHttpClient|Invalid cookie in https://www.limetorrents.fun/search/all/Hunger%20Games%202012/date/1/
+
+[v2.6.5.5623] System.Net.CookieException: An error occurred when parsing the Cookie header for Uri 'https://www.limetorrents.fun/search/all/Hunger%20Games%202012/date/1/'.
+ ---> System.ArgumentOutOfRangeException: Count must be positive and count must refer to a location within the string/array/collection. (Parameter 'count')
+   at System.String.IndexOf(Char value, Int32 startIndex, Int32 count)
+   at System.Net.Cookie.VerifySetDefaults(CookieVariant variant, Uri uri, Boolean isLocalDomain, String localDomain, Boolean setDefault, Boolean shouldThrow)
+   at System.Net.CookieContainer.CookieCutter(Uri uri, String headerName, String setCookieHeader, Boolean isThrow)
+   --- End of inner exception stack trace ---
+   at System.Net.CookieContainer.CookieCutter(Uri uri, String headerName, String setCookieHeader, Boolean isThrow)
+   at System.Net.CookieContainer.SetCookies(Uri uri, String cookieHeader)
+   at NzbDrone.Common.Http.HttpClient.AddCookiesToContainer(HttpUri url, String[] cookieHeaders, CookieContainer container) in ./NzbDrone.Common/Http/HttpClient.cs:line 316
+
+
+2026-10-29 19:59:35.2|Debug|ReleaseSearchService|Total of 40 reports were found for Term: [Hunger Games 2012], Offset: 0, Limit: 100, Categories: [2000, 8000] from 1 indexer(s)
+2026-10-29 19:59:35.8|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:59:35.8|Debug|Cardigann|Adding request for 1337x: https://1337x.st/sort-search/The%20Hunger%20Games%202012/time/desc/2/
+2026-10-29 19:59:35.8|Debug|Cardigann|Downloading Feed https://1337x.st/sort-search/The%20Hunger%20Games%202012/time/desc/2/
+2026-10-29 19:59:38.0|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:59:38.1|Debug|Cardigann|Adding request for 1337x: https://1337x.st/sort-search/The%20Hunger%20Games%202012/time/desc/3/
+2026-10-29 19:59:38.1|Debug|Cardigann|Downloading Feed https://1337x.st/sort-search/The%20Hunger%20Games%202012/time/desc/3/
+2026-10-29 19:59:40.8|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:59:40.9|Debug|Cardigann|Adding request for 1337x: https://1337x.st/sort-search/The%20Hunger%20Games%202012/time/desc/4/
+2026-10-29 19:59:40.9|Debug|Cardigann|Downloading Feed https://1337x.st/sort-search/The%20Hunger%20Games%202012/time/desc/4/
+2026-10-29 19:59:45.1|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 19:59:45.1|Debug|ReleaseSearchService|Total of 60 reports were found for Term: [The Hunger Games 2012], Offset: 0, Limit: 100, Categories: [2000, 8000, 2070, 2030, 2010, 2040, 2060, 2045] from 1 indexer(s)
+2026-10-29 20:03:27.8|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:03:27.8|Debug|Cardigann|CardigannIndexer (1337x): Download selector NzbDrone.Core.Indexers.Definitions.Cardigann.SelectorField matched:
+<a class="l72c8c0c883ed300f77c2b042b56417ed2cd4def1 lbad5d00f120083d3c250e3caeb6f6e20f23662f6 ld530f2ff4b3ce14a3b7f4dd14e9df99d3d6c2722" href="magnet:?xt=urn:btih:61F661FD37E7810515992BADF2F438418A8CB16E&amp;dn=The+Hunger+Games+%282012%29+%281080p+BluRay+x265+HEVC+10bit+AAC+7.1+Tigole%29+%5BQxR%5D&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&amp;tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce" onclick="javascript: count(this);">
+	<span class="icon">
+		<i class="flaticon-l004d3303e9d9a1ac16425dcb01b325d3522f1ed4"></i>
+	</span>Magnet Download</a>
+2026-10-29 20:05:27.4|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [911] for Season / Episode:[S10E01], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 20:05:27.4|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/search/all/911%20S10E01/date/1/
+2026-10-29 20:05:27.4|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/search/all/911%20S10E01/date/1/
+2026-10-29 20:05:27.4|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [911] for Season / Episode:[S10E01], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030]
+2026-10-29 20:05:27.4|Info|ReleaseSearchService|Searching indexer(s): [EZTV] for Term: [911] for Season / Episode:[S10E01], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 20:05:27.4|Debug|Cardigann|Adding request for 1337x: https://1337x.st/sort-search/911%20S10E01/time/desc/1/
+2026-10-29 20:05:27.4|Debug|Cardigann|Downloading Feed https://1337x.st/sort-search/911%20S10E01/time/desc/1/
+2026-10-29 20:05:27.4|Debug|Cardigann|Adding request for EZTV: https://eztvx.to/search/911-S10E01
+2026-10-29 20:05:27.4|Debug|Cardigann|Downloading Feed https://eztvx.to/search/911-S10E01
+2026-10-29 20:05:28.0|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:05:28.0|Debug|ReleaseSearchService|Total of 0 reports were found for Term: [911] for Season / Episode:[S10E01], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 20:05:28.2|Debug|IndexerHttpClient|Invalid cookie in https://www.limetorrents.fun/search/all/911%20S10E01/date/1/
+
+[v2.6.5.5623] System.Net.CookieException: An error occurred when parsing the Cookie header for Uri 'https://www.limetorrents.fun/search/all/911%20S10E01/date/1/'.
+ ---> System.ArgumentOutOfRangeException: Count must be positive and count must refer to a location within the string/array/collection. (Parameter 'count')
+   at System.String.IndexOf(Char value, Int32 startIndex, Int32 count)
+   at System.Net.Cookie.VerifySetDefaults(CookieVariant variant, Uri uri, Boolean isLocalDomain, String localDomain, Boolean setDefault, Boolean shouldThrow)
+   at System.Net.CookieContainer.CookieCutter(Uri uri, String headerName, String setCookieHeader, Boolean isThrow)
+   --- End of inner exception stack trace ---
+   at System.Net.CookieContainer.CookieCutter(Uri uri, String headerName, String setCookieHeader, Boolean isThrow)
+   at System.Net.CookieContainer.SetCookies(Uri uri, String cookieHeader)
+   at NzbDrone.Common.Http.HttpClient.AddCookiesToContainer(HttpUri url, String[] cookieHeaders, CookieContainer container) in ./NzbDrone.Common/Http/HttpClient.cs:line 316
+
+
+2026-10-29 20:05:28.2|Debug|ReleaseSearchService|Total of 0 reports were found for Term: [911] for Season / Episode:[S10E01], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 20:05:29.1|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:05:29.1|Debug|ReleaseSearchService|Total of 0 reports were found for Term: [911] for Season / Episode:[S10E01], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030] from 1 indexer(s)
+2026-10-29 20:05:29.4|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [9 1 1] for Season / Episode:[S10E01], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 20:05:29.4|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/search/all/9%201%201%20S10E01/date/1/
+2026-10-29 20:05:29.4|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/search/all/9%201%201%20S10E01/date/1/
+2026-10-29 20:05:29.4|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [9 1 1] for Season / Episode:[S10E01], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030]
+2026-10-29 20:05:29.4|Debug|Cardigann|Adding request for 1337x: https://1337x.st/sort-search/9%201%201%20S10E01/time/desc/1/
+2026-10-29 20:05:29.4|Debug|Cardigann|Downloading Feed https://1337x.st/sort-search/9%201%201%20S10E01/time/desc/1/
+2026-10-29 20:05:29.4|Info|ReleaseSearchService|Searching indexer(s): [EZTV] for Term: [9 1 1] for Season / Episode:[S10E01], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 20:05:29.4|Debug|Cardigann|Adding request for EZTV: https://eztvx.to/search/9-1-1-S10E01
+2026-10-29 20:05:29.4|Debug|Cardigann|Downloading Feed https://eztvx.to/search/9-1-1-S10E01
+2026-10-29 20:05:29.7|Debug|IndexerHttpClient|Invalid cookie in https://www.limetorrents.fun/search/all/9%201%201%20S10E01/date/1/
+
+[v2.6.5.5623] System.Net.CookieException: An error occurred when parsing the Cookie header for Uri 'https://www.limetorrents.fun/search/all/9%201%201%20S10E01/date/1/'.
+ ---> System.ArgumentOutOfRangeException: Count must be positive and count must refer to a location within the string/array/collection. (Parameter 'count')
+   at System.String.IndexOf(Char value, Int32 startIndex, Int32 count)
+   at System.Net.Cookie.VerifySetDefaults(CookieVariant variant, Uri uri, Boolean isLocalDomain, String localDomain, Boolean setDefault, Boolean shouldThrow)
+   at System.Net.CookieContainer.CookieCutter(Uri uri, String headerName, String setCookieHeader, Boolean isThrow)
+   --- End of inner exception stack trace ---
+   at System.Net.CookieContainer.CookieCutter(Uri uri, String headerName, String setCookieHeader, Boolean isThrow)
+   at System.Net.CookieContainer.SetCookies(Uri uri, String cookieHeader)
+   at NzbDrone.Common.Http.HttpClient.AddCookiesToContainer(HttpUri url, String[] cookieHeaders, CookieContainer container) in ./NzbDrone.Common/Http/HttpClient.cs:line 316
+
+
+2026-10-29 20:05:29.8|Debug|ReleaseSearchService|Total of 39 reports were found for Term: [9 1 1] for Season / Episode:[S10E01], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 20:05:29.9|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:05:29.9|Debug|ReleaseSearchService|Total of 0 reports were found for Term: [9 1 1] for Season / Episode:[S10E01], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 20:05:31.1|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:05:31.1|Debug|Cardigann|Adding request for 1337x: https://1337x.st/sort-search/9%201%201%20S10E01/time/desc/2/
+2026-10-29 20:05:31.1|Debug|Cardigann|Downloading Feed https://1337x.st/sort-search/9%201%201%20S10E01/time/desc/2/
+2026-10-29 20:05:33.8|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:05:33.9|Debug|ReleaseSearchService|Total of 12 reports were found for Term: [9 1 1] for Season / Episode:[S10E01], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030] from 1 indexer(s)
+2026-10-29 20:05:33.9|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [9-1-1] for Season / Episode:[S10E01], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030]
+2026-10-29 20:05:33.9|Debug|Cardigann|Adding request for 1337x: https://1337x.st/sort-search/9-1-1%20S10E01/time/desc/1/
+2026-10-29 20:05:33.9|Debug|Cardigann|Downloading Feed https://1337x.st/sort-search/9-1-1%20S10E01/time/desc/1/
+2026-10-29 20:05:37.2|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:05:37.2|Debug|Cardigann|Adding request for 1337x: https://1337x.st/sort-search/9-1-1%20S10E01/time/desc/2/
+2026-10-29 20:05:37.2|Debug|Cardigann|Downloading Feed https://1337x.st/sort-search/9-1-1%20S10E01/time/desc/2/
+2026-10-29 20:05:40.1|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:05:40.2|Debug|ReleaseSearchService|Total of 12 reports were found for Term: [9-1-1] for Season / Episode:[S10E01], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030] from 1 indexer(s)
+2026-10-29 20:05:40.2|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [9 1 1] for Season / Episode:[S10E01], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030]
+2026-10-29 20:05:40.2|Debug|Cardigann|Adding request for 1337x: https://1337x.st/sort-search/9%201%201%20S10E01/time/desc/1/
+2026-10-29 20:05:40.2|Debug|Cardigann|Downloading Feed https://1337x.st/sort-search/9%201%201%20S10E01/time/desc/1/
+2026-10-29 20:05:42.7|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:05:42.7|Debug|Cardigann|Adding request for 1337x: https://1337x.st/sort-search/9%201%201%20S10E01/time/desc/2/
+2026-10-29 20:05:42.7|Debug|Cardigann|Downloading Feed https://1337x.st/sort-search/9%201%201%20S10E01/time/desc/2/
+2026-10-29 20:05:45.7|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:05:45.7|Debug|ReleaseSearchService|Total of 12 reports were found for Term: [9 1 1] for Season / Episode:[S10E01], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030] from 1 indexer(s)
+2026-10-29 20:06:54.2|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-10-29 20:06:54.2|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070]
+2026-10-29 20:06:54.2|Info|ReleaseSearchService|Searching indexer(s): [EZTV] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 20:06:54.2|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 20:06:54.2|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 20:06:54.2|Debug|Cardigann|Adding request for EZTV: https://eztvx.to/home
+2026-10-29 20:06:54.2|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 20:06:54.2|Debug|Cardigann|Downloading Feed https://eztvx.to/home
+2026-10-29 20:06:54.2|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 20:06:54.3|Debug|ReleaseSearchService|Total of 38 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-10-29 20:06:55.2|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:06:55.2|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 20:06:55.2|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 20:06:56.1|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:06:56.2|Debug|ReleaseSearchService|Total of 100 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 20:06:57.5|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:06:57.5|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 20:06:57.5|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 20:07:00.5|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:07:00.5|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 20:07:00.5|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 20:07:03.5|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:07:03.5|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070] from 1 indexer(s)
+2026-10-29 20:10:34.7|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:10:34.7|Debug|Cardigann|CardigannIndexer (1337x): Download selector NzbDrone.Core.Indexers.Definitions.Cardigann.SelectorField matched:
+<a class="l72c8c0c883ed300f77c2b042b56417ed2cd4def1 lbad5d00f120083d3c250e3caeb6f6e20f23662f6 ld530f2ff4b3ce14a3b7f4dd14e9df99d3d6c2722" href="magnet:?xt=urn:btih:DD4C762DF0AE69FAD1FC19B33219D466A3109990&amp;dn=9-1-1.S10E01.1080p.x265-ELiTE&amp;tr=udp%3A%2F%2Ftracker.auctor.tv%3A6969%2Fannounce&amp;tr=http%3A%2F%2Fipv4announce.sktorrent.eu%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.peerfect.org%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&amp;tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&amp;tr=http%3A%2F%2Ftracker.waaa.moe%3A6969%2Fannounce&amp;tr=https%3A%2F%2Ftracker.foreverpirates.co%3A443%2Fannounce&amp;tr=https%3A%2F%2Ftracker.madtia.cc%2Fannounce&amp;tr=https%3A%2F%2Ftracker.7471.top%3A443%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&amp;tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce" onclick="javascript: count(this);">
+	<span class="icon">
+		<i class="flaticon-l004d3303e9d9a1ac16425dcb01b325d3522f1ed4"></i>
+	</span>Magnet Download</a>
+2026-10-29 20:19:25.1|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000]
+2026-10-29 20:19:25.1|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000, 2070, 2030, 2010, 2040, 2060, 2045]
+2026-10-29 20:19:25.1|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 20:19:25.1|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 20:19:25.1|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 20:19:25.1|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 20:19:25.2|Debug|ReleaseSearchService|Total of 112 reports were found for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000] from 1 indexer(s)
+2026-10-29 20:19:26.4|Debug|FlareSolverr|Cloudflare Detected, Applying FlareSolverr Proxy FlareSolverr to request https://1337x.st/cat/Movies/1/
+2026-10-29 20:19:47.2|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 20:19:47.2|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 20:19:50.1|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:19:50.2|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 20:19:50.2|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 20:19:53.1|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:19:53.2|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 20:19:53.2|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 20:19:56.1|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:19:56.2|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [], Offset: 0, Limit: 100, Categories: [2000, 8000, 2070, 2030, 2010, 2040, 2060, 2045] from 1 indexer(s)
+2026-10-29 20:22:24.4|Info|ReleaseSearchService|Searching indexer(s): [EZTV] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000]
+2026-10-29 20:22:24.4|Info|ReleaseSearchService|Searching indexer(s): [LimeTorrents] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070]
+2026-10-29 20:22:24.4|Debug|Cardigann|Adding request for EZTV: https://eztvx.to/home
+2026-10-29 20:22:24.4|Info|ReleaseSearchService|Searching indexer(s): [1337x] for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070]
+2026-10-29 20:22:24.4|Debug|Cardigann|Downloading Feed https://eztvx.to/home
+2026-10-29 20:22:24.4|Debug|Cardigann|Adding request for LimeTorrents: https://www.limetorrents.fun/latest100
+2026-10-29 20:22:24.4|Debug|Cardigann|Downloading Feed https://www.limetorrents.fun/latest100
+2026-10-29 20:22:24.4|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Movies/1/
+2026-10-29 20:22:24.4|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Movies/1/
+2026-10-29 20:22:24.6|Debug|ReleaseSearchService|Total of 38 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5070] from 1 indexer(s)
+2026-10-29 20:22:24.7|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:22:24.7|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/TV/1/
+2026-10-29 20:22:24.7|Debug|Cardigann|Downloading Feed https://1337x.st/cat/TV/1/
+2026-10-29 20:22:26.4|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:22:26.4|Debug|ReleaseSearchService|Total of 100 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000] from 1 indexer(s)
+2026-10-29 20:22:27.7|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:22:27.7|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Music/1/
+2026-10-29 20:22:27.7|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Music/1/
+2026-10-29 20:22:30.7|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:22:30.7|Debug|Cardigann|Adding request for 1337x: https://1337x.st/cat/Other/1/
+2026-10-29 20:22:30.7|Debug|Cardigann|Downloading Feed https://1337x.st/cat/Other/1/
+2026-10-29 20:22:33.7|Debug|FlareSolverr|CF Protection not detected, returning original response
+2026-10-29 20:22:33.7|Debug|ReleaseSearchService|Total of 20 reports were found for Term: [] for Season / Episode:[], Offset: 0, Limit: 100, Categories: [5000, 5040, 5030, 5070] from 1 indexer(s)

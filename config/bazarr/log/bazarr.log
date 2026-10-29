@@ -8,3 +8,10 @@
 2026-10-29 14:39:33|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://***.***.***.***:6767|
 2026-10-29 14:39:33|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://[::]:6767|
 2026-10-29 14:39:33|INFO    |root                            |BAZARR SignalR client for Sonarr is connected and waiting for events.|
+2026-10-29 20:14:55|INFO    |root                            |Using legendasnet again after 10 minutes, (disabled because: HTTPError)|
+2026-10-29 20:15:06|INFO    |root                            |Throttling legendasnet for 10 minutes, until 26/10/29 20:25, because of: HTTPError. Exception info: "'400 Client Error: Bad Request for url: https://legendas.net/api/v1/search/tv' ~ legendasnet.py@331"|
+2026-10-29 20:15:08|WARNING |jellyfin.operations             |Item not found in Jellyfin (IMDB: tt7235466, TMDB: None, TVDB: 337907), falling back to library update|
+2026-10-29 20:15:08|INFO    |jellyfin.operations             |Triggered refresh for Jellyfin library: d565273fd114d77bdf349a2896867069|
+2026-10-29 20:25:08|INFO    |root                            |Using legendasnet again after 10 minutes, (disabled because: HTTPError)|
+2026-10-29 20:25:19|INFO    |root                            |Throttling legendasnet for 10 minutes, until 26/10/29 20:35, because of: HTTPError. Exception info: "'400 Client Error: Bad Request for url: https://legendas.net/api/v1/search/tv' ~ legendasnet.py@331"|
+2026-10-29 20:25:19|INFO    |root                            |BAZARR Finished searching for missing Series Subtitles. Check History for more information.|
