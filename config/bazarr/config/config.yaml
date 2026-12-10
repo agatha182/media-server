@@ -122,7 +122,7 @@ general:
   use_postprocessing: false
   use_postprocessing_threshold: false
   use_postprocessing_threshold_movie: false
-  use_radarr: false
+  use_radarr: true
   use_scenename: true
   use_sonarr: true
   use_whisper_fallback: false
@@ -233,15 +233,15 @@ proxy:
   url: ''
   username: ''
 radarr:
-  apikey: ''
-  base_url: /
+  apikey: 3c2890cb650449dc9e2348701262e2ad
+  base_url: ''
   defer_search_signalr: false
   excluded_tags: []
   full_update: Daily
   full_update_day: 6
   full_update_hour: 4
   http_timeout: 60
-  ip: 127.0.0.1
+  ip: radarr
   movies_sync: 60
   movies_sync_on_live: true
   only_monitored: false

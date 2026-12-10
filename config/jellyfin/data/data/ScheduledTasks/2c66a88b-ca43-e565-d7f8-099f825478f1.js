@@ -1,1 +1,1 @@
-{"StartTimeUtc":"2026-05-25T01:05:00.6870249Z","EndTimeUtc":"2026-05-25T01:05:00.690453Z","Status":"Completed","Name":"Baixar legendas que est\u00E3o faltando","Key":"DownloadSubtitles","Id":"2c66a88bca43e565d7f8099f825478f1"}
+{"StartTimeUtc":"2026-11-22T02:04:54.5535103Z","EndTimeUtc":"2026-11-22T02:04:54.5661308Z","Status":"Completed","Name":"Baixar legendas que est\u00E3o faltando","Key":"DownloadSubtitles","Id":"2c66a88bca43e565d7f8099f825478f1"}

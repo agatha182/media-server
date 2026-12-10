@@ -80,6 +80,7 @@ settings:
     default: false
 
 login:
+  # does not support headers: X-API-KEY:
   # returns "401 Unauthorized, check your credentials" if apikey is invalid
   path: "https://{{ .Config.apiurl }}/indexer/search"
   method: get
@@ -157,6 +158,7 @@ search:
       selector: downloadvolumefactor
     uploadvolumefactor:
       selector: uploadvolumefactor
-    minimumratio:
-      text: 0.8
-# json v1.06
+    minimumseedtime:
+      # 2 days (as seconds = 2 x 24 x 60 x 60)
+      text: 172800
+# json v1.09

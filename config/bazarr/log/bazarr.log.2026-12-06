@@ -1,0 +1,22 @@
+2026-12-06 04:00:00|INFO    |root                            |BAZARR All existing movie subtitles indexed from disk.|
+2026-12-06 04:00:00|INFO    |root                            |BAZARR All existing episode subtitles indexed from disk.|
+2026-12-06 04:03:54|INFO    |root                            |BAZARR Finished searching for missing Movies Subtitles. Check History for more information.|
+2026-12-06 04:49:30|INFO    |root                            |Using legendasnet again after 10 minutes, (disabled because: HTTPError)|
+2026-12-06 04:49:41|INFO    |root                            |Throttling legendasnet for 10 minutes, until 26/12/06 04:59, because of: HTTPError. Exception info: "'400 Client Error: Bad Request for url: https://legendas.net/api/v1/search/tv' ~ legendasnet.py@331"|
+2026-12-06 04:49:41|INFO    |root                            |BAZARR Finished searching for missing Series Subtitles. Check History for more information.|
+2026-12-06 05:02:11|ERROR   |root                            |BAZARR SignalR client for Sonarr connection as been lost. Trying to reconnect...|
+2026-12-06 05:02:11|ERROR   |root                            |BAZARR SignalR client for Radarr connection as been lost. Trying to reconnect...|
+2026-12-06 13:03:35|INFO    |root                            |Scheduler will use this timezone: America/Sao_Paulo|
+2026-12-06 13:03:37|INFO    |root                            |Interactive jobs queue started and waiting for tasks|
+2026-12-06 13:03:37|INFO    |root                            |BAZARR trying to connect to Sonarr SignalR feed...|
+2026-12-06 13:03:37|INFO    |root                            |BAZARR trying to connect to Radarr SignalR feed...|
+2026-12-06 13:03:37|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://***.***.***.***:6767|
+2026-12-06 13:03:37|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://[::]:6767|
+2026-12-06 13:03:37|INFO    |root                            |BAZARR SignalR client for Radarr is connected and waiting for events.|
+2026-12-06 13:03:37|INFO    |root                            |BAZARR SignalR client for Sonarr is connected and waiting for events.|
+2026-12-06 15:41:10|ERROR   |root                            |Error trying to get releases from Github. Http error.|'Traceback (most recent call last):\n  File "/app/bazarr/bin/bazarr/../bazarr/app/check_update.py", line 36, in check_releases\n    r.raise_for_status()\n  File "/app/bazarr/bin/bazarr/../libs/requests/models.py", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/morpheus65535/Bazarr/releases?per_page=100'|
+2026-12-06 17:56:26|INFO    |root                            |Using legendasnet again after 10 minutes, (disabled because: HTTPError)|
+2026-12-06 17:56:37|INFO    |root                            |Throttling legendasnet for 10 minutes, until 26/12/06 18:06, because of: HTTPError. Exception info: "'400 Client Error: Bad Request for url: https://legendas.net/api/v1/search/tv' ~ legendasnet.py@331"|
+2026-12-06 17:56:37|INFO    |root                            |BAZARR Finished searching for missing Series Subtitles. Check History for more information.|
+2026-12-06 18:05:26|INFO    |root                            |BAZARR Finished searching for missing Movies Subtitles. Check History for more information.|
+2026-12-06 18:41:10|ERROR   |root                            |Error trying to get releases from Github. Http error.|'Traceback (most recent call last):\n  File "/app/bazarr/bin/bazarr/../bazarr/app/check_update.py", line 36, in check_releases\n    r.raise_for_status()\n  File "/app/bazarr/bin/bazarr/../libs/requests/models.py", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/morpheus65535/Bazarr/releases?per_page=100'|

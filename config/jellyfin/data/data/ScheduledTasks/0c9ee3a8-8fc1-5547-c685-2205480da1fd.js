@@ -1,1 +1,1 @@
-{"StartTimeUtc":"2026-05-25T01:05:00.8075213Z","EndTimeUtc":"2026-05-25T01:05:01.0484547Z","Status":"Completed","Name":"TasksRefreshChannels","Key":"RefreshInternetChannels","Id":"0c9ee3a88fc15547c6852205480da1fd"}
+{"StartTimeUtc":"2026-11-22T02:04:54.5581306Z","EndTimeUtc":"2026-11-22T02:04:54.6265115Z","Status":"Completed","Name":"Atualizar Canais","Key":"RefreshInternetChannels","Id":"0c9ee3a88fc15547c6852205480da1fd"}

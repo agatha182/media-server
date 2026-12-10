@@ -1,1 +1,1 @@
-{"StartTimeUtc":"2026-10-22T11:54:23.8317917Z","EndTimeUtc":"2026-10-22T11:54:23.888992Z","Status":"Completed","Name":"Varredura do segmento de m\u00EDdia","Key":"TaskExtractMediaSegments","Id":"f861734dd71b37f9482b52a820e39013"}
+{"StartTimeUtc":"2026-12-09T04:07:29.3695562Z","EndTimeUtc":"2026-12-09T04:07:29.5764329Z","Status":"Completed","Name":"Varredura do segmento de m\u00EDdia","Key":"TaskExtractMediaSegments","Id":"f861734dd71b37f9482b52a820e39013"}

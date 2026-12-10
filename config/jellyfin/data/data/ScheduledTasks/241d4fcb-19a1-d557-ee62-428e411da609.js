@@ -1,1 +1,1 @@
-{"StartTimeUtc":"2026-05-25T01:05:00.7470981Z","EndTimeUtc":"2026-05-25T01:05:00.8411098Z","Status":"Completed","Name":"Limpar Arquivos Tempor\u00E1rios","Key":"DeleteCacheFiles","Id":"241d4fcb19a1d557ee62428e411da609"}
+{"StartTimeUtc":"2026-11-22T02:04:54.5582643Z","EndTimeUtc":"2026-11-22T02:04:54.6566154Z","Status":"Completed","Name":"Limpar Arquivos Tempor\u00E1rios","Key":"DeleteCacheFiles","Id":"241d4fcb19a1d557ee62428e411da609"}

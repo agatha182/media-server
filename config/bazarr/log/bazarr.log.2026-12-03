@@ -1,0 +1,30 @@
+2026-12-03 01:49:42|INFO    |root                            |Using legendasnet again after 10 minutes, (disabled because: HTTPError)|
+2026-12-03 01:49:57|INFO    |root                            |Throttling legendasnet for 10 minutes, until 26/12/03 01:59, because of: HTTPError. Exception info: "'400 Client Error: Bad Request for url: https://legendas.net/api/v1/search/tv' ~ legendasnet.py@331"|
+2026-12-03 01:49:57|INFO    |root                            |BAZARR Finished searching for missing Series Subtitles. Check History for more information.|
+2026-12-03 02:59:49|INFO    |root                            |BAZARR Finished searching for missing Movies Subtitles. Check History for more information.|
+2026-12-03 08:47:58|INFO    |root                            |Scheduler will use this timezone: America/Sao_Paulo|
+2026-12-03 08:48:00|INFO    |root                            |Interactive jobs queue started and waiting for tasks|
+2026-12-03 08:48:00|INFO    |root                            |BAZARR trying to connect to Sonarr SignalR feed...|
+2026-12-03 08:48:00|INFO    |root                            |BAZARR trying to connect to Radarr SignalR feed...|
+2026-12-03 08:48:00|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://***.***.***.***:6767|
+2026-12-03 08:48:00|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://[::]:6767|
+2026-12-03 08:48:00|INFO    |root                            |BAZARR SignalR client for Radarr is connected and waiting for events.|
+2026-12-03 08:48:00|INFO    |root                            |BAZARR SignalR client for Sonarr is connected and waiting for events.|
+2026-12-03 13:28:53|INFO    |root                            |Scheduler will use this timezone: America/Sao_Paulo|
+2026-12-03 13:28:55|INFO    |root                            |Interactive jobs queue started and waiting for tasks|
+2026-12-03 13:28:55|INFO    |root                            |BAZARR trying to connect to Sonarr SignalR feed...|
+2026-12-03 13:28:55|INFO    |root                            |BAZARR trying to connect to Radarr SignalR feed...|
+2026-12-03 13:28:55|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://***.***.***.***:6767|
+2026-12-03 13:28:55|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://[::]:6767|
+2026-12-03 13:28:55|INFO    |root                            |BAZARR SignalR client for Radarr is connected and waiting for events.|
+2026-12-03 13:28:55|INFO    |root                            |BAZARR SignalR client for Sonarr is connected and waiting for events.|
+2026-12-03 13:55:10|ERROR   |root                            |BAZARR SignalR client for Radarr connection as been lost. Trying to reconnect...|
+2026-12-03 13:55:10|ERROR   |root                            |BAZARR SignalR client for Sonarr connection as been lost. Trying to reconnect...|
+2026-12-03 21:26:20|INFO    |root                            |Scheduler will use this timezone: America/Sao_Paulo|
+2026-12-03 21:26:22|INFO    |root                            |Interactive jobs queue started and waiting for tasks|
+2026-12-03 21:26:22|INFO    |root                            |BAZARR trying to connect to Sonarr SignalR feed...|
+2026-12-03 21:26:22|INFO    |root                            |BAZARR trying to connect to Radarr SignalR feed...|
+2026-12-03 21:26:22|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://***.***.***.***:6767|
+2026-12-03 21:26:22|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://[::]:6767|
+2026-12-03 21:26:22|INFO    |root                            |BAZARR SignalR client for Radarr is connected and waiting for events.|
+2026-12-03 21:26:22|INFO    |root                            |BAZARR SignalR client for Sonarr is connected and waiting for events.|

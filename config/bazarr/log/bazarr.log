@@ -1,17 +1,10 @@
-2026-10-29 00:05:42|INFO    |root                            |Using legendasnet again after 10 minutes, (disabled because: HTTPError)|
-2026-10-29 00:05:54|INFO    |root                            |Throttling legendasnet for 10 minutes, until 26/10/29 00:15, because of: HTTPError. Exception info: "'400 Client Error: Bad Request for url: https://legendas.net/api/v1/search/tv' ~ legendasnet.py@331"|
-2026-10-29 00:06:12|WARNING |retry.api                       |HTTPSConnectionPool(host='api.opensubtitles.com', port=443): Read timed out. (read timeout=30), retrying in 5 seconds...|
-2026-10-29 00:06:19|INFO    |root                            |BAZARR Finished searching for missing Series Subtitles. Check History for more information.|
-2026-10-29 14:39:31|INFO    |root                            |Scheduler will use this timezone: America/Sao_Paulo|
-2026-10-29 14:39:33|INFO    |root                            |Interactive jobs queue started and waiting for tasks|
-2026-10-29 14:39:33|INFO    |root                            |BAZARR trying to connect to Sonarr SignalR feed...|
-2026-10-29 14:39:33|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://***.***.***.***:6767|
-2026-10-29 14:39:33|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://[::]:6767|
-2026-10-29 14:39:33|INFO    |root                            |BAZARR SignalR client for Sonarr is connected and waiting for events.|
-2026-10-29 20:14:55|INFO    |root                            |Using legendasnet again after 10 minutes, (disabled because: HTTPError)|
-2026-10-29 20:15:06|INFO    |root                            |Throttling legendasnet for 10 minutes, until 26/10/29 20:25, because of: HTTPError. Exception info: "'400 Client Error: Bad Request for url: https://legendas.net/api/v1/search/tv' ~ legendasnet.py@331"|
-2026-10-29 20:15:08|WARNING |jellyfin.operations             |Item not found in Jellyfin (IMDB: tt7235466, TMDB: None, TVDB: 337907), falling back to library update|
-2026-10-29 20:15:08|INFO    |jellyfin.operations             |Triggered refresh for Jellyfin library: d565273fd114d77bdf349a2896867069|
-2026-10-29 20:25:08|INFO    |root                            |Using legendasnet again after 10 minutes, (disabled because: HTTPError)|
-2026-10-29 20:25:19|INFO    |root                            |Throttling legendasnet for 10 minutes, until 26/10/29 20:35, because of: HTTPError. Exception info: "'400 Client Error: Bad Request for url: https://legendas.net/api/v1/search/tv' ~ legendasnet.py@331"|
-2026-10-29 20:25:19|INFO    |root                            |BAZARR Finished searching for missing Series Subtitles. Check History for more information.|
+2026-12-09 00:03:32|INFO    |root                            |BAZARR Finished searching for missing Series Subtitles. Check History for more information.|
+2026-12-09 01:06:32|ERROR   |root                            |Error trying to get releases from Github. Http error.|'Traceback (most recent call last):\n  File "/app/bazarr/bin/bazarr/../bazarr/app/check_update.py", line 36, in check_releases\n    r.raise_for_status()\n  File "/app/bazarr/bin/bazarr/../libs/requests/models.py", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/morpheus65535/Bazarr/releases?per_page=100'|
+2026-12-09 19:43:58|INFO    |root                            |Scheduler will use this timezone: America/Sao_Paulo|
+2026-12-09 19:44:02|INFO    |root                            |Interactive jobs queue started and waiting for tasks|
+2026-12-09 19:44:02|INFO    |root                            |BAZARR trying to connect to Sonarr SignalR feed...|
+2026-12-09 19:44:02|INFO    |root                            |BAZARR trying to connect to Radarr SignalR feed...|
+2026-12-09 19:44:02|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://***.***.***.***:6767|
+2026-12-09 19:44:02|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://[::]:6767|
+2026-12-09 19:44:02|INFO    |root                            |BAZARR SignalR client for Sonarr is connected and waiting for events.|
+2026-12-09 19:44:02|INFO    |root                            |BAZARR SignalR client for Radarr is connected and waiting for events.|

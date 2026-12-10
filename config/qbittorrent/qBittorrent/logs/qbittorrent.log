@@ -1,410 +1,238 @@
-(N) 2026-10-28T00:58:41 - WebAPI login success. IP: ::ffff:172.18.0.3
-(N) 2026-10-28T00:59:17 - qBittorrent termination initiated
-(N) 2026-10-28T00:59:17 - Saving resume data completed.
-(N) 2026-10-28T00:59:21 - BitTorrent session successfully finished.
-(N) 2026-10-28T00:59:21 - qBittorrent is now ready to exit
-(N) 2026-10-28T12:16:34 - qBittorrent v5.2.3 started. Process ID: 150
-(N) 2026-10-28T12:16:34 - Using config directory: /config/qBittorrent
-(N) 2026-10-28T12:16:34 - Trying to listen on the following list of IP addresses: "0.0.0.0:45598,[::]:45598"
-(I) 2026-10-28T12:16:34 - Peer ID: "-qB5230-"
-(I) 2026-10-28T12:16:34 - HTTP User-Agent: "qBittorrent/5.2.3"
-(I) 2026-10-28T12:16:34 - Distributed Hash Table (DHT) support: ON
-(I) 2026-10-28T12:16:34 - Local Peer Discovery support: ON
-(I) 2026-10-28T12:16:34 - Peer Exchange (PeX) support: ON
-(I) 2026-10-28T12:16:34 - Anonymous mode: OFF
-(I) 2026-10-28T12:16:34 - Encryption support: ON
-(I) 2026-10-28T12:16:34 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/45598"
-(I) 2026-10-28T12:16:34 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/45598"
-(I) 2026-10-28T12:16:34 - Successfully listening on IP. IP: "172.18.0.6". Port: "TCP/45598"
-(I) 2026-10-28T12:16:34 - Successfully listening on IP. IP: "172.18.0.6". Port: "UTP/45598"
-(I) 2026-10-28T12:16:34 - Successfully listening on IP. IP: "::1". Port: "TCP/45598"
-(I) 2026-10-28T12:16:34 - Successfully listening on IP. IP: "::1". Port: "UTP/45598"
-(I) 2026-10-28T12:16:34 - UPnP/NAT-PMP support: ON
-(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "Oppenheimer 2023 720p MA WEB-DL DUAL DD+5 1 H 265-TheBiscuitMan"
-(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1 S09E15 1080p HEVC x265-MeGusta"
-(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E14.1080p.x265-ELiTE"
-(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E09.1080p.x265-ELiTE"
-(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E11.1080p.x265-ELiTE"
-(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E17.1080p.x265-ELiTE"
-(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E05.1080p.x265-ELiTE"
-(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E07.1080p.x265-ELiTE"
-(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E12.1080p.x265-ELiTE"
-(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E16.1080p.x265-ELiTE"
-(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E13.1080p.x265-ELiTE"
-(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E10.1080p.x265-ELiTE"
-(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S09E08.1080p.x265-ELiTE"
-(N) 2026-10-28T12:16:34 - Restored torrent. Torrent: "9-1-1.S10E02.1080p.HEVC.x265-MeGusta"
-(I) 2026-10-28T12:16:34 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Wed Sep 30 22:36:12 2026.
-(N) 2026-10-28T12:16:34 - Using built-in WebUI.
-(N) 2026-10-28T12:16:34 - WebUI translation for selected locale (en) has been successfully loaded.
-(N) 2026-10-28T12:16:34 - WebUI: Now listening on IP: *, port: 8081
-(W) 2026-10-28T12:16:39 - Failed to update tracker list. Reason: "The remote host name was not found (invalid hostname)"
-(W) 2026-10-28T12:16:39 - Couldn't download IP geolocation database file. Reason: The remote host name was not found (invalid hostname)
-(N) 2026-10-28T12:16:46 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T12:16:46 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T12:16:47 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-10-28T12:16:47 - WebAPI login success. IP: ::ffff:172.18.0.8
-(W) 2026-10-28T12:19:10 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.6]: no router found"
-(W) 2026-10-28T12:19:10 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.6]: no router found"
-(N) 2026-10-28T12:27:36 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T12:27:37 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-10-28T12:37:36 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T12:38:07 - WebAPI login success. IP: ::ffff:172.18.0.8
-(I) 2026-10-28T12:47:04 - Detected external IP. IP: "170.83.163.4"
-(N) 2026-10-28T12:48:07 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T12:48:08 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-10-28T12:51:23 - WebAPI login success. IP: ::ffff:192.168.31.254
-(N) 2026-10-28T12:58:37 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T12:58:38 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-10-28T13:09:07 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T13:09:08 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-10-28T13:19:38 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T13:19:39 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-10-28T13:30:08 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T13:30:09 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-10-28T13:40:38 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T13:40:39 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-10-28T13:51:08 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T13:51:09 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-10-28T14:01:38 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T14:01:39 - WebAPI login success. IP: ::ffff:172.18.0.8
-(N) 2026-10-28T14:11:08 - qBittorrent termination initiated
-(N) 2026-10-28T14:11:08 - Saving resume data completed.
-(N) 2026-10-28T14:11:10 - BitTorrent session successfully finished.
-(N) 2026-10-28T14:11:10 - qBittorrent is now ready to exit
-(N) 2026-10-28T14:11:42 - qBittorrent v5.2.3 started. Process ID: 149
-(N) 2026-10-28T14:11:42 - Using config directory: /config/qBittorrent
-(N) 2026-10-28T14:11:42 - Trying to listen on the following list of IP addresses: "0.0.0.0:45598,[::]:45598"
-(I) 2026-10-28T14:11:42 - Peer ID: "-qB5230-"
-(I) 2026-10-28T14:11:42 - HTTP User-Agent: "qBittorrent/5.2.3"
-(I) 2026-10-28T14:11:42 - Distributed Hash Table (DHT) support: ON
-(I) 2026-10-28T14:11:42 - Local Peer Discovery support: ON
-(I) 2026-10-28T14:11:42 - Peer Exchange (PeX) support: ON
-(I) 2026-10-28T14:11:42 - Anonymous mode: OFF
-(I) 2026-10-28T14:11:42 - Encryption support: ON
-(I) 2026-10-28T14:11:42 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/45598"
-(I) 2026-10-28T14:11:42 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/45598"
-(I) 2026-10-28T14:11:42 - Successfully listening on IP. IP: "172.18.0.5". Port: "TCP/45598"
-(I) 2026-10-28T14:11:42 - Successfully listening on IP. IP: "172.18.0.5". Port: "UTP/45598"
-(I) 2026-10-28T14:11:42 - Successfully listening on IP. IP: "::1". Port: "TCP/45598"
-(I) 2026-10-28T14:11:42 - Successfully listening on IP. IP: "::1". Port: "UTP/45598"
-(I) 2026-10-28T14:11:42 - UPnP/NAT-PMP support: ON
-(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "Oppenheimer 2023 720p MA WEB-DL DUAL DD+5 1 H 265-TheBiscuitMan"
-(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1 S09E15 1080p HEVC x265-MeGusta"
-(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E14.1080p.x265-ELiTE"
-(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E09.1080p.x265-ELiTE"
-(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E11.1080p.x265-ELiTE"
-(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E17.1080p.x265-ELiTE"
-(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E05.1080p.x265-ELiTE"
-(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E07.1080p.x265-ELiTE"
-(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E12.1080p.x265-ELiTE"
-(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E16.1080p.x265-ELiTE"
-(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E13.1080p.x265-ELiTE"
-(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E10.1080p.x265-ELiTE"
-(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S09E08.1080p.x265-ELiTE"
-(N) 2026-10-28T14:11:42 - Restored torrent. Torrent: "9-1-1.S10E02.1080p.HEVC.x265-MeGusta"
-(I) 2026-10-28T14:11:42 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Wed Sep 30 22:36:12 2026.
-(N) 2026-10-28T14:11:42 - Using built-in WebUI.
-(N) 2026-10-28T14:11:42 - WebUI translation for selected locale (en) has been successfully loaded.
-(N) 2026-10-28T14:11:42 - WebUI: Now listening on IP: *, port: 8081
-(W) 2026-10-28T14:11:47 - Failed to update tracker list. Reason: "The remote host name was not found (invalid hostname)"
-(W) 2026-10-28T14:11:47 - Couldn't download IP geolocation database file. Reason: The remote host name was not found (invalid hostname)
-(N) 2026-10-28T14:11:55 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T14:11:55 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T14:11:56 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T14:11:56 - WebAPI login success. IP: ::ffff:172.18.0.4
-(I) 2026-10-28T14:11:57 - Detected external IP. IP: "170.83.163.4"
-(W) 2026-10-28T14:14:18 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.5]: no router found"
-(W) 2026-10-28T14:14:18 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.5]: no router found"
-(N) 2026-10-28T14:22:45 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T14:22:45 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T14:33:15 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T14:33:15 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T14:43:45 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T14:43:45 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T14:54:16 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T14:54:16 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T15:04:46 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T15:04:46 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T15:15:16 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T15:15:16 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T15:25:46 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T15:25:46 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T15:36:16 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T15:36:16 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T15:46:46 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T15:46:46 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T15:57:16 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T15:57:16 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T16:07:46 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T16:07:46 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T16:18:16 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T16:18:16 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T16:28:47 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T16:28:47 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T16:39:17 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T16:39:17 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T16:49:47 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T16:49:47 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T17:00:17 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T17:00:17 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T17:10:47 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T17:10:47 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T17:21:17 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-28T17:21:17 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T17:26:29 - qBittorrent termination initiated
-(N) 2026-10-28T17:26:29 - Saving resume data completed.
-(N) 2026-10-28T17:26:31 - BitTorrent session successfully finished.
-(N) 2026-10-28T17:26:31 - qBittorrent is now ready to exit
-(N) 2026-10-28T19:16:15 - qBittorrent v5.2.3 started. Process ID: 149
-(N) 2026-10-28T19:16:15 - Using config directory: /config/qBittorrent
-(N) 2026-10-28T19:16:15 - Trying to listen on the following list of IP addresses: "0.0.0.0:45598,[::]:45598"
-(I) 2026-10-28T19:16:15 - Peer ID: "-qB5230-"
-(I) 2026-10-28T19:16:15 - HTTP User-Agent: "qBittorrent/5.2.3"
-(I) 2026-10-28T19:16:15 - Distributed Hash Table (DHT) support: ON
-(I) 2026-10-28T19:16:15 - Local Peer Discovery support: ON
-(I) 2026-10-28T19:16:15 - Peer Exchange (PeX) support: ON
-(I) 2026-10-28T19:16:15 - Anonymous mode: OFF
-(I) 2026-10-28T19:16:15 - Encryption support: ON
-(I) 2026-10-28T19:16:15 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/45598"
-(I) 2026-10-28T19:16:15 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/45598"
-(I) 2026-10-28T19:16:15 - Successfully listening on IP. IP: "172.18.0.4". Port: "TCP/45598"
-(I) 2026-10-28T19:16:15 - Successfully listening on IP. IP: "172.18.0.4". Port: "UTP/45598"
-(I) 2026-10-28T19:16:15 - Successfully listening on IP. IP: "::1". Port: "TCP/45598"
-(I) 2026-10-28T19:16:15 - Successfully listening on IP. IP: "::1". Port: "UTP/45598"
-(I) 2026-10-28T19:16:15 - UPnP/NAT-PMP support: ON
-(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "Oppenheimer 2023 720p MA WEB-DL DUAL DD+5 1 H 265-TheBiscuitMan"
-(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1 S09E15 1080p HEVC x265-MeGusta"
-(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E14.1080p.x265-ELiTE"
-(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E09.1080p.x265-ELiTE"
-(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E11.1080p.x265-ELiTE"
-(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E17.1080p.x265-ELiTE"
-(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E05.1080p.x265-ELiTE"
-(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E07.1080p.x265-ELiTE"
-(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E12.1080p.x265-ELiTE"
-(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E16.1080p.x265-ELiTE"
-(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E13.1080p.x265-ELiTE"
-(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E10.1080p.x265-ELiTE"
-(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S09E08.1080p.x265-ELiTE"
-(N) 2026-10-28T19:16:15 - Restored torrent. Torrent: "9-1-1.S10E02.1080p.HEVC.x265-MeGusta"
-(I) 2026-10-28T19:16:16 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Wed Sep 30 22:36:12 2026.
-(N) 2026-10-28T19:16:16 - Using built-in WebUI.
-(N) 2026-10-28T19:16:16 - WebUI translation for selected locale (en) has been successfully loaded.
-(N) 2026-10-28T19:16:16 - WebUI: Now listening on IP: *, port: 8081
-(I) 2026-10-28T19:16:20 - Detected external IP. IP: "170.83.163.4"
-(I) 2026-10-28T19:16:20 - Tracker list updated
-(N) 2026-10-28T19:16:22 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T19:16:22 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T19:16:22 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T19:16:22 - WebAPI login success. IP: ::ffff:172.18.0.2
-(W) 2026-10-28T19:18:51 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.4]: no router found"
-(W) 2026-10-28T19:18:51 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.4]: no router found"
-(N) 2026-10-28T19:27:19 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T19:27:19 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T19:37:49 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T19:37:49 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T19:48:19 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T19:48:19 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T19:58:49 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T19:58:49 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T20:09:19 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T20:09:19 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T20:19:49 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T20:19:49 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T20:30:20 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T20:30:20 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T20:40:50 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T20:40:50 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T20:51:20 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T20:51:20 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T21:01:50 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T21:01:50 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T21:12:20 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T21:12:20 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T21:22:50 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T21:22:50 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T21:33:20 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T21:33:20 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T21:43:50 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T21:43:51 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T21:54:21 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T21:54:21 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T22:04:51 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T22:04:51 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T22:15:21 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T22:15:21 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T22:25:21 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T22:25:51 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T22:28:46 - Added new torrent. Torrent: "9-1-1.S09E18.1080p.x265-ELiTE"
-(N) 2026-10-28T22:32:11 - Torrent download finished. Torrent: "9-1-1.S09E18.1080p.x265-ELiTE"
-(N) 2026-10-28T22:35:51 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T22:36:21 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T22:40:27 - WebAPI login success. IP: ::ffff:172.18.0.1
-(N) 2026-10-28T22:40:35 - Torrent removed. Torrent: "Oppenheimer 2023 720p MA WEB-DL DUAL DD+5 1 H 265-TheBiscuitMan"
-(N) 2026-10-28T22:40:35 - Torrent content removed. Torrent: "Oppenheimer 2023 720p MA WEB-DL DUAL DD+5 1 H 265-TheBiscuitMan"
-(N) 2026-10-28T22:46:21 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T22:46:51 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T22:56:51 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T22:57:21 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T23:07:21 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T23:07:51 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T23:17:52 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T23:18:22 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T23:28:22 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T23:28:52 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T23:38:52 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T23:39:22 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T23:49:22 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-28T23:49:52 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-28T23:59:52 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-29T00:00:22 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-29T00:10:22 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-29T00:10:52 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-29T00:20:52 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-29T00:21:22 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-29T00:31:22 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-29T00:31:52 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-29T00:41:52 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-29T00:42:22 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-29T00:52:23 - WebAPI login success. IP: ::ffff:172.18.0.2
-(N) 2026-10-29T00:52:53 - WebAPI login success. IP: ::ffff:172.18.0.7
-(N) 2026-10-29T00:59:33 - qBittorrent termination initiated
-(N) 2026-10-29T00:59:33 - Saving resume data completed.
-(N) 2026-10-29T00:59:35 - BitTorrent session successfully finished.
-(N) 2026-10-29T00:59:35 - qBittorrent is now ready to exit
-(N) 2026-10-29T14:39:16 - qBittorrent v5.2.3 started. Process ID: 149
-(N) 2026-10-29T14:39:16 - Using config directory: /config/qBittorrent
-(N) 2026-10-29T14:39:16 - Trying to listen on the following list of IP addresses: "0.0.0.0:45598,[::]:45598"
-(I) 2026-10-29T14:39:16 - Peer ID: "-qB5230-"
-(I) 2026-10-29T14:39:16 - HTTP User-Agent: "qBittorrent/5.2.3"
-(I) 2026-10-29T14:39:16 - Distributed Hash Table (DHT) support: ON
-(I) 2026-10-29T14:39:16 - Local Peer Discovery support: ON
-(I) 2026-10-29T14:39:16 - Peer Exchange (PeX) support: ON
-(I) 2026-10-29T14:39:16 - Anonymous mode: OFF
-(I) 2026-10-29T14:39:16 - Encryption support: ON
-(I) 2026-10-29T14:39:16 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/45598"
-(I) 2026-10-29T14:39:16 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/45598"
-(I) 2026-10-29T14:39:16 - Successfully listening on IP. IP: "172.18.0.7". Port: "TCP/45598"
-(I) 2026-10-29T14:39:16 - Successfully listening on IP. IP: "172.18.0.7". Port: "UTP/45598"
-(I) 2026-10-29T14:39:16 - Successfully listening on IP. IP: "::1". Port: "TCP/45598"
-(I) 2026-10-29T14:39:16 - Successfully listening on IP. IP: "::1". Port: "UTP/45598"
-(I) 2026-10-29T14:39:16 - UPnP/NAT-PMP support: ON
-(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E18.1080p.x265-ELiTE"
-(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1 S09E15 1080p HEVC x265-MeGusta"
-(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E14.1080p.x265-ELiTE"
-(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E09.1080p.x265-ELiTE"
-(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E11.1080p.x265-ELiTE"
-(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E17.1080p.x265-ELiTE"
-(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E05.1080p.x265-ELiTE"
-(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E07.1080p.x265-ELiTE"
-(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E12.1080p.x265-ELiTE"
-(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E16.1080p.x265-ELiTE"
-(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E13.1080p.x265-ELiTE"
-(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E10.1080p.x265-ELiTE"
-(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S09E08.1080p.x265-ELiTE"
-(N) 2026-10-29T14:39:16 - Restored torrent. Torrent: "9-1-1.S10E02.1080p.HEVC.x265-MeGusta"
-(I) 2026-10-29T14:39:16 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Wed Sep 30 22:36:12 2026.
-(N) 2026-10-29T14:39:16 - Using built-in WebUI.
-(N) 2026-10-29T14:39:16 - WebUI translation for selected locale (en) has been successfully loaded.
-(N) 2026-10-29T14:39:16 - WebUI: Now listening on IP: *, port: 8081
-(W) 2026-10-29T14:39:21 - Failed to update tracker list. Reason: "The remote host name was not found (invalid hostname)"
-(W) 2026-10-29T14:39:21 - Couldn't download IP geolocation database file. Reason: The remote host name was not found (invalid hostname)
-(I) 2026-10-29T14:39:25 - Detected external IP. IP: "170.83.163.4"
-(N) 2026-10-29T14:39:26 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T14:39:26 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T14:39:27 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T14:39:27 - WebAPI login success. IP: ::ffff:172.18.0.5
-(W) 2026-10-29T14:41:52 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.7]: no router found"
-(W) 2026-10-29T14:41:52 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.7]: no router found"
-(N) 2026-10-29T14:49:50 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T14:49:51 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T14:59:50 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T14:59:51 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T15:09:50 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T15:09:51 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T15:19:50 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T15:19:51 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T15:29:50 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T15:29:51 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T15:39:51 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T15:39:52 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T15:49:51 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T15:49:52 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T15:59:51 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T16:00:22 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T16:09:51 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T16:10:52 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T16:19:51 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T16:20:52 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T16:28:35 - WebAPI login success. IP: ::ffff:172.18.0.1
-(N) 2026-10-29T16:29:51 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T16:31:22 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T16:39:51 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T16:41:52 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T16:50:22 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T16:52:22 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T17:00:52 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T17:02:52 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T17:11:22 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T17:13:23 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T17:21:52 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T17:23:23 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T17:32:22 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T17:33:53 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T17:42:52 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T17:44:23 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T17:53:22 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T17:54:53 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T18:03:52 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T18:05:23 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T18:14:22 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T18:15:53 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T18:24:53 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T18:26:23 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T18:35:23 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T18:36:53 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T18:45:53 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T18:47:24 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T18:56:23 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T18:57:54 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T19:06:53 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T19:08:24 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T19:17:23 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T19:18:54 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T19:27:53 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T19:29:24 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T19:38:23 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T19:39:54 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T19:48:54 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T19:50:24 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T19:59:24 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T20:00:54 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T20:03:27 - Added new torrent. Torrent: "The Hunger Games (2012) (1080p BluRay x265 HEVC 10bit AAC 7.1 Tigole) [QxR]"
-(N) 2026-10-29T20:04:06 - Torrent removed. Torrent: "9-1-1 S09E15 1080p HEVC x265-MeGusta"
-(N) 2026-10-29T20:04:06 - Torrent removed. Torrent: "9-1-1.S09E05.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent removed. Torrent: "9-1-1.S09E07.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent removed. Torrent: "9-1-1.S09E08.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent removed. Torrent: "9-1-1.S09E09.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent removed. Torrent: "9-1-1.S09E10.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent removed. Torrent: "9-1-1.S09E11.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent removed. Torrent: "9-1-1.S09E12.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent removed. Torrent: "9-1-1.S09E13.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent removed. Torrent: "9-1-1.S09E14.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent removed. Torrent: "9-1-1.S09E16.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent content removed. Torrent: "9-1-1 S09E15 1080p HEVC x265-MeGusta"
-(N) 2026-10-29T20:04:06 - Torrent content removed. Torrent: "9-1-1.S09E07.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent content removed. Torrent: "9-1-1.S09E05.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent content removed. Torrent: "9-1-1.S09E08.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent content removed. Torrent: "9-1-1.S09E09.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent content removed. Torrent: "9-1-1.S09E10.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent content removed. Torrent: "9-1-1.S09E12.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent content removed. Torrent: "9-1-1.S09E11.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent content removed. Torrent: "9-1-1.S09E14.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent content removed. Torrent: "9-1-1.S09E13.1080p.x265-ELiTE"
-(N) 2026-10-29T20:04:06 - Torrent content removed. Torrent: "9-1-1.S09E16.1080p.x265-ELiTE"
-(N) 2026-10-29T20:09:54 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T20:10:34 - Added new torrent. Torrent: "9-1-1.S10E01.1080p.x265-ELiTE"
-(N) 2026-10-29T20:10:55 - WebAPI login success. IP: ::ffff:172.18.0.5
-(N) 2026-10-29T20:13:26 - Torrent download finished. Torrent: "9-1-1.S10E01.1080p.x265-ELiTE"
-(N) 2026-10-29T20:20:54 - WebAPI login success. IP: ::ffff:172.18.0.4
-(N) 2026-10-29T20:21:25 - WebAPI login success. IP: ::ffff:172.18.0.5
+(N) 2026-12-08T13:06:28 - WebAPI login success. IP: ::ffff:172.18.0.8
+(W) 2026-12-08T13:08:59 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.5]: no router found"
+(W) 2026-12-08T13:08:59 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.5]: no router found"
+(N) 2026-12-08T13:17:27 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T13:17:28 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T13:22:43 - WebAPI login success. IP: ::ffff:192.168.31.254
+(N) 2026-12-08T13:27:57 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T13:27:58 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T13:38:27 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T13:38:28 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T13:48:57 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T13:48:58 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T13:59:27 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T13:59:28 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T14:09:28 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T14:09:57 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T14:19:59 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T14:20:27 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T14:30:28 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T14:30:29 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T14:40:28 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T14:40:59 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T14:50:58 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T14:51:29 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T15:00:58 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T15:01:29 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T15:10:58 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T15:11:59 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T15:20:58 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T15:22:29 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T15:30:58 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T15:32:59 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T15:40:59 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T15:43:29 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T15:50:59 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T15:54:00 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T16:01:29 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T16:04:30 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T16:11:59 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T16:15:00 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T16:22:29 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T16:25:30 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T16:32:59 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T16:36:00 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T16:43:29 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T16:46:30 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T16:54:00 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T16:57:00 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T17:04:30 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T17:07:30 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T17:10:18 - WebAPI login success. IP: ::ffff:192.168.31.254
+(N) 2026-12-08T17:15:00 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T17:18:01 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T17:25:30 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T17:28:31 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T17:36:00 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T17:39:01 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T17:46:30 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T17:49:31 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T17:57:00 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T18:00:01 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T18:07:30 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T18:10:31 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T18:18:01 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T18:21:01 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T18:28:31 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T18:31:31 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T18:39:01 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T18:41:32 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T18:49:31 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T18:52:02 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T19:00:01 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T19:02:32 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T19:10:31 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T19:13:02 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T19:21:01 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T19:23:32 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T19:31:32 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T19:34:02 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T19:42:02 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T19:44:32 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T19:52:32 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T19:55:02 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T20:03:02 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T20:05:33 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T20:13:32 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T20:16:03 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T20:24:02 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T20:26:33 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T20:34:32 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T20:37:03 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T20:45:02 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T20:47:33 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T20:55:03 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T20:58:03 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T21:05:33 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T21:08:33 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T21:16:03 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T21:19:03 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T21:26:33 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T21:29:34 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T21:37:03 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T21:40:04 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T21:47:33 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T21:50:34 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T21:58:03 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T22:01:04 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T22:08:33 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T22:11:34 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T22:19:04 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T22:22:04 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T22:29:34 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T22:32:34 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T22:40:04 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T22:43:04 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T22:50:34 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T22:53:34 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T23:01:04 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T23:04:05 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T23:11:34 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T23:14:35 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T23:22:04 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T23:25:05 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T23:32:34 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T23:35:35 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T23:43:05 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T23:46:05 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-08T23:53:35 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-08T23:56:35 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T00:04:05 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-09T00:07:05 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T00:14:35 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-09T00:17:35 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T00:25:05 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-09T00:28:06 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T00:35:35 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-09T00:38:36 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T00:40:04 - WebAPI login success. IP: ::ffff:192.168.31.254
+(N) 2026-12-09T00:46:05 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-09T00:49:06 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T00:55:53 - WebAPI login success. IP: ::ffff:192.168.31.254
+(N) 2026-12-09T00:56:35 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-09T00:59:36 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T01:07:06 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-09T01:07:06 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-09T01:10:06 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T01:11:34 - WebAPI login success. IP: ::ffff:192.168.31.254
+(N) 2026-12-09T01:17:36 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-09T01:20:36 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T01:27:19 - WebAPI login success. IP: ::ffff:192.168.31.254
+(N) 2026-12-09T01:28:06 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-09T01:31:06 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T01:38:36 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-09T01:41:36 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T01:49:06 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-09T01:52:06 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T01:59:36 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-09T02:02:36 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T02:10:06 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-09T02:13:06 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T02:20:37 - WebAPI login success. IP: ::ffff:172.18.0.2
+(N) 2026-12-09T02:23:37 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T02:27:45 - qBittorrent termination initiated
+(N) 2026-12-09T02:27:45 - Saving resume data completed.
+(N) 2026-12-09T02:27:47 - BitTorrent session successfully finished.
+(N) 2026-12-09T02:27:47 - qBittorrent is now ready to exit
+(N) 2026-12-09T19:43:39 - qBittorrent v5.2.3 started. Process ID: 150
+(N) 2026-12-09T19:43:39 - Using config directory: /config/qBittorrent
+(N) 2026-12-09T19:43:39 - Trying to listen on the following list of IP addresses: "0.0.0.0:45598,[::]:45598"
+(I) 2026-12-09T19:43:39 - Peer ID: "-qB5230-"
+(I) 2026-12-09T19:43:39 - HTTP User-Agent: "qBittorrent/5.2.3"
+(I) 2026-12-09T19:43:39 - Distributed Hash Table (DHT) support: ON
+(I) 2026-12-09T19:43:39 - Local Peer Discovery support: ON
+(I) 2026-12-09T19:43:39 - Peer Exchange (PeX) support: ON
+(I) 2026-12-09T19:43:39 - Anonymous mode: OFF
+(I) 2026-12-09T19:43:39 - Encryption support: ON
+(I) 2026-12-09T19:43:39 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/45598"
+(I) 2026-12-09T19:43:39 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/45598"
+(I) 2026-12-09T19:43:39 - Successfully listening on IP. IP: "172.18.0.5". Port: "TCP/45598"
+(I) 2026-12-09T19:43:39 - Successfully listening on IP. IP: "172.18.0.5". Port: "UTP/45598"
+(I) 2026-12-09T19:43:39 - Successfully listening on IP. IP: "::1". Port: "TCP/45598"
+(I) 2026-12-09T19:43:39 - Successfully listening on IP. IP: "::1". Port: "UTP/45598"
+(I) 2026-12-09T19:43:39 - UPnP/NAT-PMP support: ON
+(N) 2026-12-09T19:43:39 - Restored torrent. Torrent: "9-1-1.S10E02.1080p.x265-ELiTE"
+(N) 2026-12-09T19:43:39 - Restored torrent. Torrent: "9-1-1.S10E05.1080p.x265-ELiTE"
+(N) 2026-12-09T19:43:39 - Restored torrent. Torrent: "9-1-1.S10E04.1080p.x265-ELiTE"
+(I) 2026-12-09T19:43:39 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Mon Nov 30 23:37:53 2026.
+(N) 2026-12-09T19:43:39 - Using built-in WebUI.
+(N) 2026-12-09T19:43:39 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2026-12-09T19:43:39 - WebUI: Now listening on IP: *, port: 8081
+(I) 2026-12-09T19:43:39 - Tracker list updated
+(I) 2026-12-09T19:43:39 - Detected external IP. IP: "138.97.21.245"
+(N) 2026-12-09T19:43:43 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T19:43:43 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T19:43:44 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T19:43:44 - WebAPI login success. IP: ::ffff:172.18.0.8
+(W) 2026-12-09T19:46:16 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.5]: no router found"
+(W) 2026-12-09T19:46:16 - UPnP/NAT-PMP port mapping failed. Message: "could not map port using UPnP[172.18.0.5]: no router found"
+(N) 2026-12-09T19:54:15 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T19:54:44 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T20:04:15 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T20:04:44 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T20:14:15 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T20:15:14 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T20:24:45 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T20:25:14 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T20:35:14 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T20:35:16 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T20:45:45 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T20:45:46 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T20:55:45 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T20:56:16 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T21:05:45 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T21:06:46 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T21:15:45 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T21:17:16 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T21:26:15 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T21:27:46 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T21:36:15 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T21:38:16 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T21:46:45 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T21:48:17 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T21:57:15 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T21:58:47 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T22:07:46 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T22:09:17 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T22:18:16 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T22:19:47 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T22:28:46 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T22:30:17 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T22:37:35 - WebAPI login success. IP: ::ffff:192.168.31.254
+(N) 2026-12-09T22:39:16 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T22:40:47 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T22:49:46 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T22:51:17 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2026-12-09T22:56:42 - WebAPI login success. IP: ::ffff:192.168.31.254
+(N) 2026-12-09T23:00:16 - WebAPI login success. IP: ::ffff:172.18.0.3
+(N) 2026-12-09T23:01:47 - WebAPI login success. IP: ::ffff:172.18.0.8

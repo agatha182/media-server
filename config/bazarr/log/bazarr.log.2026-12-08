@@ -1,0 +1,14 @@
+2026-12-08 01:33:58|ERROR   |root                            |BAZARR SignalR client for Sonarr connection as been lost. Trying to reconnect...|
+2026-12-08 01:33:58|ERROR   |root                            |BAZARR SignalR client for Radarr connection as been lost. Trying to reconnect...|
+2026-12-08 13:06:41|INFO    |root                            |Scheduler will use this timezone: America/Sao_Paulo|
+2026-12-08 13:06:43|INFO    |root                            |Interactive jobs queue started and waiting for tasks|
+2026-12-08 13:06:43|INFO    |root                            |BAZARR trying to connect to Sonarr SignalR feed...|
+2026-12-08 13:06:43|INFO    |root                            |BAZARR trying to connect to Radarr SignalR feed...|
+2026-12-08 13:06:43|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://***.***.***.***:6767|
+2026-12-08 13:06:43|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://[::]:6767|
+2026-12-08 13:06:43|INFO    |root                            |BAZARR SignalR client for Radarr is connected and waiting for events.|
+2026-12-08 13:06:43|INFO    |root                            |BAZARR SignalR client for Sonarr is connected and waiting for events.|
+2026-12-08 17:44:33|INFO    |root                            |BAZARR Finished searching for missing Movies Subtitles. Check History for more information.|
+2026-12-08 18:03:32|INFO    |root                            |BAZARR Finished searching for missing Series Subtitles. Check History for more information.|
+2026-12-08 23:31:36|INFO    |root                            |BAZARR Finished searching for Subtitles to upgrade. Check History for more information.|
+2026-12-08 23:44:34|INFO    |root                            |BAZARR Finished searching for missing Movies Subtitles. Check History for more information.|

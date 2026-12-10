@@ -1,1 +1,1 @@
-{"StartTimeUtc":"2026-10-29T17:39:22.9049053Z","EndTimeUtc":"2026-10-29T17:39:22.9089113Z","Status":"Completed","Name":"Limpar pasta de transcodifica\u00E7\u00E3o","Key":"DeleteTranscodeFiles","Id":"7d8088c10902f1bf4072ded42437bcfb"}
+{"StartTimeUtc":"2026-12-09T22:43:49.087375Z","EndTimeUtc":"2026-12-09T22:43:49.0923914Z","Status":"Completed","Name":"Limpar pasta de transcodifica\u00E7\u00E3o","Key":"DeleteTranscodeFiles","Id":"7d8088c10902f1bf4072ded42437bcfb"}
